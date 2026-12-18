@@ -1,0 +1,3899 @@
+{
+  "updated": "2026-12-18",
+  "from": "2026-11-19",
+  "jobs": [
+    {
+      "id": 1213677,
+      "title": "Operations Intern",
+      "company": "HashKey Group",
+      "brand": "HashKey Group",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/bNy3c28WqiGjzRM81xe4Gl.png",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://hire-r1.mokahr.com/social-recruitment/hashkey/100000086#/job/72aed629-4b0b-4ef7-9037-adfa317f983c",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "中后台",
+      "category_l3": "风控",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "金融学类",
+        "金融学",
+        "数学类",
+        "计算机类"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "具有金融、计算机、数学或相关领域的学士以上学位，具备优秀的英文沟通能力",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英文沟通能力"
+      ],
+      "posted_at": "2026-12-17T08:32:58",
+      "first_seen_at": "2026-12-17T19:23:42.997283",
+      "last_seen_at": "2026-12-17T19:24:27.288927"
+    },
+    {
+      "id": 1211333,
+      "title": "客户经理助理（丽水）(J12954)",
+      "company": "浙江泰隆商业银行股份有限公司",
+      "brand": "浙江泰隆商业银行",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3716C11nS03J3qQcj1WQRxj.ico",
+      "company_tags": [],
+      "url": "https://zjtlcb1.zhiye.com/intern/detail?jobAdId=eddfaec5-c6e2-4ae5-b866-273297d951b8",
+      "status": "open",
+      "cities": [
+        "丽水"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "丽水"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "银行",
+      "category_l3": "银行客户经理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [],
+      "graduation_requirement": "大三大四在校生，不限专业；",
+      "major_requirement": "大三大四在校生，不限专业；",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-16T03:26:23",
+      "first_seen_at": "2026-12-16T19:18:43.494206",
+      "last_seen_at": "2026-12-17T19:18:13.491279"
+    },
+    {
+      "id": 1210651,
+      "title": "基金会计岗实习生",
+      "company": "申万菱信基金管理有限公司",
+      "brand": "申万菱信基金管理",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/FUkxQ3ro8qiXojCaNYElV.ico",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/social-recruitment/swsmu/74259#/job/8580949f-5ea4-4b41-ac9b-2020c608a3e6",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "中后台",
+      "category_l3": "清算",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "金融学类",
+        "会计学"
+      ],
+      "graduation_requirement": "全日制财经、金融、会计等相关专业本科、研究生在读",
+      "major_requirement": "全日制财经、金融、会计等相关专业本科、研究生在读",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 80,
+      "salary_max": 100,
+      "skills": [
+        "文字语言表达能力",
+        "计算机应用技术",
+        "Office办公软件"
+      ],
+      "posted_at": "2026-12-15T06:40:36",
+      "first_seen_at": "2026-12-15T21:09:59.298377",
+      "last_seen_at": "2026-12-17T21:07:57.850806"
+    },
+    {
+      "id": 1208809,
+      "title": "金融资产池管理实习生 - 财经业务",
+      "company": "抖音集团",
+      "brand": "抖音集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4DiWEy4C2xx52vsNXM2llCPW.ico",
+      "company_tags": [
+        "internet",
+        "unicorn"
+      ],
+      "url": "https://jobs.bytedance.com/campus/position/7719463709858564357/detail",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "中后台",
+      "category_l3": "金融产品经理",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "金融学类",
+        "金融工程",
+        "会计学"
+      ],
+      "graduation_requirement": "日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。",
+      "major_requirement": "硕士及以上学位在读，金融、会计、量化、统计分析背景优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "数据统计及分析能力"
+      ],
+      "posted_at": "2026-12-15T01:44:30.281000",
+      "first_seen_at": "2026-12-15T19:12:29.820189",
+      "last_seen_at": "2026-12-17T19:11:01.081552"
+    },
+    {
+      "id": 1212089,
+      "title": "STUDENT WORK PLACEMENT INTERN",
+      "company": "汇丰环球客户服务（广东）有限公司",
+      "brand": "汇丰环球客户服务",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/iNJdO2qE7Zy1aGfni25pXQ9.png",
+      "company_tags": [
+        "foreign",
+        "listed"
+      ],
+      "url": "https://portal.careers.hsbc.com/careers/job/563774612823809",
+      "status": "open",
+      "cities": [
+        "佛山"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "佛山"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "中后台",
+      "category_l3": "风控",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [],
+      "graduation_requirement": "2027/2028届在校生；",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2027,
+        2028
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英语读写说能力",
+        "电脑系统操作能力",
+        "Office等办公软件",
+        "沟通协调能力"
+      ],
+      "posted_at": "2026-12-14T20:58:19",
+      "first_seen_at": "2026-12-16T20:28:19.351338",
+      "last_seen_at": "2026-12-17T19:16:14.037732"
+    },
+    {
+      "id": 1213545,
+      "title": "金融运营专员实习生-2027届",
+      "company": "小米集团",
+      "brand": "小米",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4nCdZL3mLaXx3Q6GZX2cQiEL.ico",
+      "company_tags": [
+        "internet",
+        "listed"
+      ],
+      "url": "https://mi.jobs.feishu.cn/internship/position/7719323805370599721/detail",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "中后台",
+      "category_l3": "合规稽查",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": "金融运营专员实习生-2027届",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Office办公软件",
+        "AI工具",
+        "外联沟通能力"
+      ],
+      "posted_at": "2026-12-14T17:03:19.188000",
+      "first_seen_at": "2026-12-17T19:18:58.724229",
+      "last_seen_at": "2026-12-17T20:20:03.696216"
+    },
+    {
+      "id": 1209899,
+      "title": "实习生(A004713)",
+      "company": "中信银行",
+      "brand": "中信银行",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://job.citicbank.com/CustStyle/zpmhys/positionDetail.html?channelType=02&id=5265&showDelivery=true&showReturn=true",
+      "status": "open",
+      "cities": [
+        "南昌",
+        "萍乡",
+        "九江",
+        "赣州",
+        "上饶"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江西",
+          "city": "南昌"
+        },
+        {
+          "country": "CN",
+          "province": "江西",
+          "city": "萍乡"
+        },
+        {
+          "country": "CN",
+          "province": "江西",
+          "city": "九江"
+        },
+        {
+          "country": "CN",
+          "province": "江西",
+          "city": "赣州"
+        },
+        {
+          "country": "CN",
+          "province": "江西",
+          "city": "上饶"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "银行",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [],
+      "graduation_requirement": "具有国家认可的高等院校或海外高校在读期间为非在职的在校大学生身份，持有所学校出具的在校大学生身份证明",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-14T16:00:00",
+      "first_seen_at": "2026-12-15T20:30:39.362751",
+      "last_seen_at": "2026-12-17T19:58:19.990014"
+    },
+    {
+      "id": 1209826,
+      "title": "Global Delivery Intern",
+      "company": "State Street",
+      "brand": "State Street",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://careers.statestreet.com/global/en/job/STSTGLOBALR801676EXTERNALENGLOBAL/Global-Delivery-Intern",
+      "status": "open",
+      "cities": [
+        "杭州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "中后台",
+      "category_l3": "清算",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [],
+      "majors": [
+        "经济学"
+      ],
+      "graduation_requirement": "We are looking for 2027 graduates to join our internship program.\nBachelor’s degree or above, graduate in 2027.\nThis is an intern program only for 2027 graduates, we do not guarantee to convert to full-time Employee, interns with excellent performance will be provided priority to be converted to regular employee if FTE headcount available after graduation.",
+      "major_requirement": "Degree in Accounting, Finance, Economy, or related field is an asset.",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "critical thinking",
+        "problem solving",
+        "decision making",
+        "asset management experience",
+        "investment operations",
+        "financial market and instruments",
+        "equity",
+        "fixed income",
+        "swap",
+        "OTC derivatives",
+        "English communication (especially written)",
+        "presentation skills",
+        "communication skills (oral and written) in English",
+        "Microsoft Office",
+        "Excel",
+        "Word"
+      ],
+      "posted_at": "2026-12-14T16:00:00",
+      "first_seen_at": "2026-12-15T20:23:21.854544",
+      "last_seen_at": "2026-12-17T20:30:30.921376"
+    },
+    {
+      "id": 1207746,
+      "title": "北京分行橙光实习生",
+      "company": "平安银行北京分行",
+      "brand": "平安银行",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/19eU062Lch9i4cHFoG4A0mSI.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://campus.pingan.com/positionDetail?positionId=0f281479510038488df533c8c586dfbf",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "银行",
+      "category_l3": "银行客户经理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "经济学",
+        "金融学",
+        "数学类",
+        "统计学",
+        "计算机类"
+      ],
+      "graduation_requirement": "境内外2028届本科及以上学历在校生（2028年1月1日至7月31日毕业）",
+      "major_requirement": "专业不限，金融学、经济学、数学、统计学、计算机等专业或复合背景优先",
+      "major_status": "unrestricted",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2028
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-14T11:17:59",
+      "first_seen_at": "2026-12-14T21:04:41.275400",
+      "last_seen_at": "2026-12-17T20:56:20.353850"
+    },
+    {
+      "id": 1206927,
+      "title": "Risk Intern",
+      "company": "HashKey Group",
+      "brand": "HashKey Group",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/bNy3c28WqiGjzRM81xe4Gl.png",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://hire-r1.mokahr.com/social-recruitment/hashkey/100000086#/job/04bcbbe7-266d-40cd-a436-d8a5cfb2960e",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "中后台",
+      "category_l3": "风控",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "管理学"
+      ],
+      "graduation_requirement": "Currently pursuing a degree in Finance, Risk Management, Business Administration, Data Science, or a related field.",
+      "major_requirement": "Currently pursuing a degree in Finance, Risk Management, Business Administration, Data Science, or a related field.",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "analytical skills",
+        "written and verbal communication skills",
+        "Microsoft Office Suite (Excel, PowerPoint, Word)",
+        "Generative AI tools (e.g., ChatGPT, Claude, Gemini) or workflow automation tools"
+      ],
+      "posted_at": "2026-12-14T10:09:40",
+      "first_seen_at": "2026-12-14T19:29:23.672492",
+      "last_seen_at": "2026-12-17T19:23:42.997283"
+    },
+    {
+      "id": 1203635,
+      "title": "Project Intern - Internationalization Team(J20018)",
+      "company": "中金公司",
+      "brand": "中金公司",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1LmWkd3FQ4CB2z7kBd3nn5bY.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://cicc.zhiye.com/social/detail?jobAdId=ea701732-3834-48e2-90b7-529d1c80894f",
+      "status": "open",
+      "cities": [
+        "香港"
+      ],
+      "locations": [
+        {
+          "country": "HK",
+          "province": "香港特别行政区",
+          "city": "香港"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "中后台",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "经济学"
+      ],
+      "graduation_requirement": "Currently enrolled at a university in the third year or above, majoring in Accounting, Finance, Financial Economics, Economics, or a related field.",
+      "major_requirement": "Currently enrolled at a university in the third year or above, majoring in Accounting, Finance, Financial Economics, Economics, or a related field.",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Fluent in English",
+        "ability to use English as a working language for written and verbal communication",
+        "basic office software, including Excel and Word"
+      ],
+      "posted_at": "2026-12-11T10:35:42",
+      "first_seen_at": "2026-12-11T14:21:58.047010",
+      "last_seen_at": "2026-12-17T20:02:41.278400"
+    },
+    {
+      "id": 1203636,
+      "title": "Project Intern - OTC Derivatives(J20017)",
+      "company": "中金国际",
+      "brand": "中金国际",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1LmWkd3FQ4CB2z7kBd3nn5bY.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://cicc.zhiye.com/social/detail?jobAdId=2911ddca-f363-4b4a-a4b5-927fb0942672",
+      "status": "open",
+      "cities": [
+        "香港"
+      ],
+      "locations": [
+        {
+          "country": "HK",
+          "province": "香港特别行政区",
+          "city": "香港"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "中后台",
+      "category_l3": "清算",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "经济学"
+      ],
+      "graduation_requirement": "Currently in the third year or above of university studies",
+      "major_requirement": "preferably majoring in Finance, Economics, Accounting, Law, Computer Science, or a related field",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "analytical and intuitive skills",
+        "organizational skills",
+        "problem-solving skills",
+        "communication skills",
+        "spoken and written English",
+        "Microsoft Office, particularly Excel & VBA"
+      ],
+      "posted_at": "2026-12-11T10:17:51",
+      "first_seen_at": "2026-12-11T14:21:58.047010",
+      "last_seen_at": "2026-12-17T20:02:41.278400"
+    },
+    {
+      "id": 1205015,
+      "title": "日常实习-金融策略模型实习生-国际事业群IBG【MJ021024】",
+      "company": "滴滴",
+      "brand": "滴滴",
+      "company_logo_url": null,
+      "company_tags": [
+        "internet",
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/social-recruitment/didiglobal/6222#/job/d1ae026b-244f-4007-b3de-7c6c1de79117",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "中后台",
+      "category_l3": "风控",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "数学类",
+        "统计学",
+        "计算机类",
+        "管理科学"
+      ],
+      "graduation_requirement": "2027届及以后在校生；",
+      "major_requirement": "统招本科及以上学历，计算机、数学、统计学、管理科学等相关专业;",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "SQL",
+        "SAS",
+        "Python",
+        "R"
+      ],
+      "posted_at": "2026-12-11T04:35:44",
+      "first_seen_at": "2026-12-11T20:46:16.717455",
+      "last_seen_at": "2026-12-17T19:33:15.384698"
+    },
+    {
+      "id": 1205016,
+      "title": "日常实习-金融策略模型实习生-国际事业群IBG【MJ021023】",
+      "company": "滴滴",
+      "brand": "滴滴",
+      "company_logo_url": null,
+      "company_tags": [
+        "internet",
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/social-recruitment/didiglobal/6222#/job/db79db92-4c9d-4cae-a7ab-799d863e0782",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "中后台",
+      "category_l3": "风控",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "金融学类",
+        "数学类",
+        "统计学",
+        "计算机类"
+      ],
+      "graduation_requirement": "2027届及以后在校生；",
+      "major_requirement": "统计学、数学、计算机、金融等相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "SQL",
+        "数据分析能力",
+        "常用统计方法"
+      ],
+      "posted_at": "2026-12-11T04:22:21",
+      "first_seen_at": "2026-12-11T20:46:16.717455",
+      "last_seen_at": "2026-12-17T19:33:15.384698"
+    },
+    {
+      "id": 1202326,
+      "title": "客户服务中心实习生岗(J22602)",
+      "company": "阳光保险",
+      "brand": "阳光保险",
+      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/e9bc30b15cc92f1c8cb7662092b8c1896add491f7ed64151419a88b5ee7c99df.ico",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://sunzhaopin.sinosig.com/campus/detail?jobAdId=d7b33c8f-9049-4e25-acc1-4e0af6cb434d",
+      "status": "open",
+      "cities": [
+        "新乡"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "河南",
+          "city": "新乡"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "保险",
+      "category_l3": "保险理赔",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [],
+      "graduation_requirement": "本科及以上学历在校学生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-10T08:01:10",
+      "first_seen_at": "2026-12-10T20:21:58.562759",
+      "last_seen_at": "2026-12-17T19:05:05.423591"
+    },
+    {
+      "id": 1201785,
+      "title": "中国学生计划-CSP Intern - Business Credit Office",
+      "company": "汇丰银行（中国）有限公司",
+      "brand": "汇丰银行",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/iNJdO2qE7Zy1aGfni25pXQ9.png",
+      "company_tags": [],
+      "url": "https://xyz.51job.com/external/apply.aspx?ctmid=8725433&jobid=174466372",
+      "status": "open",
+      "cities": [
+        "广州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "银行",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [],
+      "graduation_requirement": "经验要求：在校生/应届生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在校生/应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 180,
+      "salary_max": 180,
+      "skills": [
+        "communication skills especially in both verbal and written English",
+        "Excel",
+        "PowerPoint"
+      ],
+      "posted_at": "2026-12-10T00:00:00",
+      "first_seen_at": "2026-12-10T19:14:21.253624",
+      "last_seen_at": "2026-12-17T19:45:21.000433"
+    },
+    {
+      "id": 1202190,
+      "title": "2027 Winter Internship Program - Finance Function Intern",
+      "company": "Allianz Insurance",
+      "brand": "Allianz Insurance",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/JV7gZVIflVJLCdy3iJw2p.ico",
+      "company_tags": [],
+      "url": "https://careers.allianz.com/global/en/job/AISAIPGB111596EXTERNALENGLOBAL/2027-Winter-Internship-Program-Finance-Function-Intern",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "保险",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "经济学"
+      ],
+      "graduation_requirement": "Current undergraduate or graduate students; both local and international students are welcome (international students must obtain a work permit in advance)",
+      "major_requirement": "Majors in Business, Economics, Finance, Actuarial Science, Statistics, Law, Political Science or related fields are preferred",
+      "major_status": "unknown",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 33000,
+      "salary_max": 33000,
+      "skills": [
+        "generative AI tool (e.g. ChatGPT)"
+      ],
+      "posted_at": "2026-12-09T21:37:32",
+      "first_seen_at": "2026-12-10T20:06:11.917647",
+      "last_seen_at": "2026-12-17T20:34:12.383900"
+    },
+    {
+      "id": 1202189,
+      "title": "契約部-實習生(2027/3/2~6/30)",
+      "company": "Allianz Insurance",
+      "brand": "Allianz Insurance",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/JV7gZVIflVJLCdy3iJw2p.ico",
+      "company_tags": [],
+      "url": "https://careers.allianz.com/global/en/job/AISAIPGB111495EXTERNALENGLOBAL/契約部-實習生-2027-3-2-6-30",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "保险",
+      "category_l3": null,
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "unknown",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "generative AI tool (e.g. ChatGPT)"
+      ],
+      "posted_at": "2026-12-09T21:35:59",
+      "first_seen_at": "2026-12-10T20:06:11.917647",
+      "last_seen_at": "2026-12-17T20:34:12.383900"
+    },
+    {
+      "id": 1202511,
+      "title": "【留用实习】资本市场沟通专员",
+      "company": "快手",
+      "brand": "快手",
+      "company_logo_url": null,
+      "company_tags": [
+        "internet",
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://campus.kuaishou.cn#/campus/job-info/11641",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "投融资",
+      "category_l3": "投资者关系/证券事务代表",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "金融学类",
+        "金融学",
+        "法律英语"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "本科及以上学历，法律、经济、金融或相关专业，英语CET4或者以上；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "证券法律法规及证券市场运作规则",
+        "文字功底",
+        "各类公文写作",
+        "英语CET4",
+        "office办公软件（WORD撰写、EXCEL核算、PPT制作方案）",
+        "常用证券事务管理系统"
+      ],
+      "posted_at": "2026-12-09T19:25:09",
+      "first_seen_at": "2026-12-10T20:37:14.791831",
+      "last_seen_at": "2026-12-17T19:35:14.967514"
+    },
+    {
+      "id": 1202754,
+      "title": "国机基金投资业务部实习生",
+      "company": "国机资本控股有限公司",
+      "brand": "国机资本控股",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=230824413849715846",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "投融资",
+      "category_l3": "投资助理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "金融学类"
+      ],
+      "graduation_requirement": "大学本科或研究生在读",
+      "major_requirement": "财务、金融、经济等相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在校生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 150,
+      "salary_max": 200,
+      "skills": [
+        "基础金融、财务知识",
+        "财务报表",
+        "数据分析",
+        "文字撰写",
+        "逻辑思维能力",
+        "办公软件"
+      ],
+      "posted_at": "2026-12-09T16:00:00",
+      "first_seen_at": "2026-12-10T21:06:57.578150",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1200614,
+      "title": "日常实习-金融策略模型实习生-国际事业群【MJ021002】",
+      "company": "滴滴",
+      "brand": "滴滴",
+      "company_logo_url": null,
+      "company_tags": [
+        "internet",
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/social-recruitment/didiglobal/6222#/job/1536061e-431f-4d8f-ae0e-3f157450ff12",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "中后台",
+      "category_l3": "风控",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "数学类",
+        "统计学",
+        "应用统计学",
+        "计算机类"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "数学、统计学、计算机及相关统计应用专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "数据分析能力",
+        "SQL",
+        "python",
+        "英语听说读写能力"
+      ],
+      "posted_at": "2026-12-09T03:14:08",
+      "first_seen_at": "2026-12-09T20:46:16.381529",
+      "last_seen_at": "2026-12-17T19:33:15.384698"
+    },
+    {
+      "id": 1199078,
+      "title": "中国学生计划-CSP Intern - Business Credit Office",
+      "company": "汇丰银行（中国）有限公司",
+      "brand": "汇丰银行",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/iNJdO2qE7Zy1aGfni25pXQ9.png",
+      "company_tags": [],
+      "url": "https://xyz.51job.com/external/apply.aspx?ctmid=8725433&jobid=174460723",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "中后台",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [],
+      "graduation_requirement": "经验要求：在校生/应届生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在校生/应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 180,
+      "salary_max": 180,
+      "skills": [
+        "communication skills especially in both verbal and written English",
+        "Excel",
+        "PowerPoint"
+      ],
+      "posted_at": "2026-12-09T00:00:00",
+      "first_seen_at": "2026-12-09T19:20:11.253202",
+      "last_seen_at": "2026-12-17T19:54:02.327066"
+    },
+    {
+      "id": 1200004,
+      "title": "WeLab Bank - Intern, Bancassurance",
+      "company": "WeLab Bank",
+      "brand": "WeLab Bank",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/aKw8W4gXyRWSyjeQ4CuWzi.png",
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://welab.bamboohr.com/careers/949",
+      "status": "open",
+      "cities": [
+        "香港"
+      ],
+      "locations": [
+        {
+          "country": "HK",
+          "province": "香港特别行政区",
+          "city": "香港"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "保险",
+      "category_l3": null,
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "经济学"
+      ],
+      "graduation_requirement": "Currently pursuing or recently graduated in Finance, Economics, Business Administration, Marketing, Information Systems, Data Analytics, or a related discipline",
+      "major_requirement": "Currently pursuing or recently graduated in Finance, Economics, Business Administration, Marketing, Information Systems, Data Analytics, or a related discipline",
+      "major_status": "required",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": "Entry-level",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "analytical skills",
+        "commercial awareness",
+        "communication and presentation skills",
+        "data analytics",
+        "Excel",
+        "Tableau",
+        "written and spoken English and Chinese, including Cantonese"
+      ],
+      "posted_at": "2026-12-08T16:00:00",
+      "first_seen_at": "2026-12-09T20:10:52.148500",
+      "last_seen_at": "2026-12-17T20:58:25.065471"
+    },
+    {
+      "id": 1198994,
+      "title": "企业发展分析员",
+      "company": "华为",
+      "brand": "华为",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2YI2gy2cdJ61j7ODr2y7YmN.png",
+      "company_tags": [],
+      "url": "https://career.huawei.com/cn/job-details?advertisementId=49125",
+      "status": "open",
+      "cities": [
+        "深圳",
+        "北京",
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        },
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        },
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "投融资",
+      "category_l3": "行业研究",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "金融学类",
+        "法律英语",
+        "数学类",
+        "机械工程",
+        "材料化学",
+        "电子信息类",
+        "人工智能",
+        "计算机类",
+        "软件工程",
+        "会计学"
+      ],
+      "graduation_requirement": "金融、财经、法律专业的在读MBA/硕士或以上学历;",
+      "major_requirement": "财经、金融、经济、会计、理工类、企业管理等相关专业硕士并具备财务的专业知识；\n人工智能、数学、电子信息、计算机、软件工程、材料化学、机械工程专业硕士或以上学历;\n金融、财经、法律专业的在读MBA/硕士或以上学历;",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "财务的专业知识",
+        "中英文沟通能力",
+        "文字表达能力",
+        "数据分析及处理能力",
+        "逻辑分析能力",
+        "收集、整理资料"
+      ],
+      "posted_at": "2026-12-08T16:00:00",
+      "first_seen_at": "2026-12-09T19:10:53.868870",
+      "last_seen_at": "2026-12-17T20:40:52.023531"
+    },
+    {
+      "id": 1198558,
+      "title": "信贷风控策略实习生-【电商】",
+      "company": "快手",
+      "brand": "快手",
+      "company_logo_url": null,
+      "company_tags": [
+        "internet",
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://zhaopin.kuaishou.cn#/official/trainee/job-info/33673",
+      "status": "open",
+      "cities": [
+        "杭州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "中后台",
+      "category_l3": "风控",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "金融学类",
+        "数学类",
+        "统计学类",
+        "计算机类"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "本科及以上学历，金融、经济、计算机、统计、数学等相关专业背景",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "数据分析能力",
+        "常用的统计方法",
+        "SQL",
+        "Python",
+        "信贷风控"
+      ],
+      "posted_at": "2026-12-08T04:11:20",
+      "first_seen_at": "2026-12-08T21:10:51.430924",
+      "last_seen_at": "2026-12-17T19:35:14.967514"
+    },
+    {
+      "id": 1197581,
+      "title": "Intern, Anti-Financial Crime Compliance AP - Limited to 8 months",
+      "company": "Allianz Insurance",
+      "brand": "Allianz Insurance",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2xgU0K400zGESK62muVoIq.png",
+      "company_tags": [],
+      "url": "https://careers.allianz.com/global/en/job/AISAIPGB111416EXTERNALENGLOBAL/Intern-Anti-Financial-Crime-Compliance-AP-Limited-to-8-months",
+      "status": "open",
+      "cities": [
+        "香港"
+      ],
+      "locations": [
+        {
+          "country": "HK",
+          "province": "香港特别行政区",
+          "city": "香港"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "中后台",
+      "category_l3": "合规稽查",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "法学"
+      ],
+      "graduation_requirement": "University student preferably in Law, Finance or Business",
+      "major_requirement": "University student preferably in Law, Finance or Business",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "written and spoken English and Mandarin Chinese",
+        "Microsoft Office (Word, Excel, Powerpoint)",
+        "AI and Machine Learning",
+        "AI/Data Strategy",
+        "Microsoft CoPilot",
+        "ChatGPT",
+        "Data Intelligence"
+      ],
+      "posted_at": "2026-12-07T22:17:52",
+      "first_seen_at": "2026-12-08T20:06:22.860994",
+      "last_seen_at": "2026-12-17T20:34:12.383900"
+    },
+    {
+      "id": 1194453,
+      "title": "风险管理综合岗（实习生）",
+      "company": "东亚前海证券有限责任公司",
+      "brand": "东亚前海证券",
+      "company_logo_url": null,
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://sc.hotjob.cn/wt/easec/web/index?brandCode=1&recruitType=12#postId=339801",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "中后台",
+      "category_l3": "风控",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "金融学类"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "硕士及以上学历，金融类专业优先，有相关岗位实习经历者优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-07T07:17:32",
+      "first_seen_at": "2026-12-07T19:14:55.729547",
+      "last_seen_at": "2026-12-17T19:09:56.586214"
+    },
+    {
+      "id": 1194549,
+      "title": "风险策略实习生 - 国际支付",
+      "company": "字节跳动",
+      "brand": "字节跳动",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4DiWEy4C2xx52vsNXM2llCPW.ico",
+      "company_tags": [
+        "internet",
+        "unicorn"
+      ],
+      "url": "https://jobs.bytedance.com/campus/position/7716545234231200053/detail",
+      "status": "open",
+      "cities": [
+        "北京",
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        },
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "中后台",
+      "category_l3": "风控",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "金融学类",
+        "金融学",
+        "统计学类"
+      ],
+      "graduation_requirement": "日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。",
+      "major_requirement": "本科及以上学历在读，金融、经济、统计等相关专业优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "数据分析与统计能力",
+        "各类风险管理工具及软件",
+        "SQL",
+        "Python",
+        "树模型",
+        "机器学习"
+      ],
+      "posted_at": "2026-12-07T05:02:52.884000",
+      "first_seen_at": "2026-12-07T19:18:57.694565",
+      "last_seen_at": "2026-12-17T19:11:01.081552"
+    },
+    {
+      "id": 1194495,
+      "title": "投资部实习生",
+      "company": "海南财金银河私募基金管理有限公司",
+      "brand": "海南财金银河私募基金管理",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4dAo7B1LA0V5477b014DBOg9.ico",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=230339808294077282",
+      "status": "open",
+      "cities": [
+        "海口"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "海南",
+          "city": "海口"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "投融资",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [],
+      "graduation_requirement": "国内外高校本科及以上在校学生。",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": "在校生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 100,
+      "salary_max": 100,
+      "skills": [],
+      "posted_at": "2026-12-07T01:00:16",
+      "first_seen_at": "2026-12-07T19:16:59.766290",
+      "last_seen_at": "2026-12-17T19:13:11.794281"
+    },
+    {
+      "id": 1194108,
+      "title": "实习生-职域(J80877)",
+      "company": "泰康保险集团股份有限公司",
+      "brand": "泰康",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1Hi9qX3JFf8d2NMW6J1t4n1w.png",
+      "company_tags": [],
+      "url": "https://jobtaikang.zhiye.com/intern/detail?jobAdId=2d8fc1de-31bd-469e-b326-126595504720",
+      "status": "open",
+      "cities": [
+        "厦门"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "福建",
+          "city": "厦门"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "保险",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "金融学类",
+        "保险学",
+        "管理科学与工程类"
+      ],
+      "graduation_requirement": "在校大学生或研究生",
+      "major_requirement": "保险、金融、经济、管理等相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Office办公软件",
+        "基本的数据处理能力"
+      ],
+      "posted_at": "2026-12-06T03:09:03",
+      "first_seen_at": "2026-12-06T21:46:42.943025",
+      "last_seen_at": "2026-12-17T20:44:40.950367"
+    },
+    {
+      "id": 1192351,
+      "title": "中国学生计划-Business Credit Office日常实习生",
+      "company": "汇丰银行（中国）有限公司",
+      "brand": "汇丰银行",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/iNJdO2qE7Zy1aGfni25pXQ9.png",
+      "company_tags": [],
+      "url": "https://xyz.51job.com/external/apply.aspx?ctmid=8725433&jobid=174412564",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "中后台",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [],
+      "graduation_requirement": "在校生/应届生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在校生/应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 180,
+      "salary_max": 180,
+      "skills": [
+        "communication skills especially in both verbal and written English",
+        "Excel",
+        "PowerPoint"
+      ],
+      "posted_at": "2026-12-04T00:00:00",
+      "first_seen_at": "2026-12-04T19:45:45.749326",
+      "last_seen_at": "2026-12-17T19:54:02.327066"
+    },
+    {
+      "id": 1186690,
+      "title": "产品支持岗实习生(J18844)",
+      "company": "中金公司",
+      "brand": "中金公司",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1LmWkd3FQ4CB2z7kBd3nn5bY.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://cicc.zhiye.com/social/detail?jobAdId=bb78738b-6c09-4326-8a04-a2932741021f",
+      "status": "open",
+      "cities": [
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "中后台",
+      "category_l3": "清算",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "金融学类",
+        "金融学",
+        "法律英语",
+        "计算机类"
+      ],
+      "graduation_requirement": "在读学生",
+      "major_requirement": "本科及以上学历，法律、计算机、金融、经济等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在读学生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "金融市场基础知识",
+        "券商业务",
+        "办公自动化设备及软件使用",
+        "数据分析能力"
+      ],
+      "posted_at": "2026-12-03T06:38:56",
+      "first_seen_at": "2026-12-03T17:01:51.590947",
+      "last_seen_at": "2026-12-17T20:02:41.278400"
+    },
+    {
+      "id": 1186141,
+      "title": "银行合作岗实习生",
+      "company": "银联国际有限公司",
+      "brand": "银联国际",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=229797300975698552",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "银行",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "市场营销"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "全日制本科及以上学历，专业不限。市场营销、经济金融等相关专业，或有卡组织及银行行业实习经验者优先；",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在校生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 100,
+      "salary_max": 110,
+      "skills": [
+        "外语水平良好",
+        "逻辑分析及业务创新能力",
+        "Office软件",
+        "跨条线沟通协调能力"
+      ],
+      "posted_at": "2026-12-02T16:00:00",
+      "first_seen_at": "2026-12-03T16:35:26.601516",
+      "last_seen_at": "2026-12-17T19:22:30.115354"
+    },
+    {
+      "id": 1187459,
+      "title": "日常实习-基金运营/会计",
+      "company": "嘉实基金管理有限公司",
+      "brand": "嘉实基金管理",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/32dr4U1d0i303aR8DY4ouFZK.ico",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/jsfund/44330#/job/53d72e4f-93b1-449f-9bce-d2afa7bf23fa",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "中后台",
+      "category_l3": null,
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "金融工程",
+        "统计学"
+      ],
+      "graduation_requirement": "学历要求：在读研究生；",
+      "major_requirement": "专业要求：金融工程及统计学相关；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Office",
+        "Python"
+      ],
+      "posted_at": "2026-12-02T02:20:55",
+      "first_seen_at": "2026-12-03T17:36:26.009325",
+      "last_seen_at": "2026-12-17T20:03:06.973385"
+    },
+    {
+      "id": 1190491,
+      "title": "产品数据统计与归档实习生",
+      "company": "平安集团",
+      "brand": "中国平安",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/19eU062Lch9i4cHFoG4A0mSI.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://campus.pingan.com/positionDetail?positionId=edc0f7fabf1c333e99c7de387aee2d61",
+      "status": "open",
+      "cities": [
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "中后台",
+      "category_l3": null,
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "金融学类",
+        "数学类",
+        "统计学类",
+        "应用统计学",
+        "信息管理与信息系统"
+      ],
+      "graduation_requirement": "27年毕业的国内外院校硕士及以上学历，金融/经济/统计/数学/信息管理相关专业",
+      "major_requirement": "金融/经济/统计/数学/信息管理相关专业",
+      "major_status": "required",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Excel（数据透视表、函数）"
+      ],
+      "posted_at": "2026-12-01T07:59:00",
+      "first_seen_at": "2026-12-03T18:47:01.815916",
+      "last_seen_at": "2026-12-17T20:56:20.353850"
+    },
+    {
+      "id": 1186900,
+      "title": "内控合规岗",
+      "company": "中国太平",
+      "brand": "中国太平",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://cntaiping.zhiye.com/intern/detail?jobAdId=e5b07c1c-1f12-4a78-b56c-06d736bda0f0",
+      "status": "open",
+      "cities": [
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "中后台",
+      "category_l3": "合规稽查",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "金融学类",
+        "法学",
+        "法律英语",
+        "审计学"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "专业：法律、金融、财会、审计相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在读学生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 130,
+      "salary_max": 140,
+      "skills": [],
+      "posted_at": "2026-12-01T02:01:44",
+      "first_seen_at": "2026-12-03T17:13:51.532655",
+      "last_seen_at": "2026-12-17T20:08:44.700819"
+    },
+    {
+      "id": 1183516,
+      "title": "项目实习生-投资研究支持(J19441)",
+      "company": "中金浦成投资有限公司",
+      "brand": "中金浦成投资",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1LmWkd3FQ4CB2z7kBd3nn5bY.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://cicc.zhiye.com/social/detail?jobAdId=4f1eb818-6a02-4255-93d0-23a7688035ff",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "投融资",
+      "category_l3": "行业研究",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "经济学",
+        "金融学"
+      ],
+      "graduation_requirement": "本科大三及以上学历在读学生",
+      "major_requirement": "具有经济学、金融学或理工类专业背景优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "办公软件及数据库使用",
+        "行业研究",
+        "财务分析",
+        "估值建模"
+      ],
+      "posted_at": "2026-11-30T19:23:08",
+      "first_seen_at": "2026-11-30T22:25:45.687534",
+      "last_seen_at": "2026-12-17T20:02:41.278400"
+    },
+    {
+      "id": 1183372,
+      "title": "金融产品投资部实习生(J60437)",
+      "company": "泰康保险集团股份有限公司",
+      "brand": "泰康",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1Hi9qX3JFf8d2NMW6J1t4n1w.png",
+      "company_tags": [],
+      "url": "https://jobtaikang.zhiye.com/intern/detail?jobAdId=005e308c-f29a-415c-adfb-335e02458fdb",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "投融资",
+      "category_l3": "投资助理",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "金融学类",
+        "数理基础科学",
+        "管理科学与工程类"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "本科及以上学历，经济、金融、数理、管理相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "PPT",
+        "excel"
+      ],
+      "posted_at": "2026-11-30T17:39:11",
+      "first_seen_at": "2026-11-30T22:06:27.110405",
+      "last_seen_at": "2026-12-17T20:44:40.950367"
+    },
+    {
+      "id": 1183005,
+      "title": "中国学生计划-对公团队支持-daily intern",
+      "company": "汇丰银行（中国）有限公司",
+      "brand": "汇丰银行",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/iNJdO2qE7Zy1aGfni25pXQ9.png",
+      "company_tags": [],
+      "url": "https://xyz.51job.com/external/apply.aspx?ctmid=8725433&jobid=174369234",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "银行",
+      "category_l3": "银行客户经理",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "金融"
+      ],
+      "majors": [],
+      "graduation_requirement": "在校生/应届生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在校生/应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 180,
+      "salary_max": 180,
+      "skills": [
+        "communication skills",
+        "verbal and written English",
+        "Excel",
+        "PowerPoint"
+      ],
+      "posted_at": "2026-11-30T17:29:53",
+      "first_seen_at": "2026-11-30T21:27:21.270679",
+      "last_seen_at": "2026-12-17T19:54:02.327066"
+    },
+    {
+      "id": 1183002,
+      "title": "中国学生计划-对公团队支持-daily intern",
+      "company": "汇丰银行（中国）有限公司",
+      "brand": "汇丰银行",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/iNJdO2qE7Zy1aGfni25pXQ9.png",
+      "company_tags": [],
+      "url": "https://xyz.51job.com/external/apply.aspx?ctmid=8725433&jobid=174369234",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "银行",
+      "category_l3": "银行客户经理",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "金融"
+      ],
+      "majors": [],
+      "graduation_requirement": "经验要求：在校生/应届生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在校生/应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 180,
+      "salary_max": 180,
+      "skills": [
+        "communication skills especially in both verbal and written English",
+        "Excel",
+        "PowerPoint"
+      ],
+      "posted_at": "2026-11-30T17:29:53",
+      "first_seen_at": "2026-11-30T21:26:53.049070",
+      "last_seen_at": "2026-12-17T19:45:21.000433"
+    },
+    {
+      "id": 1183518,
+      "title": "项目实习生-投资支持(J19459)",
+      "company": "中金浦成投资有限公司",
+      "brand": "中金浦成投资",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1LmWkd3FQ4CB2z7kBd3nn5bY.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://cicc.zhiye.com/social/detail?jobAdId=0a00f0c6-dc22-4c63-8338-df6ce7d0bb11",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "投融资",
+      "category_l3": "投资助理",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "经济学类",
+        "金融学类",
+        "数学类",
+        "计算机类",
+        "工商管理类",
+        "工商管理",
+        "会计学",
+        "审计学",
+        "资产评估"
+      ],
+      "graduation_requirement": "本科大三及以上学历在读学生，具有理工科类（特别是数学、计算机）、经济学类（特别是金融、经济）、工商管理类（特别是会计学、工商管理、审计学、资产评估）及不动产相关专业背景优先；",
+      "major_requirement": "本科大三及以上学历在读学生，具有理工科类（特别是数学、计算机）、经济学类（特别是金融、经济）、工商管理类（特别是会计学、工商管理、审计学、资产评估）及不动产相关专业背景优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "MS Office",
+        "iFind等数据库",
+        "行业研究",
+        "财务分析",
+        "估值建模",
+        "金融、财务基础",
+        "数据分析能力",
+        "商务写作"
+      ],
+      "posted_at": "2026-11-30T16:23:25",
+      "first_seen_at": "2026-11-30T22:25:45.687534",
+      "last_seen_at": "2026-12-17T20:02:41.278400"
+    },
+    {
+      "id": 1183798,
+      "title": "产品运维日常实习生",
+      "company": "长城基金",
+      "brand": "长城基金",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/FUkxQ3ro8qiXojCaNYElV.ico",
+      "company_tags": [],
+      "url": "https://greatwallfund.zhiye.com/intern/detail?jobAdId=d19f95ff-1589-4b41-ba10-3003489b9f54",
+      "status": "open",
+      "cities": [
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "中后台",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "金融学类",
+        "金融学",
+        "会计学"
+      ],
+      "graduation_requirement": "金融、经济、会计、数据分析等相关专业大三、大四在读；",
+      "major_requirement": "金融、经济、会计、数据分析等相关专业大三、大四在读",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "数据、资料、文字处理能力",
+        "基础的金融知识"
+      ],
+      "posted_at": "2026-11-30T10:05:37",
+      "first_seen_at": "2026-11-30T23:21:46.680897",
+      "last_seen_at": "2026-12-17T21:10:51.800539"
+    },
+    {
+      "id": 1181718,
+      "title": "Global Delivery Intern",
+      "company": "State Street",
+      "brand": "State Street",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/olWBU2DQLFx27A4Pt1uDbXV.ico",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://careers.statestreet.com/global/en/job/STSTGLOBALR801671EXTERNALENGLOBAL/Global-Delivery-Intern",
+      "status": "open",
+      "cities": [
+        "杭州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "中后台",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "经济学"
+      ],
+      "graduation_requirement": "We are looking for 2027 graduates to join our internship program.\nBachelor’s degree or above, graduate in 2027.\nThis is an intern program only for 2027 graduates, we do not guarantee to convert to full-time Employee, interns with excellent performance will be provided priority to be converted to regular employee if FTE headcount available after graduation.",
+      "major_requirement": "Degree in Accounting, Finance, Economy, or related field is an asset.",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "critical thinking",
+        "problem solving",
+        "decision making skills",
+        "asset management experience, including investment operations",
+        "financial market and instruments, including equity, fixed income, swap, OTC derivatives, etc.",
+        "English communication (especially written)",
+        "presentation skills to audiences of different sizes and levels of seniority",
+        "communication skills (oral and written) in English",
+        "Microsoft Office",
+        "Excel",
+        "Word"
+      ],
+      "posted_at": "2026-11-30T00:00:00",
+      "first_seen_at": "2026-11-30T19:42:39.827637",
+      "last_seen_at": "2026-12-17T20:30:30.921376"
+    },
+    {
+      "id": 1181717,
+      "title": "Global Delivery Intern",
+      "company": "State Street",
+      "brand": "State Street",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/olWBU2DQLFx27A4Pt1uDbXV.ico",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://careers.statestreet.com/global/en/job/STSTGLOBALR801670EXTERNALENGLOBAL/Global-Delivery-Intern",
+      "status": "open",
+      "cities": [
+        "杭州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "中后台",
+      "category_l3": "清算",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "经济学"
+      ],
+      "graduation_requirement": "We are looking for 2027 graduates to join our internship program.\nBachelor’s degree or above, graduate in 2027.\nThis is an intern program only for 2027 graduates, we do not guarantee to convert to full-time Employee, interns with excellent performance will be provided priority to be converted to regular employee if FTE headcount available after graduation.",
+      "major_requirement": "Degree in Accounting, Finance, Economy, or related field is an asset.",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "critical thinking",
+        "problem solving",
+        "decision making",
+        "financial market and instruments, including equity, fixed income, swap, OTC derivatives, etc.",
+        "English communication (especially written)",
+        "presentation skills to audiences of different sizes and levels of seniority"
+      ],
+      "posted_at": "2026-11-30T00:00:00",
+      "first_seen_at": "2026-11-30T19:42:39.827637",
+      "last_seen_at": "2026-12-17T20:30:30.921376"
+    },
+    {
+      "id": 1181714,
+      "title": "Global Delivery Intern",
+      "company": "State Street",
+      "brand": "State Street",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/olWBU2DQLFx27A4Pt1uDbXV.ico",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://careers.statestreet.com/global/en/job/STSTGLOBALR801658EXTERNALENGLOBAL/Global-Delivery-Intern",
+      "status": "open",
+      "cities": [
+        "杭州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "中后台",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "经济学"
+      ],
+      "graduation_requirement": "We are looking for 2027 graduates to join our internship program.\nBachelor’s degree or above, graduate in 2027.\nThis is an intern program only for 2027 graduates, we do not guarantee to convert to full-time Employee, interns with excellent performance will be provided priority to be converted to regular employee if FTE headcount available after graduation.",
+      "major_requirement": "Degree in Accounting, Finance, Economy, or related field is an asset.",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "critical thinking",
+        "problem solving",
+        "decision making",
+        "asset management",
+        "investment operations",
+        "financial market and instruments, including equity, fixed income, swap, OTC derivatives, etc.",
+        "English communication (especially written)",
+        "presentation skills",
+        "communication skills (oral and written) in English",
+        "Microsoft Office, especially Excel and Word"
+      ],
+      "posted_at": "2026-11-30T00:00:00",
+      "first_seen_at": "2026-11-30T19:42:39.827637",
+      "last_seen_at": "2026-12-17T20:30:30.921376"
+    },
+    {
+      "id": 1181690,
+      "title": "Global Delivery Intern",
+      "company": "State Street",
+      "brand": "State Street",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/olWBU2DQLFx27A4Pt1uDbXV.ico",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://careers.statestreet.com/global/en/job/STSTGLOBALR801643EXTERNALENGLOBAL/Global-Delivery-Intern",
+      "status": "open",
+      "cities": [
+        "杭州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "中后台",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "经济学"
+      ],
+      "graduation_requirement": "We are looking for 2027 graduates to join our internship program.\nBachelor’s degree or above, graduate in 2027.\nThis is an intern program only for 2027 graduates, we do not guarantee to convert to full-time Employee, interns with excellent performance will be provided priority to be converted to regular employee if FTE headcount available after graduation.",
+      "major_requirement": "Degree in Accounting, Finance, Economy, or related field is an asset.",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "critical thinking",
+        "problem solving",
+        "decision making skills",
+        "asset management experience, including investment operations",
+        "financial market and instruments, including equity, fixed income, swap, OTC derivatives",
+        "English communication (especially written)",
+        "presentation skills",
+        "communication skills (oral and written) in English",
+        "PC skills (Microsoft Office, especially Excel and Word)"
+      ],
+      "posted_at": "2026-11-30T00:00:00",
+      "first_seen_at": "2026-11-30T19:42:39.827637",
+      "last_seen_at": "2026-12-17T20:30:30.921376"
+    },
+    {
+      "id": 1177276,
+      "title": "风控实习生-国际化(MJ020906)",
+      "company": "滴滴",
+      "brand": "滴滴",
+      "company_logo_url": null,
+      "company_tags": [
+        "internet",
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/social-recruitment/didiglobal/6222#/job/e6205689-3897-4563-a197-70867f1c7b44",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "中后台",
+      "category_l3": "风控",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "金融学类",
+        "数学类",
+        "统计学",
+        "计算机类",
+        "信息管理与信息系统"
+      ],
+      "graduation_requirement": "本科及以上在读",
+      "major_requirement": "本科及以上在读，统计学、数学、计算机、信息管理、数据分析、金融等相关专业优先。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "基础的数据分析能力",
+        "SQL 进行数据查询和分析"
+      ],
+      "posted_at": "2026-11-27T14:31:04",
+      "first_seen_at": "2026-11-27T19:16:35.527505",
+      "last_seen_at": "2026-12-17T19:33:15.384698"
+    },
+    {
+      "id": 1178929,
+      "title": "太平人寿广西分公司-桂林中支-银行保险部实习生岗",
+      "company": "太平人寿广西分公司",
+      "brand": "中国太平",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://cntaiping.zhiye.com/intern/detail?jobAdId=6ee700a9-24fa-4293-b139-9d609284a77b",
+      "status": "open",
+      "cities": [
+        "桂林"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广西",
+          "city": "桂林"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "保险",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "金融"
+      ],
+      "majors": [],
+      "graduation_requirement": "本科及以上学历在校学生，毕业于2027年1月1日之后；",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在读学生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "WORD、EXCEL、PPT办公软件",
+        "公文处理和新闻写作能力",
+        "图文、小视频制作"
+      ],
+      "posted_at": "2026-11-27T11:24:49",
+      "first_seen_at": "2026-11-27T22:01:03.688169",
+      "last_seen_at": "2026-12-17T20:08:44.700819"
+    },
+    {
+      "id": 1181475,
+      "title": "综合银行营运部实习生",
+      "company": "汇丰环球客户服务（广东）有限公司",
+      "brand": "汇丰环球客户服务",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/iNJdO2qE7Zy1aGfni25pXQ9.png",
+      "company_tags": [
+        "foreign",
+        "listed"
+      ],
+      "url": "https://portal.careers.hsbc.com/careers/job/563774612710425",
+      "status": "open",
+      "cities": [
+        "广州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "银行",
+      "category_l3": null,
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "粤语、普通话的听说读写能力与客户沟通"
+      ],
+      "posted_at": "2026-11-27T02:02:53",
+      "first_seen_at": "2026-11-30T19:27:43.752928",
+      "last_seen_at": "2026-12-17T19:16:14.037732"
+    },
+    {
+      "id": 1177341,
+      "title": "综合银行营运部实习生",
+      "company": "汇丰环球客户服务（广东）有限公司",
+      "brand": "汇丰环球客户服务",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/iNJdO2qE7Zy1aGfni25pXQ9.png",
+      "company_tags": [
+        "foreign",
+        "listed"
+      ],
+      "url": "https://portal.careers.hsbc.com/careers/job/563774612696881",
+      "status": "open",
+      "cities": [
+        "佛山"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "佛山"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "中后台",
+      "category_l3": "合规稽查",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "粤语、普通话的听说读写能力"
+      ],
+      "posted_at": "2026-11-26T03:14:21",
+      "first_seen_at": "2026-11-27T19:27:44.339689",
+      "last_seen_at": "2026-12-17T19:16:14.037732"
+    },
+    {
+      "id": 1173179,
+      "title": "招商局智融供应链-运营审核实习生(J31816)",
+      "company": "招商局智融供应链服务有限公司",
+      "brand": "招商局智融供应链服务",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://cmhk.zhiye.com/intern/detail?jobAdId=04adf061-7362-41d8-9f46-4cf70775bb8b",
+      "status": "open",
+      "cities": [
+        "深圳",
+        "珠海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        },
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "珠海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "中后台",
+      "category_l3": "风控",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在读学生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Word、Excel 等办公软件",
+        "常用的公式",
+        "普通话标准"
+      ],
+      "posted_at": "2026-11-25T16:29:57",
+      "first_seen_at": "2026-11-25T22:16:15.120428",
+      "last_seen_at": "2026-12-17T20:09:13.944757"
+    },
+    {
+      "id": 1169870,
+      "title": "业务岗实习生",
+      "company": "北京资产管理有限公司",
+      "brand": "北京资产管理",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=228645795748908763",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "投融资",
+      "category_l3": "投资助理",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "金融学类",
+        "金融学",
+        "法律英语",
+        "管理科学与工程类",
+        "会计学"
+      ],
+      "graduation_requirement": "金融、经济、法律、财务、会计、管理等相关专业研一研二在读；",
+      "major_requirement": "金融、经济、法律、财务、会计、管理等相关专业研一研二在读；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在校生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Office办公软件",
+        "文档撰写与整理"
+      ],
+      "posted_at": "2026-11-25T14:00:00",
+      "first_seen_at": "2026-11-25T19:00:17.252539",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1171206,
+      "title": "证券服务部金融实习生",
+      "company": "汇丰控股",
+      "brand": "汇丰控股",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/iNJdO2qE7Zy1aGfni25pXQ9.png",
+      "company_tags": [
+        "foreign",
+        "listed"
+      ],
+      "url": "https://portal.careers.hsbc.com/careers/job/563774612689704",
+      "status": "open",
+      "cities": [
+        "广州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "中后台",
+      "category_l3": "清算",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "金融"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "有财务/会计实习经验者优先",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "institutional funds",
+        "financial/investment related instruments / terms",
+        "fund services operations",
+        "英语听说读写",
+        "Excel",
+        "MS Word"
+      ],
+      "posted_at": "2026-11-24T10:17:34",
+      "first_seen_at": "2026-11-25T19:27:57.051744",
+      "last_seen_at": "2026-12-17T21:22:32.924268"
+    },
+    {
+      "id": 1169495,
+      "title": "精算部-实习生岗(J15040)",
+      "company": "阳光财产保险股份有限公司",
+      "brand": "阳光财产保险",
+      "company_logo_url": null,
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://sinosigcampus.zhiye.com/intern/detail?jobAdId=36001c62-6a28-4b0d-9dfd-f51aab3502ba",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "保险",
+      "category_l3": "保险精算师",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "精算学",
+        "数学类",
+        "统计学类"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "精算、数学、统计类相关专业研究生",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "sql",
+        "sas语言",
+        "office软件"
+      ],
+      "posted_at": "2026-11-24T09:23:20",
+      "first_seen_at": "2026-11-24T22:09:24.779524",
+      "last_seen_at": "2026-12-17T22:16:42.835840"
+    },
+    {
+      "id": 1167550,
+      "title": "精算部-实习生岗(J15040)",
+      "company": "阳光财产保险股份有限公司",
+      "brand": "阳光财产保险",
+      "company_logo_url": null,
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://sunzhaopin.sinosig.com/intern/detail?jobAdId=36001c62-6a28-4b0d-9dfd-f51aab3502ba",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "保险",
+      "category_l3": "保险精算师",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "精算学",
+        "数学类",
+        "统计学类"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "学历、专业：精算、数学、统计类相关专业研究生",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "sql",
+        "sas语言",
+        "office软件"
+      ],
+      "posted_at": "2026-11-24T09:23:20",
+      "first_seen_at": "2026-11-24T19:13:57.936648",
+      "last_seen_at": "2026-12-17T19:05:05.423591"
+    },
+    {
+      "id": 1165970,
+      "title": "财险浙江-金华中支-实习生",
+      "company": "太平财险浙江分公司",
+      "brand": "太平财险浙江分公司",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://cntaiping.zhiye.com/social/detail?jobAdId=5715ec0c-2cc4-46ab-ad64-cf49b74b76b9",
+      "status": "open",
+      "cities": [
+        "金华"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "金华"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "中后台",
+      "category_l3": "合规稽查",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "金融学类",
+        "保险学",
+        "法学"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "本科及以上学历，法学、金融、保险等专业优先，中共党员优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "写作能力",
+        "沟通、表达能力",
+        "组织策划能力",
+        "协调能力"
+      ],
+      "posted_at": "2026-11-23T17:15:41",
+      "first_seen_at": "2026-11-23T21:54:23.636202",
+      "last_seen_at": "2026-12-17T20:08:44.700819"
+    },
+    {
+      "id": 1166156,
+      "title": "客户服务中心实习生岗(J22546)",
+      "company": "阳光保险集团",
+      "brand": "阳光保险集团",
+      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/e9bc30b15cc92f1c8cb7662092b8c1896add491f7ed64151419a88b5ee7c99df.ico",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://sinosigcampus.zhiye.com/campus/detail?jobAdId=5251f9a0-d996-4cbb-8dee-01502ab66fa5",
+      "status": "open",
+      "cities": [
+        "洛阳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "河南",
+          "city": "洛阳"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "保险",
+      "category_l3": "保险理赔",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "金融"
+      ],
+      "majors": [],
+      "graduation_requirement": "本科及以上学历在校学生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-11-23T11:51:16",
+      "first_seen_at": "2026-11-23T22:14:31.390283",
+      "last_seen_at": "2026-12-17T22:16:42.835840"
+    },
+    {
+      "id": 1164045,
+      "title": "客户服务中心实习生岗(J22546)",
+      "company": "阳光保险",
+      "brand": "阳光保险",
+      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/e9bc30b15cc92f1c8cb7662092b8c1896add491f7ed64151419a88b5ee7c99df.ico",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://sunzhaopin.sinosig.com/campus/detail?jobAdId=5251f9a0-d996-4cbb-8dee-01502ab66fa5",
+      "status": "open",
+      "cities": [
+        "洛阳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "河南",
+          "city": "洛阳"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "保险",
+      "category_l3": "保险理赔",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "金融"
+      ],
+      "majors": [],
+      "graduation_requirement": "本科及以上学历在校学生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-11-23T11:51:16",
+      "first_seen_at": "2026-11-23T19:14:33.975117",
+      "last_seen_at": "2026-12-17T19:05:05.423591"
+    },
+    {
+      "id": 1165961,
+      "title": "投资实习生",
+      "company": "一汽奔腾",
+      "brand": "一汽奔腾",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://wecruit.hotjob.cn/SU62d7ff10bef57c58929dbfdb/mc/position/detail?postId=6b039b8e1a94d530979eefd9&recruitType=12",
+      "status": "open",
+      "cities": [
+        "长春"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "吉林",
+          "city": "长春"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "投融资",
+      "category_l3": "投资助理",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "机械工程",
+        "车辆工程"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "统招本科及以上学历，车辆工程、机械工程、新能源化学等理工类相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "大学英语四/六级",
+        "判断分析及逻辑思维能力",
+        "口头表达和文字表达能力",
+        "人际交往和商务谈判能力"
+      ],
+      "posted_at": "2026-11-23T09:48:59",
+      "first_seen_at": "2026-11-23T20:57:16.355099",
+      "last_seen_at": "2026-12-11T17:52:17.047898"
+    },
+    {
+      "id": 1165841,
+      "title": "人寿-江西分公司实习生岗（2027）(J90835)",
+      "company": "泰康保险集团股份有限公司",
+      "brand": "泰康",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1Hi9qX3JFf8d2NMW6J1t4n1w.png",
+      "company_tags": [],
+      "url": "https://jobtaikang.zhiye.com/intern/detail?jobAdId=d0ef66e4-1d91-4c95-9a97-6cbc054c8fb1",
+      "status": "open",
+      "cities": [
+        "南昌"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江西",
+          "city": "南昌"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "保险",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "金融"
+      ],
+      "majors": [],
+      "graduation_requirement": "人寿-江西分公司实习生岗（2027）",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-11-23T09:46:49",
+      "first_seen_at": "2026-11-23T21:50:32.625722",
+      "last_seen_at": "2026-12-17T20:44:40.950367"
+    },
+    {
+      "id": 1163966,
+      "title": "资金管理实习生（资金中台方向）",
+      "company": "小红书",
+      "brand": "小红书",
+      "company_logo_url": null,
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://job.xiaohongshu.com/campus/position/23169",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "中后台",
+      "category_l3": "清算",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "金融学类",
+        "金融学",
+        "计算机类"
+      ],
+      "graduation_requirement": "全日制本科及以上学历，经济、金融、计算机相关专业；大四已保研、已获得海外院校录取，或非应届研究生优先。",
+      "major_requirement": "经济、金融、计算机相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "AI Agent／AI Coding",
+        "Skill、Tool及工作流的组织方式",
+        "SQL",
+        "Python",
+        "R",
+        "数据仓库搭建能力"
+      ],
+      "posted_at": "2026-11-23T00:00:00",
+      "first_seen_at": "2026-11-23T19:07:42.762995",
+      "last_seen_at": "2026-12-17T20:55:06.774437"
+    },
+    {
+      "id": 1160947,
+      "title": "战略投资实习生(J21814)",
+      "company": "长鑫存储",
+      "brand": "长鑫存储",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/41VCqYBfAEf2GNXrZ3RFwqg.png",
+      "company_tags": [
+        "unicorn",
+        "foreign",
+        "listed"
+      ],
+      "url": "https://cxmt.zhiye.com/intern/detail?jobAdId=8894ba01-e4bd-44c8-b397-aef046a429a9",
+      "status": "open",
+      "cities": [
+        "合肥"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "安徽",
+          "city": "合肥"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "投融资",
+      "category_l3": "投资助理",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [],
+      "graduation_requirement": "学历要求：硕士研究生及以上在读学生；",
+      "major_requirement": "专业要求：不限；",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Word、Excel、PowerPoint",
+        "数据可视化"
+      ],
+      "posted_at": "2026-11-20T16:15:35",
+      "first_seen_at": "2026-11-20T21:49:38.317507",
+      "last_seen_at": "2026-12-17T20:16:41.581448"
+    },
+    {
+      "id": 1161065,
+      "title": "人寿-深圳分公司-2027届秋招（实习）(J90487)",
+      "company": "泰康保险集团股份有限公司",
+      "brand": "泰康",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1Hi9qX3JFf8d2NMW6J1t4n1w.png",
+      "company_tags": [],
+      "url": "https://jobtaikang.zhiye.com/intern/detail?jobAdId=d16a9ee1-7d1a-413a-a5c7-b70991018fc4",
+      "status": "open",
+      "cities": [
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "保险",
+      "category_l3": null,
+      "education_min": null,
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "金融"
+      ],
+      "majors": [],
+      "graduation_requirement": "人寿-深圳分公司-2027届秋招（实习）(J90487)\n2027届校招实习生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-11-20T15:36:05",
+      "first_seen_at": "2026-11-20T21:52:32.926546",
+      "last_seen_at": "2026-12-17T20:44:40.950367"
+    },
+    {
+      "id": 1159989,
+      "title": "WeLab Bank - Intern, Wealth Management",
+      "company": "WeLab Bank",
+      "brand": "WeLab Bank",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/aKw8W4gXyRWSyjeQ4CuWzi.png",
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://welab.bamboohr.com/careers/943",
+      "status": "open",
+      "cities": [
+        "香港"
+      ],
+      "locations": [
+        {
+          "country": "HK",
+          "province": "香港特别行政区",
+          "city": "香港"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "银行",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "经济学"
+      ],
+      "graduation_requirement": "Currently pursuing or recently graduated with a degree in Finance, Economics, Business Administration, Digital Marketing or a related field.",
+      "major_requirement": "Currently pursuing or recently graduated with a degree in Finance, Economics, Business Administration, Digital Marketing or a related field.",
+      "major_status": "required",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": "Entry-level",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "analytical skills",
+        "communication skills",
+        "crafting clear and persuasive messages for varied audiences",
+        "digital tools and platforms used in financial services",
+        "organizational skills",
+        "English",
+        "Excel"
+      ],
+      "posted_at": "2026-11-20T00:00:00",
+      "first_seen_at": "2026-11-20T20:01:08.840153",
+      "last_seen_at": "2026-12-17T20:58:25.065471"
+    },
+    {
+      "id": 1158830,
+      "title": "合规类实习生",
+      "company": "民生人寿保险股份有限公司",
+      "brand": "民生人寿保险",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2LYZFYKzAA01GrHpc3C2qI2.png",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=227905413532617886",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "中后台",
+      "category_l3": "合规稽查",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "金融学类",
+        "保险学",
+        "法学",
+        "审计学"
+      ],
+      "graduation_requirement": "本科及以上在读",
+      "major_requirement": "本科及以上在读，法学、审计、风险管理、金融、保险、经济等相关专业优先。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在校生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 100,
+      "salary_max": 150,
+      "skills": [
+        "法律相关专业基础",
+        "沟通协调",
+        "文字表达能力"
+      ],
+      "posted_at": "2026-11-20T00:00:00",
+      "first_seen_at": "2026-11-20T19:00:19.150705",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1158829,
+      "title": "精算类实习生",
+      "company": "民生人寿保险股份有限公司",
+      "brand": "民生人寿保险",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2LYZFYKzAA01GrHpc3C2qI2.png",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=227905734665309339",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "保险",
+      "category_l3": "保险精算师",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "金融学类",
+        "保险学",
+        "精算学",
+        "数学类",
+        "统计学类"
+      ],
+      "graduation_requirement": "本科及以上在读",
+      "major_requirement": "精算、数学、统计、保险、金融等相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在校生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 100,
+      "salary_max": 150,
+      "skills": [
+        "建模能力",
+        "编程基础（Excel、VBA、Python 等）"
+      ],
+      "posted_at": "2026-11-20T00:00:00",
+      "first_seen_at": "2026-11-20T19:00:19.150705",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1158823,
+      "title": "战略类实习生",
+      "company": "民生人寿保险股份有限公司",
+      "brand": "民生人寿保险",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2LYZFYKzAA01GrHpc3C2qI2.png",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=227914234153929893",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "中后台",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "经济学",
+        "金融学",
+        "保险学",
+        "精算学",
+        "统计学",
+        "管理学"
+      ],
+      "graduation_requirement": "本科及以上在读",
+      "major_requirement": "本科及以上在读，金融学、保险学、精算、经济学、统计学、管理学等相关专业优先。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在校生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 100,
+      "salary_max": 150,
+      "skills": [
+        "数据分析、处理工具",
+        "文本输出和报告撰写能力"
+      ],
+      "posted_at": "2026-11-20T00:00:00",
+      "first_seen_at": "2026-11-20T19:00:19.150705",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1158821,
+      "title": "投资类实习生",
+      "company": "民生人寿保险股份有限公司",
+      "brand": "民生人寿保险",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2LYZFYKzAA01GrHpc3C2qI2.png",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=227914525641280649",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "投融资",
+      "category_l3": "投资助理",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "金融学类",
+        "投资学",
+        "数学类",
+        "统计学类"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "本科及以上在读，金融、经济、投资、财务、数学、统计等相关专业优先。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在校生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 100,
+      "salary_max": 150,
+      "skills": [],
+      "posted_at": "2026-11-20T00:00:00",
+      "first_seen_at": "2026-11-20T19:00:19.150705",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1158817,
+      "title": "核保核赔类实习生",
+      "company": "民生人寿保险股份有限公司",
+      "brand": "民生人寿保险",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2LYZFYKzAA01GrHpc3C2qI2.png",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=227903992267541892",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "保险",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "金融学",
+        "保险学",
+        "精算学",
+        "法学",
+        "数学类",
+        "统计学",
+        "信息管理与信息系统"
+      ],
+      "graduation_requirement": "本科及以上在读",
+      "major_requirement": "本科及以上在读，保险学、金融学、统计学、数学、法学、精算、信息管理等相关专业优先。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在校生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 100,
+      "salary_max": 150,
+      "skills": [
+        "保险运营流程",
+        "逻辑分析与规则梳理能力",
+        "业务规则文档撰写",
+        "流程设计"
+      ],
+      "posted_at": "2026-11-20T00:00:00",
+      "first_seen_at": "2026-11-20T19:00:19.150705",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    }
+  ]
+}
