@@ -1,7 +1,297 @@
 {
-  "updated": "2026-12-18",
-  "from": "2026-11-19",
+  "updated": "2026-12-19",
+  "from": "2026-11-20",
   "jobs": [
+    {
+      "id": 1216644,
+      "title": "人保财险-北京分公司-综合类-风控服务岗-实习生招聘(J81106)",
+      "company": "人保财险北京分公司",
+      "brand": "人保财险北京分公司",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2wjCETifyJH2B9EKG17j1Ni.ico",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://picc.zhiye.com/intern/detail?jobAdId=4d8c1556-d5b0-43d5-b81c-97d92dbf0913",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "中后台",
+      "category_l3": "风控",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "金融学类",
+        "保险学",
+        "精算学",
+        "农业经济管理类"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "保险、精算、金融、农业经济等相关专业优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-18T06:07:09",
+      "first_seen_at": "2026-12-18T21:43:00.876174",
+      "last_seen_at": "2026-12-18T21:44:24.526423"
+    },
+    {
+      "id": 1216645,
+      "title": "人保财险-北京分公司-综合类-渠道维护岗-实习生招聘（宣武支公司）(J76137)",
+      "company": "中国人保",
+      "brand": "中国人保",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2wjCETifyJH2B9EKG17j1Ni.ico",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://picc.zhiye.com/intern/detail?jobAdId=f1ff9e50-778a-4c42-bfe9-fb305090ae83",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "保险",
+      "category_l3": null,
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "保险学"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "保险等相关专业优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-18T06:03:05",
+      "first_seen_at": "2026-12-18T21:43:00.876174",
+      "last_seen_at": "2026-12-18T21:44:11.004653"
+    },
+    {
+      "id": 1215915,
+      "title": "项目实习生-投资支持岗(J20034)",
+      "company": "中金浦成投资有限公司",
+      "brand": "中金浦成投资",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3lvwhP30KZqU3I2wsf1q909j.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://cicc.zhiye.com/social/detail?jobAdId=4374d566-8c73-42be-9ff0-09b46d783f50",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "投融资",
+      "category_l3": "投资助理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "经济学类",
+        "金融学类",
+        "数学类",
+        "计算机类",
+        "工商管理类",
+        "工商管理",
+        "会计学",
+        "审计学",
+        "资产评估"
+      ],
+      "graduation_requirement": "本科大三及以上学历在读学生",
+      "major_requirement": "本科大三及以上学历在读学生，具有理工科类（特别是数学、计算机）、经济学类（特别是金融、经济）、工商管理类（特别是会计学、工商管理、审计学、资产评估）及不动产相关专业背景优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "MS Office",
+        "iFind等数据库",
+        "行业研究",
+        "财务分析",
+        "估值建模",
+        "金融、财务基础",
+        "数据分析能力",
+        "商务写作"
+      ],
+      "posted_at": "2026-12-18T01:47:43",
+      "first_seen_at": "2026-12-18T20:11:10.908161",
+      "last_seen_at": "2026-12-18T20:12:29.715716"
+    },
+    {
+      "id": 1215814,
+      "title": "China Student Programme INSH",
+      "company": "汇丰控股",
+      "brand": "汇丰控股",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/iNJdO2qE7Zy1aGfni25pXQ9.png",
+      "company_tags": [
+        "foreign",
+        "listed"
+      ],
+      "url": "https://portal.careers.hsbc.com/careers/job/563774612857535",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "中后台",
+      "category_l3": "合规稽查",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "法学"
+      ],
+      "graduation_requirement": "Currently pursuing a bachelor's or master's degree in law, Finance, Accounting, Business Administration, or a related field.\nExpected graduation in 2026 or later.",
+      "major_requirement": "Currently pursuing a bachelor's or master's degree in law, Finance, Accounting, Business Administration, or a related field.",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "unknown",
+      "experience_requirement": null,
+      "graduation_years": [
+        2026
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Mandarin (written and spoken)",
+        "English communication skills (professional proficiency)",
+        "analytical and research skills",
+        "interpret complex regulatory texts",
+        "Microsoft Office (Excel, PowerPoint, Word)",
+        "data visualization tools"
+      ],
+      "posted_at": "2026-12-17T23:30:23",
+      "first_seen_at": "2026-12-18T20:00:05.683209",
+      "last_seen_at": "2026-12-18T20:01:19.905392"
+    },
+    {
+      "id": 1216284,
+      "title": "航运市场部-航运产业服务岗实习生",
+      "company": "天津东疆港产城投资集团有限公司",
+      "brand": "天津东疆港产城投资集团",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=231973682589730959",
+      "status": "open",
+      "cities": [
+        "天津"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "天津",
+          "city": "天津"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "中后台",
+      "category_l3": null,
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "金融学类",
+        "法学",
+        "交通运输类",
+        "海事管理"
+      ],
+      "graduation_requirement": "学历专业：在校硕士研究生及以上学历，海事管理、船舶、法学、交通、金融、融资租赁等相关专业。",
+      "major_requirement": "在校硕士研究生及以上学历，海事管理、船舶、法学、交通、金融、融资租赁等相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在校生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 2500,
+      "salary_max": 2500,
+      "skills": [],
+      "posted_at": "2026-12-17T16:00:00",
+      "first_seen_at": "2026-12-18T20:56:22.557193",
+      "last_seen_at": "2026-12-18T20:58:47.923621"
+    },
     {
       "id": 1213677,
       "title": "Operations Intern",
@@ -49,7 +339,7 @@
       ],
       "posted_at": "2026-12-17T08:32:58",
       "first_seen_at": "2026-12-17T19:23:42.997283",
-      "last_seen_at": "2026-12-17T19:24:27.288927"
+      "last_seen_at": "2026-12-18T19:26:01.613209"
     },
     {
       "id": 1211333,
@@ -96,7 +386,7 @@
       "skills": [],
       "posted_at": "2026-12-16T03:26:23",
       "first_seen_at": "2026-12-16T19:18:43.494206",
-      "last_seen_at": "2026-12-17T19:18:13.491279"
+      "last_seen_at": "2026-12-18T19:19:06.904167"
     },
     {
       "id": 1210651,
@@ -152,7 +442,7 @@
       ],
       "posted_at": "2026-12-15T06:40:36",
       "first_seen_at": "2026-12-15T21:09:59.298377",
-      "last_seen_at": "2026-12-17T21:07:57.850806"
+      "last_seen_at": "2026-12-18T21:11:01.731345"
     },
     {
       "id": 1208809,
@@ -208,7 +498,7 @@
       ],
       "posted_at": "2026-12-15T01:44:30.281000",
       "first_seen_at": "2026-12-15T19:12:29.820189",
-      "last_seen_at": "2026-12-17T19:11:01.081552"
+      "last_seen_at": "2026-12-18T19:14:44.660808"
     },
     {
       "id": 1212089,
@@ -266,7 +556,7 @@
       ],
       "posted_at": "2026-12-14T20:58:19",
       "first_seen_at": "2026-12-16T20:28:19.351338",
-      "last_seen_at": "2026-12-17T19:16:14.037732"
+      "last_seen_at": "2026-12-18T20:00:05.683209"
     },
     {
       "id": 1213545,
@@ -322,7 +612,7 @@
       ],
       "posted_at": "2026-12-14T17:03:19.188000",
       "first_seen_at": "2026-12-17T19:18:58.724229",
-      "last_seen_at": "2026-12-17T20:20:03.696216"
+      "last_seen_at": "2026-12-18T19:21:04.443503"
     },
     {
       "id": 1209899,
@@ -395,7 +685,7 @@
       "skills": [],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T20:30:39.362751",
-      "last_seen_at": "2026-12-17T19:58:19.990014"
+      "last_seen_at": "2026-12-18T20:38:23.374664"
     },
     {
       "id": 1209826,
@@ -461,7 +751,7 @@
       ],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T20:23:21.854544",
-      "last_seen_at": "2026-12-17T20:30:30.921376"
+      "last_seen_at": "2026-12-18T20:22:35.484278"
     },
     {
       "id": 1207746,
@@ -518,7 +808,7 @@
       "skills": [],
       "posted_at": "2026-12-14T11:17:59",
       "first_seen_at": "2026-12-14T21:04:41.275400",
-      "last_seen_at": "2026-12-17T20:56:20.353850"
+      "last_seen_at": "2026-12-18T21:00:45.854684"
     },
     {
       "id": 1206927,
@@ -567,7 +857,7 @@
       ],
       "posted_at": "2026-12-14T10:09:40",
       "first_seen_at": "2026-12-14T19:29:23.672492",
-      "last_seen_at": "2026-12-17T19:23:42.997283"
+      "last_seen_at": "2026-12-18T19:26:01.613209"
     },
     {
       "id": 1203635,
@@ -622,7 +912,7 @@
       ],
       "posted_at": "2026-12-11T10:35:42",
       "first_seen_at": "2026-12-11T14:21:58.047010",
-      "last_seen_at": "2026-12-17T20:02:41.278400"
+      "last_seen_at": "2026-12-18T20:11:10.908161"
     },
     {
       "id": 1203636,
@@ -680,7 +970,7 @@
       ],
       "posted_at": "2026-12-11T10:17:51",
       "first_seen_at": "2026-12-11T14:21:58.047010",
-      "last_seen_at": "2026-12-17T20:02:41.278400"
+      "last_seen_at": "2026-12-18T20:11:10.908161"
     },
     {
       "id": 1205015,
@@ -743,7 +1033,7 @@
       ],
       "posted_at": "2026-12-11T04:35:44",
       "first_seen_at": "2026-12-11T20:46:16.717455",
-      "last_seen_at": "2026-12-17T19:33:15.384698"
+      "last_seen_at": "2026-12-18T20:42:23.450034"
     },
     {
       "id": 1205016,
@@ -805,7 +1095,7 @@
       ],
       "posted_at": "2026-12-11T04:22:21",
       "first_seen_at": "2026-12-11T20:46:16.717455",
-      "last_seen_at": "2026-12-17T19:33:15.384698"
+      "last_seen_at": "2026-12-18T20:42:23.450034"
     },
     {
       "id": 1202326,
@@ -855,7 +1145,7 @@
       "skills": [],
       "posted_at": "2026-12-10T08:01:10",
       "first_seen_at": "2026-12-10T20:21:58.562759",
-      "last_seen_at": "2026-12-17T19:05:05.423591"
+      "last_seen_at": "2026-12-18T19:05:04.878925"
     },
     {
       "id": 1201785,
@@ -906,7 +1196,7 @@
       ],
       "posted_at": "2026-12-10T00:00:00",
       "first_seen_at": "2026-12-10T19:14:21.253624",
-      "last_seen_at": "2026-12-17T19:45:21.000433"
+      "last_seen_at": "2026-12-18T19:26:30.589433"
     },
     {
       "id": 1202190,
@@ -949,7 +1239,7 @@
       ],
       "posted_at": "2026-12-09T21:37:32",
       "first_seen_at": "2026-12-10T20:06:11.917647",
-      "last_seen_at": "2026-12-17T20:34:12.383900"
+      "last_seen_at": "2026-12-18T20:08:23.866585"
     },
     {
       "id": 1202189,
@@ -990,7 +1280,7 @@
       ],
       "posted_at": "2026-12-09T21:35:59",
       "first_seen_at": "2026-12-10T20:06:11.917647",
-      "last_seen_at": "2026-12-17T20:34:12.383900"
+      "last_seen_at": "2026-12-18T20:08:23.866585"
     },
     {
       "id": 1202511,
@@ -1052,7 +1342,7 @@
       ],
       "posted_at": "2026-12-09T19:25:09",
       "first_seen_at": "2026-12-10T20:37:14.791831",
-      "last_seen_at": "2026-12-17T19:35:14.967514"
+      "last_seen_at": "2026-12-18T21:00:23.718690"
     },
     {
       "id": 1202754,
@@ -1108,7 +1398,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T21:06:57.578150",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1200614,
@@ -1169,7 +1459,7 @@
       ],
       "posted_at": "2026-12-09T03:14:08",
       "first_seen_at": "2026-12-09T20:46:16.381529",
-      "last_seen_at": "2026-12-17T19:33:15.384698"
+      "last_seen_at": "2026-12-18T20:42:23.450034"
     },
     {
       "id": 1199078,
@@ -1220,7 +1510,7 @@
       ],
       "posted_at": "2026-12-09T00:00:00",
       "first_seen_at": "2026-12-09T19:20:11.253202",
-      "last_seen_at": "2026-12-17T19:54:02.327066"
+      "last_seen_at": "2026-12-18T19:41:11.518129"
     },
     {
       "id": 1200004,
@@ -1279,7 +1569,7 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T20:10:52.148500",
-      "last_seen_at": "2026-12-17T20:58:25.065471"
+      "last_seen_at": "2026-12-18T21:06:24.274578"
     },
     {
       "id": 1198994,
@@ -1357,7 +1647,7 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T19:10:53.868870",
-      "last_seen_at": "2026-12-17T20:40:52.023531"
+      "last_seen_at": "2026-12-18T20:54:24.556455"
     },
     {
       "id": 1198558,
@@ -1419,7 +1709,7 @@
       ],
       "posted_at": "2026-12-08T04:11:20",
       "first_seen_at": "2026-12-08T21:10:51.430924",
-      "last_seen_at": "2026-12-17T19:35:14.967514"
+      "last_seen_at": "2026-12-18T21:00:23.718690"
     },
     {
       "id": 1197581,
@@ -1476,7 +1766,7 @@
       ],
       "posted_at": "2026-12-07T22:17:52",
       "first_seen_at": "2026-12-08T20:06:22.860994",
-      "last_seen_at": "2026-12-17T20:34:12.383900"
+      "last_seen_at": "2026-12-18T20:08:23.866585"
     },
     {
       "id": 1194453,
@@ -1527,7 +1817,7 @@
       "skills": [],
       "posted_at": "2026-12-07T07:17:32",
       "first_seen_at": "2026-12-07T19:14:55.729547",
-      "last_seen_at": "2026-12-17T19:09:56.586214"
+      "last_seen_at": "2026-12-18T19:24:52.663916"
     },
     {
       "id": 1194549,
@@ -1594,7 +1884,7 @@
       ],
       "posted_at": "2026-12-07T05:02:52.884000",
       "first_seen_at": "2026-12-07T19:18:57.694565",
-      "last_seen_at": "2026-12-17T19:11:01.081552"
+      "last_seen_at": "2026-12-18T19:14:44.660808"
     },
     {
       "id": 1194495,
@@ -1643,7 +1933,7 @@
       "skills": [],
       "posted_at": "2026-12-07T01:00:16",
       "first_seen_at": "2026-12-07T19:16:59.766290",
-      "last_seen_at": "2026-12-17T19:13:11.794281"
+      "last_seen_at": "2026-12-18T19:13:18.617718"
     },
     {
       "id": 1194108,
@@ -1697,7 +1987,7 @@
       ],
       "posted_at": "2026-12-06T03:09:03",
       "first_seen_at": "2026-12-06T21:46:42.943025",
-      "last_seen_at": "2026-12-17T20:44:40.950367"
+      "last_seen_at": "2026-12-18T20:54:46.633541"
     },
     {
       "id": 1192351,
@@ -1748,7 +2038,7 @@
       ],
       "posted_at": "2026-12-04T00:00:00",
       "first_seen_at": "2026-12-04T19:45:45.749326",
-      "last_seen_at": "2026-12-17T19:54:02.327066"
+      "last_seen_at": "2026-12-18T19:41:11.518129"
     },
     {
       "id": 1186690,
@@ -1807,7 +2097,7 @@
       ],
       "posted_at": "2026-12-03T06:38:56",
       "first_seen_at": "2026-12-03T17:01:51.590947",
-      "last_seen_at": "2026-12-17T20:02:41.278400"
+      "last_seen_at": "2026-12-18T20:11:10.908161"
     },
     {
       "id": 1186141,
@@ -1863,7 +2153,7 @@
       ],
       "posted_at": "2026-12-02T16:00:00",
       "first_seen_at": "2026-12-03T16:35:26.601516",
-      "last_seen_at": "2026-12-17T19:22:30.115354"
+      "last_seen_at": "2026-12-18T19:23:10.726423"
     },
     {
       "id": 1187459,
@@ -1918,7 +2208,7 @@
       ],
       "posted_at": "2026-12-02T02:20:55",
       "first_seen_at": "2026-12-03T17:36:26.009325",
-      "last_seen_at": "2026-12-17T20:03:06.973385"
+      "last_seen_at": "2026-12-18T20:07:31.199954"
     },
     {
       "id": 1190491,
@@ -1977,7 +2267,7 @@
       ],
       "posted_at": "2026-12-01T07:59:00",
       "first_seen_at": "2026-12-03T18:47:01.815916",
-      "last_seen_at": "2026-12-17T20:56:20.353850"
+      "last_seen_at": "2026-12-18T21:00:45.854684"
     },
     {
       "id": 1186900,
@@ -2032,7 +2322,7 @@
       "skills": [],
       "posted_at": "2026-12-01T02:01:44",
       "first_seen_at": "2026-12-03T17:13:51.532655",
-      "last_seen_at": "2026-12-17T20:08:44.700819"
+      "last_seen_at": "2026-12-18T20:16:59.478226"
     },
     {
       "id": 1183516,
@@ -2089,7 +2379,7 @@
       ],
       "posted_at": "2026-11-30T19:23:08",
       "first_seen_at": "2026-11-30T22:25:45.687534",
-      "last_seen_at": "2026-12-17T20:02:41.278400"
+      "last_seen_at": "2026-12-18T20:11:10.908161"
     },
     {
       "id": 1183372,
@@ -2143,7 +2433,7 @@
       ],
       "posted_at": "2026-11-30T17:39:11",
       "first_seen_at": "2026-11-30T22:06:27.110405",
-      "last_seen_at": "2026-12-17T20:44:40.950367"
+      "last_seen_at": "2026-12-18T20:54:46.633541"
     },
     {
       "id": 1183005,
@@ -2195,7 +2485,7 @@
       ],
       "posted_at": "2026-11-30T17:29:53",
       "first_seen_at": "2026-11-30T21:27:21.270679",
-      "last_seen_at": "2026-12-17T19:54:02.327066"
+      "last_seen_at": "2026-12-18T19:41:11.518129"
     },
     {
       "id": 1183002,
@@ -2246,7 +2536,7 @@
       ],
       "posted_at": "2026-11-30T17:29:53",
       "first_seen_at": "2026-11-30T21:26:53.049070",
-      "last_seen_at": "2026-12-17T19:45:21.000433"
+      "last_seen_at": "2026-12-18T19:26:30.589433"
     },
     {
       "id": 1183518,
@@ -2314,7 +2604,7 @@
       ],
       "posted_at": "2026-11-30T16:23:25",
       "first_seen_at": "2026-11-30T22:25:45.687534",
-      "last_seen_at": "2026-12-17T20:02:41.278400"
+      "last_seen_at": "2026-12-18T20:11:10.908161"
     },
     {
       "id": 1183798,
@@ -2368,72 +2658,7 @@
       ],
       "posted_at": "2026-11-30T10:05:37",
       "first_seen_at": "2026-11-30T23:21:46.680897",
-      "last_seen_at": "2026-12-17T21:10:51.800539"
-    },
-    {
-      "id": 1181718,
-      "title": "Global Delivery Intern",
-      "company": "State Street",
-      "brand": "State Street",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/olWBU2DQLFx27A4Pt1uDbXV.ico",
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://careers.statestreet.com/global/en/job/STSTGLOBALR801671EXTERNALENGLOBAL/Global-Delivery-Intern",
-      "status": "open",
-      "cities": [
-        "杭州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "杭州"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "金融",
-      "subcategory": "中后台",
-      "category_l3": null,
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "经济学"
-      ],
-      "graduation_requirement": "We are looking for 2027 graduates to join our internship program.\nBachelor’s degree or above, graduate in 2027.\nThis is an intern program only for 2027 graduates, we do not guarantee to convert to full-time Employee, interns with excellent performance will be provided priority to be converted to regular employee if FTE headcount available after graduation.",
-      "major_requirement": "Degree in Accounting, Finance, Economy, or related field is an asset.",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "critical thinking",
-        "problem solving",
-        "decision making skills",
-        "asset management experience, including investment operations",
-        "financial market and instruments, including equity, fixed income, swap, OTC derivatives, etc.",
-        "English communication (especially written)",
-        "presentation skills to audiences of different sizes and levels of seniority",
-        "communication skills (oral and written) in English",
-        "Microsoft Office",
-        "Excel",
-        "Word"
-      ],
-      "posted_at": "2026-11-30T00:00:00",
-      "first_seen_at": "2026-11-30T19:42:39.827637",
-      "last_seen_at": "2026-12-17T20:30:30.921376"
+      "last_seen_at": "2026-12-18T21:21:01.219646"
     },
     {
       "id": 1181717,
@@ -2493,71 +2718,7 @@
       ],
       "posted_at": "2026-11-30T00:00:00",
       "first_seen_at": "2026-11-30T19:42:39.827637",
-      "last_seen_at": "2026-12-17T20:30:30.921376"
-    },
-    {
-      "id": 1181714,
-      "title": "Global Delivery Intern",
-      "company": "State Street",
-      "brand": "State Street",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/olWBU2DQLFx27A4Pt1uDbXV.ico",
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://careers.statestreet.com/global/en/job/STSTGLOBALR801658EXTERNALENGLOBAL/Global-Delivery-Intern",
-      "status": "open",
-      "cities": [
-        "杭州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "杭州"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "金融",
-      "subcategory": "中后台",
-      "category_l3": null,
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "经济学"
-      ],
-      "graduation_requirement": "We are looking for 2027 graduates to join our internship program.\nBachelor’s degree or above, graduate in 2027.\nThis is an intern program only for 2027 graduates, we do not guarantee to convert to full-time Employee, interns with excellent performance will be provided priority to be converted to regular employee if FTE headcount available after graduation.",
-      "major_requirement": "Degree in Accounting, Finance, Economy, or related field is an asset.",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "critical thinking",
-        "problem solving",
-        "decision making",
-        "asset management",
-        "investment operations",
-        "financial market and instruments, including equity, fixed income, swap, OTC derivatives, etc.",
-        "English communication (especially written)",
-        "presentation skills",
-        "communication skills (oral and written) in English",
-        "Microsoft Office, especially Excel and Word"
-      ],
-      "posted_at": "2026-11-30T00:00:00",
-      "first_seen_at": "2026-11-30T19:42:39.827637",
-      "last_seen_at": "2026-12-17T20:30:30.921376"
+      "last_seen_at": "2026-12-18T20:22:35.484278"
     },
     {
       "id": 1181690,
@@ -2620,7 +2781,132 @@
       ],
       "posted_at": "2026-11-30T00:00:00",
       "first_seen_at": "2026-11-30T19:42:39.827637",
-      "last_seen_at": "2026-12-17T20:30:30.921376"
+      "last_seen_at": "2026-12-18T20:22:35.484278"
+    },
+    {
+      "id": 1181678,
+      "title": "Global Delivery Intern",
+      "company": "State Street",
+      "brand": "State Street",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/olWBU2DQLFx27A4Pt1uDbXV.ico",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://careers.statestreet.com/global/en/job/STSTGLOBALR801669EXTERNALENGLOBAL/Global-Delivery-Intern",
+      "status": "open",
+      "cities": [
+        "杭州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "中后台",
+      "category_l3": "清算",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "经济学"
+      ],
+      "graduation_requirement": "We are looking for 2027 graduates to join our internship program.\nBachelor’s degree or above, graduate in 2027.\nThis is an intern program only for 2027 graduates, we do not guarantee to convert to full-time Employee, interns with excellent performance will be provided priority to be converted to regular employee if FTE headcount available after graduation.",
+      "major_requirement": "Degree in Accounting, Finance, Economy, or related field is an asset.",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "Extensive asset management experience, including investment operations.",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "critical thinking",
+        "problem solving",
+        "decision making skills",
+        "asset management",
+        "investment operations",
+        "financial market and instruments, including equity, fixed income, swap, OTC derivatives",
+        "English communication (especially written)",
+        "presentation skills",
+        "communication skills (oral and written) in English",
+        "PC skills (Microsoft Office, especially Excel and Word)"
+      ],
+      "posted_at": "2026-11-30T00:00:00",
+      "first_seen_at": "2026-11-30T19:42:39.827637",
+      "last_seen_at": "2026-12-18T20:22:35.484278"
+    },
+    {
+      "id": 1181672,
+      "title": "Global Delivery Intern",
+      "company": "State Street",
+      "brand": "State Street",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/olWBU2DQLFx27A4Pt1uDbXV.ico",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://careers.statestreet.com/global/en/job/STSTGLOBALR801650EXTERNALENGLOBAL/Global-Delivery-Intern",
+      "status": "open",
+      "cities": [
+        "杭州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "中后台",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "经济学"
+      ],
+      "graduation_requirement": "We are looking for 2027 graduates to join our internship program.\nBachelor’s degree or above, graduate in 2027.\nThis is an intern program only for 2027 graduates, we do not guarantee to convert to full-time Employee, interns with excellent performance will be provided priority to be converted to regular employee if FTE headcount available after graduation.",
+      "major_requirement": "Degree in Accounting, Finance, Economy, or related field is an asset.",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "English communication (especially written)",
+        "presentation skills",
+        "financial market and instruments, including equity, fixed income, swap, OTC derivatives, etc.",
+        "communication skills (oral and written) in English",
+        "Microsoft Office",
+        "Excel",
+        "Word"
+      ],
+      "posted_at": "2026-11-30T00:00:00",
+      "first_seen_at": "2026-11-30T19:42:39.827637",
+      "last_seen_at": "2026-12-18T20:22:35.484278"
     },
     {
       "id": 1177276,
@@ -2680,7 +2966,7 @@
       ],
       "posted_at": "2026-11-27T14:31:04",
       "first_seen_at": "2026-11-27T19:16:35.527505",
-      "last_seen_at": "2026-12-17T19:33:15.384698"
+      "last_seen_at": "2026-12-18T20:42:23.450034"
     },
     {
       "id": 1178929,
@@ -2736,7 +3022,7 @@
       ],
       "posted_at": "2026-11-27T11:24:49",
       "first_seen_at": "2026-11-27T22:01:03.688169",
-      "last_seen_at": "2026-12-17T20:08:44.700819"
+      "last_seen_at": "2026-12-18T20:16:59.478226"
     },
     {
       "id": 1181475,
@@ -2788,7 +3074,7 @@
       ],
       "posted_at": "2026-11-27T02:02:53",
       "first_seen_at": "2026-11-30T19:27:43.752928",
-      "last_seen_at": "2026-12-17T19:16:14.037732"
+      "last_seen_at": "2026-12-18T20:00:05.683209"
     },
     {
       "id": 1177341,
@@ -2840,7 +3126,7 @@
       ],
       "posted_at": "2026-11-26T03:14:21",
       "first_seen_at": "2026-11-27T19:27:44.339689",
-      "last_seen_at": "2026-12-17T19:16:14.037732"
+      "last_seen_at": "2026-12-18T20:00:05.683209"
     },
     {
       "id": 1173179,
@@ -2897,7 +3183,7 @@
       ],
       "posted_at": "2026-11-25T16:29:57",
       "first_seen_at": "2026-11-25T22:16:15.120428",
-      "last_seen_at": "2026-12-17T20:09:13.944757"
+      "last_seen_at": "2026-12-18T20:17:39.930307"
     },
     {
       "id": 1169870,
@@ -2953,7 +3239,7 @@
       ],
       "posted_at": "2026-11-25T14:00:00",
       "first_seen_at": "2026-11-25T19:00:17.252539",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1171206,
@@ -3010,7 +3296,7 @@
       ],
       "posted_at": "2026-11-24T10:17:34",
       "first_seen_at": "2026-11-25T19:27:57.051744",
-      "last_seen_at": "2026-12-17T21:22:32.924268"
+      "last_seen_at": "2026-12-18T20:00:05.683209"
     },
     {
       "id": 1169495,
@@ -3068,7 +3354,7 @@
       ],
       "posted_at": "2026-11-24T09:23:20",
       "first_seen_at": "2026-11-24T22:09:24.779524",
-      "last_seen_at": "2026-12-17T22:16:42.835840"
+      "last_seen_at": "2026-12-18T22:24:45.747678"
     },
     {
       "id": 1167550,
@@ -3126,7 +3412,7 @@
       ],
       "posted_at": "2026-11-24T09:23:20",
       "first_seen_at": "2026-11-24T19:13:57.936648",
-      "last_seen_at": "2026-12-17T19:05:05.423591"
+      "last_seen_at": "2026-12-18T19:05:04.878925"
     },
     {
       "id": 1165970,
@@ -3185,7 +3471,7 @@
       ],
       "posted_at": "2026-11-23T17:15:41",
       "first_seen_at": "2026-11-23T21:54:23.636202",
-      "last_seen_at": "2026-12-17T20:08:44.700819"
+      "last_seen_at": "2026-12-18T20:16:59.478226"
     },
     {
       "id": 1166156,
@@ -3235,7 +3521,7 @@
       "skills": [],
       "posted_at": "2026-11-23T11:51:16",
       "first_seen_at": "2026-11-23T22:14:31.390283",
-      "last_seen_at": "2026-12-17T22:16:42.835840"
+      "last_seen_at": "2026-12-18T22:24:45.747678"
     },
     {
       "id": 1164045,
@@ -3285,7 +3571,7 @@
       "skills": [],
       "posted_at": "2026-11-23T11:51:16",
       "first_seen_at": "2026-11-23T19:14:33.975117",
-      "last_seen_at": "2026-12-17T19:05:05.423591"
+      "last_seen_at": "2026-12-18T19:05:04.878925"
     },
     {
       "id": 1165961,
@@ -3389,7 +3675,7 @@
       "skills": [],
       "posted_at": "2026-11-23T09:46:49",
       "first_seen_at": "2026-11-23T21:50:32.625722",
-      "last_seen_at": "2026-12-17T20:44:40.950367"
+      "last_seen_at": "2026-12-18T20:54:46.633541"
     },
     {
       "id": 1163966,
@@ -3449,7 +3735,7 @@
       ],
       "posted_at": "2026-11-23T00:00:00",
       "first_seen_at": "2026-11-23T19:07:42.762995",
-      "last_seen_at": "2026-12-17T20:55:06.774437"
+      "last_seen_at": "2026-12-18T20:45:14.474968"
     },
     {
       "id": 1160947,
@@ -3504,7 +3790,7 @@
       ],
       "posted_at": "2026-11-20T16:15:35",
       "first_seen_at": "2026-11-20T21:49:38.317507",
-      "last_seen_at": "2026-12-17T20:16:41.581448"
+      "last_seen_at": "2026-12-18T20:24:42.910119"
     },
     {
       "id": 1161065,
@@ -3553,7 +3839,7 @@
       "skills": [],
       "posted_at": "2026-11-20T15:36:05",
       "first_seen_at": "2026-11-20T21:52:32.926546",
-      "last_seen_at": "2026-12-17T20:44:40.950367"
+      "last_seen_at": "2026-12-18T20:54:46.633541"
     },
     {
       "id": 1159989,
@@ -3612,7 +3898,7 @@
       ],
       "posted_at": "2026-11-20T00:00:00",
       "first_seen_at": "2026-11-20T20:01:08.840153",
-      "last_seen_at": "2026-12-17T20:58:25.065471"
+      "last_seen_at": "2026-12-18T21:06:24.274578"
     },
     {
       "id": 1158830,
@@ -3668,7 +3954,7 @@
       ],
       "posted_at": "2026-11-20T00:00:00",
       "first_seen_at": "2026-11-20T19:00:19.150705",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1158829,
@@ -3724,7 +4010,7 @@
       ],
       "posted_at": "2026-11-20T00:00:00",
       "first_seen_at": "2026-11-20T19:00:19.150705",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1158823,
@@ -3781,7 +4067,7 @@
       ],
       "posted_at": "2026-11-20T00:00:00",
       "first_seen_at": "2026-11-20T19:00:19.150705",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1158821,
@@ -3833,7 +4119,7 @@
       "skills": [],
       "posted_at": "2026-11-20T00:00:00",
       "first_seen_at": "2026-11-20T19:00:19.150705",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1158817,
@@ -3893,7 +4179,7 @@
       ],
       "posted_at": "2026-11-20T00:00:00",
       "first_seen_at": "2026-11-20T19:00:19.150705",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     }
   ]
 }

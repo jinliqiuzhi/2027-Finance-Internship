@@ -1,8 +1,8 @@
 # 2027 金融银行保险实习岗位清单（每日更新）
 
-最近 30 天企业官网新发布的金融银行保险方向的实习岗位（含银行、保险、投融资与金融中后台岗位），共 69 个，每天自动更新。
+最近 30 天企业官网新发布的金融银行保险方向的实习岗位（含银行、保险、投融资与金融中后台岗位），共 74 个，每天自动更新。
 
-最近更新：2026-12-18（北京时间）
+最近更新：2026-12-19（北京时间）
 
 > 一份简历批量投递这些岗位：[锦鲤求职 AI 自动网申](https://jinliqiuzhi.com/auto-apply.html?utm_source=github&utm_medium=readme_cta&utm_campaign=2027_finance_internship)，AI 帮你在企业官网填表，登录、验证码和最终提交由你本人确认。
 
@@ -50,15 +50,18 @@
 
 ## 目录
 
-- [中后台](#中后台)（35）
-- [保险](#保险)（14）
-- [投融资](#投融资)（11）
+- [中后台](#中后台)（38）
+- [保险](#保险)（15）
+- [投融资](#投融资)（12）
 - [银行](#银行)（9）
 
 ## 中后台
 
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
 |---|---|---|---|---|---|
+| 人保财险北京分公司 | 人保财险-北京分公司-综合类-风控服务岗-实习生招聘(J81106) | 北京 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1216644.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0) |
+| 汇丰控股 | China Student Programme INSH | 上海 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1215814.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0) |
+| 天津东疆港产城投资集团 | 航运市场部-航运产业服务岗实习生 | 天津 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1216284.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0) |
 | HashKey Group | Operations Intern | — | 2026-12-17 | — | [投递](https://jinliqiuzhi.com/jobs/1213677.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0) |
 | 申万菱信基金管理 | 基金会计岗实习生 | 上海 | 2026-12-15 | — | [投递](https://jinliqiuzhi.com/jobs/1210651.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0) |
 | 抖音集团 | 金融资产池管理实习生 - 财经业务 | 北京 | 2026-12-15 | — | [投递](https://jinliqiuzhi.com/jobs/1208809.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0) |
@@ -82,10 +85,10 @@
 | 中国平安 | 产品数据统计与归档实习生 | 深圳 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1190491.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0) |
 | 中国太平 | 内控合规岗 | 深圳 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1186900.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0) |
 | 长城基金 | 产品运维日常实习生 | 深圳 | 2026-11-30 | — | [投递](https://jinliqiuzhi.com/jobs/1183798.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0) |
-| State Street | Global Delivery Intern | 杭州 | 2026-11-30 | — | [投递](https://jinliqiuzhi.com/jobs/1181718.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0) |
 | State Street | Global Delivery Intern | 杭州 | 2026-11-30 | — | [投递](https://jinliqiuzhi.com/jobs/1181717.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0) |
-| State Street | Global Delivery Intern | 杭州 | 2026-11-30 | — | [投递](https://jinliqiuzhi.com/jobs/1181714.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0) |
 | State Street | Global Delivery Intern | 杭州 | 2026-11-30 | — | [投递](https://jinliqiuzhi.com/jobs/1181690.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0) |
+| State Street | Global Delivery Intern | 杭州 | 2026-11-30 | — | [投递](https://jinliqiuzhi.com/jobs/1181678.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0) |
+| State Street | Global Delivery Intern | 杭州 | 2026-11-30 | — | [投递](https://jinliqiuzhi.com/jobs/1181672.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0) |
 | 滴滴 | 风控实习生-国际化(MJ020906) | 上海 | 2026-11-27 | — | [投递](https://jinliqiuzhi.com/jobs/1177276.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0) |
 | 汇丰环球客户服务 | 综合银行营运部实习生 | 佛山 | 2026-11-26 | — | [投递](https://jinliqiuzhi.com/jobs/1177341.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0) |
 | 招商局智融供应链服务 | 招商局智融供应链-运营审核实习生(J31816) | 深圳、珠海 | 2026-11-26 | — | [投递](https://jinliqiuzhi.com/jobs/1173179.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0) |
@@ -99,6 +102,7 @@
 
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
 |---|---|---|---|---|---|
+| 中国人保 | 人保财险-北京分公司-综合类-渠道维护岗-实习生招聘（宣武支公司）(J76137) | 北京 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1216645.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%BF%9D%E9%99%A9) |
 | 阳光保险 | 客户服务中心实习生岗(J22602) | 新乡 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1202326.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%BF%9D%E9%99%A9) |
 | Allianz Insurance | 2027 Winter Internship Program - Finance Function Intern | — | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1202190.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%BF%9D%E9%99%A9) |
 | Allianz Insurance | 契約部-實習生(2027/3/2~6/30) | — | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1202189.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%BF%9D%E9%99%A9) |
@@ -118,6 +122,7 @@
 
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
 |---|---|---|---|---|---|
+| 中金浦成投资 | 项目实习生-投资支持岗(J20034) | 北京 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1215915.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E6%8A%95%E8%9E%8D%E8%B5%84) |
 | 快手 | 【留用实习】资本市场沟通专员 | 北京 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1202511.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E6%8A%95%E8%9E%8D%E8%B5%84) |
 | 国机资本控股 | 国机基金投资业务部实习生 | 北京 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1202754.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E6%8A%95%E8%9E%8D%E8%B5%84) |
 | 华为 | 企业发展分析员 | 深圳、北京、上海 | 2026-12-09 | — | [投递](https://jinliqiuzhi.com/jobs/1198994.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E6%8A%95%E8%9E%8D%E8%B5%84) |
