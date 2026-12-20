@@ -1,8 +1,8 @@
 # 2027 金融银行保险实习岗位清单（每日更新）
 
-最近 30 天企业官网新发布的金融银行保险方向的实习岗位（含银行、保险、投融资与金融中后台岗位），共 74 个，每天自动更新。
+最近 30 天企业官网新发布的金融银行保险方向的实习岗位（含银行、保险、投融资与金融中后台岗位），共 65 个，每天自动更新。
 
-最近更新：2026-12-19（北京时间）
+最近更新：2026-12-20（北京时间）
 
 > 一份简历批量投递这些岗位：[锦鲤求职 AI 自动网申](https://jinliqiuzhi.com/auto-apply.html?utm_source=github&utm_medium=readme_cta&utm_campaign=2027_finance_internship)，AI 帮你在企业官网填表，登录、验证码和最终提交由你本人确认。
 
@@ -50,10 +50,10 @@
 
 ## 目录
 
-- [中后台](#中后台)（38）
-- [保险](#保险)（15）
-- [投融资](#投融资)（12）
-- [银行](#银行)（9）
+- [中后台](#中后台)（36）
+- [保险](#保险)（12）
+- [投融资](#投融资)（9）
+- [银行](#银行)（8）
 
 ## 中后台
 
@@ -95,8 +95,6 @@
 | 汇丰控股 | 证券服务部金融实习生 | 广州 | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1171206.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0) |
 | 太平财险浙江分公司 | 财险浙江-金华中支-实习生 | 金华 | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1165970.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0) |
 | 小红书 | 资金管理实习生（资金中台方向） | 上海 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1163966.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0) |
-| 民生人寿保险 | 合规类实习生 | 上海 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1158830.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0) |
-| 民生人寿保险 | 战略类实习生 | 上海 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1158823.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0) |
 
 ## 保险
 
@@ -114,9 +112,6 @@
 | 阳光保险集团 | 客户服务中心实习生岗(J22546) | 洛阳 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1166156.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%BF%9D%E9%99%A9) |
 | 阳光保险 | 客户服务中心实习生岗(J22546) | 洛阳 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1164045.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%BF%9D%E9%99%A9) |
 | 泰康 | 人寿-江西分公司实习生岗（2027）(J90835) | 南昌 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1165841.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%BF%9D%E9%99%A9) |
-| 泰康 | 人寿-深圳分公司-2027届秋招（实习）(J90487) | 深圳 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1161065.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%BF%9D%E9%99%A9) |
-| 民生人寿保险 | 精算类实习生 | 上海 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1158829.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%BF%9D%E9%99%A9) |
-| 民生人寿保险 | 核保核赔类实习生 | 上海 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1158817.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%BF%9D%E9%99%A9) |
 
 ## 投融资
 
@@ -124,7 +119,6 @@
 |---|---|---|---|---|---|
 | 中金浦成投资 | 项目实习生-投资支持岗(J20034) | 北京 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1215915.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E6%8A%95%E8%9E%8D%E8%B5%84) |
 | 快手 | 【留用实习】资本市场沟通专员 | 北京 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1202511.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E6%8A%95%E8%9E%8D%E8%B5%84) |
-| 国机资本控股 | 国机基金投资业务部实习生 | 北京 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1202754.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E6%8A%95%E8%9E%8D%E8%B5%84) |
 | 华为 | 企业发展分析员 | 深圳、北京、上海 | 2026-12-09 | — | [投递](https://jinliqiuzhi.com/jobs/1198994.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E6%8A%95%E8%9E%8D%E8%B5%84) |
 | 海南财金银河私募基金管理 | 投资部实习生 | 海口 | 2026-12-07 | — | [投递](https://jinliqiuzhi.com/jobs/1194495.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E6%8A%95%E8%9E%8D%E8%B5%84) |
 | 中金浦成投资 | 项目实习生-投资研究支持(J19441) | 北京 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1183516.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E6%8A%95%E8%9E%8D%E8%B5%84) |
@@ -132,8 +126,6 @@
 | 中金浦成投资 | 项目实习生-投资支持(J19459) | 北京 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1183518.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E6%8A%95%E8%9E%8D%E8%B5%84) |
 | 北京资产管理 | 业务岗实习生 | 北京 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1169870.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E6%8A%95%E8%9E%8D%E8%B5%84) |
 | 一汽奔腾 | 投资实习生 | 长春 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1165961.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E6%8A%95%E8%9E%8D%E8%B5%84) |
-| 长鑫存储 | 战略投资实习生(J21814) | 合肥 | 2026-11-21 | — | [投递](https://jinliqiuzhi.com/jobs/1160947.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E6%8A%95%E8%9E%8D%E8%B5%84) |
-| 民生人寿保险 | 投资类实习生 | 上海 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1158821.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E6%8A%95%E8%9E%8D%E8%B5%84) |
 
 ## 银行
 
@@ -147,7 +139,6 @@
 | 汇丰银行 | 中国学生计划-对公团队支持-daily intern | 北京 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1183005.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E9%93%B6%E8%A1%8C) |
 | 汇丰银行 | 中国学生计划-对公团队支持-daily intern | 北京 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1183002.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E9%93%B6%E8%A1%8C) |
 | 汇丰环球客户服务 | 综合银行营运部实习生 | 广州 | 2026-11-27 | — | [投递](https://jinliqiuzhi.com/jobs/1181475.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E9%93%B6%E8%A1%8C) |
-| WeLab Bank | WeLab Bank - Intern, Wealth Management | 香港 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1159989.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E9%93%B6%E8%A1%8C) |
 
 ## 说明
 
