@@ -1,7 +1,117 @@
 {
-  "updated": "2026-12-21",
-  "from": "2026-11-22",
+  "updated": "2026-12-22",
+  "from": "2026-11-23",
   "jobs": [
+    {
+      "id": 1218798,
+      "title": "银川分行实习生",
+      "company": "平安银行银川分行",
+      "brand": "平安银行",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/19eU062Lch9i4cHFoG4A0mSI.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://campus.pingan.com/positionDetail?positionId=cfd9ec3f270a3255b6a065f69a728dba",
+      "status": "open",
+      "cities": [
+        "银川"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "宁夏",
+          "city": "银川"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "银行",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "经济学",
+        "金融学",
+        "管理学"
+      ],
+      "graduation_requirement": "未毕业的境内外院校在校大学生。",
+      "major_requirement": "本科及以上学历，专业不限，金融学、经济学、管理学等专业或复合知识背景优先。",
+      "major_status": "unrestricted",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-21T08:44:36",
+      "first_seen_at": "2026-12-21T20:53:14.040452",
+      "last_seen_at": "2026-12-21T20:54:14.229266"
+    },
+    {
+      "id": 1219372,
+      "title": "【日常实习】合规助理（AI提效方向）- 杨浦",
+      "company": "上海磐松私募基金管理有限公司",
+      "brand": "上海磐松私募基金管理",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/31ng6l3EXhVs3tKAZchB4eT.png",
+      "company_tags": [],
+      "url": "https://pinestoneasset.zhiye.com/intern/detail?jobAdId=48ae0910-5977-4d13-b589-4342ca3c0c61",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "中后台",
+      "category_l3": "合规稽查",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "金融学类",
+        "法学类",
+        "法学",
+        "计算机类"
+      ],
+      "graduation_requirement": "此岗位面向2028届及以后毕业生。",
+      "major_requirement": "本科及以上学历在读，法学、金融、泛商科、计算机等相关专业均可；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在读学生",
+      "graduation_years": [
+        2028
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 150,
+      "salary_max": 200,
+      "skills": [
+        "Vibe Coding",
+        "Codex、Claude Code 等 AI Coding 工具的实际使用经验"
+      ],
+      "posted_at": "2026-12-21T03:59:12",
+      "first_seen_at": "2026-12-21T22:13:22.553415",
+      "last_seen_at": "2026-12-21T22:14:45.283236"
+    },
     {
       "id": 1216644,
       "title": "人保财险-北京分公司-综合类-风控服务岗-实习生招聘(J81106)",
@@ -55,7 +165,7 @@
       "skills": [],
       "posted_at": "2026-12-18T06:07:09",
       "first_seen_at": "2026-12-18T21:43:00.876174",
-      "last_seen_at": "2026-12-20T21:44:19.905246"
+      "last_seen_at": "2026-12-21T21:48:22.737758"
     },
     {
       "id": 1216645,
@@ -107,7 +217,7 @@
       "skills": [],
       "posted_at": "2026-12-18T06:03:05",
       "first_seen_at": "2026-12-18T21:43:00.876174",
-      "last_seen_at": "2026-12-20T21:44:19.905246"
+      "last_seen_at": "2026-12-21T21:48:22.737758"
     },
     {
       "id": 1215915,
@@ -175,7 +285,7 @@
       ],
       "posted_at": "2026-12-18T01:47:43",
       "first_seen_at": "2026-12-18T20:11:10.908161",
-      "last_seen_at": "2026-12-20T20:09:02.985924"
+      "last_seen_at": "2026-12-21T20:11:13.723019"
     },
     {
       "id": 1215814,
@@ -236,7 +346,7 @@
       ],
       "posted_at": "2026-12-17T23:30:23",
       "first_seen_at": "2026-12-18T20:00:05.683209",
-      "last_seen_at": "2026-12-20T19:16:07.417219"
+      "last_seen_at": "2026-12-21T19:43:49.919931"
     },
     {
       "id": 1216284,
@@ -290,7 +400,7 @@
       "skills": [],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T20:56:22.557193",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1213677,
@@ -339,7 +449,7 @@
       ],
       "posted_at": "2026-12-17T08:32:58",
       "first_seen_at": "2026-12-17T19:23:42.997283",
-      "last_seen_at": "2026-12-20T20:03:51.895249"
+      "last_seen_at": "2026-12-21T19:25:30.484993"
     },
     {
       "id": 1211333,
@@ -386,7 +496,7 @@
       "skills": [],
       "posted_at": "2026-12-16T03:26:23",
       "first_seen_at": "2026-12-16T19:18:43.494206",
-      "last_seen_at": "2026-12-20T19:19:09.550404"
+      "last_seen_at": "2026-12-21T19:19:21.602497"
     },
     {
       "id": 1210651,
@@ -442,14 +552,14 @@
       ],
       "posted_at": "2026-12-15T06:40:36",
       "first_seen_at": "2026-12-15T21:09:59.298377",
-      "last_seen_at": "2026-12-21T00:03:22.975367"
+      "last_seen_at": "2026-12-21T21:16:36.108498"
     },
     {
       "id": 1208809,
       "title": "金融资产池管理实习生 - 财经业务",
       "company": "抖音集团",
       "brand": "抖音集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4DiWEy4C2xx52vsNXM2llCPW.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/33YlcY3exEpJ1aK8WQ2pkJdd.png",
       "company_tags": [
         "internet",
         "unicorn"
@@ -498,7 +608,7 @@
       ],
       "posted_at": "2026-12-15T01:44:30.281000",
       "first_seen_at": "2026-12-15T19:12:29.820189",
-      "last_seen_at": "2026-12-20T19:14:35.795987"
+      "last_seen_at": "2026-12-21T19:10:16.289244"
     },
     {
       "id": 1212089,
@@ -556,7 +666,7 @@
       ],
       "posted_at": "2026-12-14T20:58:19",
       "first_seen_at": "2026-12-16T20:28:19.351338",
-      "last_seen_at": "2026-12-20T19:16:07.417219"
+      "last_seen_at": "2026-12-21T19:43:49.919931"
     },
     {
       "id": 1213545,
@@ -612,14 +722,14 @@
       ],
       "posted_at": "2026-12-14T17:03:19.188000",
       "first_seen_at": "2026-12-17T19:18:58.724229",
-      "last_seen_at": "2026-12-20T19:19:01.630683"
+      "last_seen_at": "2026-12-21T19:21:31.653742"
     },
     {
       "id": 1209899,
       "title": "实习生(A004713)",
       "company": "中信银行",
       "brand": "中信银行",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4jQsjKKrosdCYsxK5V99e.png",
       "company_tags": [
         "listed"
       ],
@@ -685,73 +795,7 @@
       "skills": [],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T20:30:39.362751",
-      "last_seen_at": "2026-12-20T20:32:47.697664"
-    },
-    {
-      "id": 1209826,
-      "title": "Global Delivery Intern",
-      "company": "State Street",
-      "brand": "State Street",
-      "company_logo_url": null,
-      "company_tags": [],
-      "url": "https://careers.statestreet.com/global/en/job/STSTGLOBALR801676EXTERNALENGLOBAL/Global-Delivery-Intern",
-      "status": "open",
-      "cities": [
-        "杭州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "杭州"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "金融",
-      "subcategory": "中后台",
-      "category_l3": "清算",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [],
-      "majors": [
-        "经济学"
-      ],
-      "graduation_requirement": "We are looking for 2027 graduates to join our internship program.\nBachelor’s degree or above, graduate in 2027.\nThis is an intern program only for 2027 graduates, we do not guarantee to convert to full-time Employee, interns with excellent performance will be provided priority to be converted to regular employee if FTE headcount available after graduation.",
-      "major_requirement": "Degree in Accounting, Finance, Economy, or related field is an asset.",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "critical thinking",
-        "problem solving",
-        "decision making",
-        "asset management experience",
-        "investment operations",
-        "financial market and instruments",
-        "equity",
-        "fixed income",
-        "swap",
-        "OTC derivatives",
-        "English communication (especially written)",
-        "presentation skills",
-        "communication skills (oral and written) in English",
-        "Microsoft Office",
-        "Excel",
-        "Word"
-      ],
-      "posted_at": "2026-12-14T16:00:00",
-      "first_seen_at": "2026-12-15T20:23:21.854544",
-      "last_seen_at": "2026-12-20T20:38:26.744266"
+      "last_seen_at": "2026-12-21T20:32:23.332700"
     },
     {
       "id": 1207746,
@@ -808,7 +852,7 @@
       "skills": [],
       "posted_at": "2026-12-14T11:17:59",
       "first_seen_at": "2026-12-14T21:04:41.275400",
-      "last_seen_at": "2026-12-20T20:01:18.641289"
+      "last_seen_at": "2026-12-21T20:53:14.040452"
     },
     {
       "id": 1206927,
@@ -857,7 +901,7 @@
       ],
       "posted_at": "2026-12-14T10:09:40",
       "first_seen_at": "2026-12-14T19:29:23.672492",
-      "last_seen_at": "2026-12-20T20:03:51.895249"
+      "last_seen_at": "2026-12-21T19:25:30.484993"
     },
     {
       "id": 1203635,
@@ -912,7 +956,7 @@
       ],
       "posted_at": "2026-12-11T10:35:42",
       "first_seen_at": "2026-12-11T14:21:58.047010",
-      "last_seen_at": "2026-12-20T20:09:02.985924"
+      "last_seen_at": "2026-12-21T20:11:13.723019"
     },
     {
       "id": 1203636,
@@ -970,7 +1014,7 @@
       ],
       "posted_at": "2026-12-11T10:17:51",
       "first_seen_at": "2026-12-11T14:21:58.047010",
-      "last_seen_at": "2026-12-20T20:09:02.985924"
+      "last_seen_at": "2026-12-21T20:11:13.723019"
     },
     {
       "id": 1205015,
@@ -1033,7 +1077,7 @@
       ],
       "posted_at": "2026-12-11T04:35:44",
       "first_seen_at": "2026-12-11T20:46:16.717455",
-      "last_seen_at": "2026-12-20T20:50:23.350657"
+      "last_seen_at": "2026-12-21T20:40:41.637547"
     },
     {
       "id": 1205016,
@@ -1095,7 +1139,7 @@
       ],
       "posted_at": "2026-12-11T04:22:21",
       "first_seen_at": "2026-12-11T20:46:16.717455",
-      "last_seen_at": "2026-12-20T20:50:23.350657"
+      "last_seen_at": "2026-12-21T20:40:41.637547"
     },
     {
       "id": 1202326,
@@ -1145,7 +1189,7 @@
       "skills": [],
       "posted_at": "2026-12-10T08:01:10",
       "first_seen_at": "2026-12-10T20:21:58.562759",
-      "last_seen_at": "2026-12-20T19:05:02.280522"
+      "last_seen_at": "2026-12-21T19:05:09.100501"
     },
     {
       "id": 1201785,
@@ -1196,50 +1240,7 @@
       ],
       "posted_at": "2026-12-10T00:00:00",
       "first_seen_at": "2026-12-10T19:14:21.253624",
-      "last_seen_at": "2026-12-19T19:43:54.707745"
-    },
-    {
-      "id": 1202190,
-      "title": "2027 Winter Internship Program - Finance Function Intern",
-      "company": "Allianz Insurance",
-      "brand": "Allianz Insurance",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/JV7gZVIflVJLCdy3iJw2p.ico",
-      "company_tags": [],
-      "url": "https://careers.allianz.com/global/en/job/AISAIPGB111596EXTERNALENGLOBAL/2027-Winter-Internship-Program-Finance-Function-Intern",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "intern",
-      "category": "金融",
-      "subcategory": "保险",
-      "category_l3": null,
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "金融"
-      ],
-      "majors": [
-        "经济学"
-      ],
-      "graduation_requirement": "Current undergraduate or graduate students; both local and international students are welcome (international students must obtain a work permit in advance)",
-      "major_requirement": "Majors in Business, Economics, Finance, Actuarial Science, Statistics, Law, Political Science or related fields are preferred",
-      "major_status": "unknown",
-      "overseas_students": true,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 33000,
-      "salary_max": 33000,
-      "skills": [
-        "generative AI tool (e.g. ChatGPT)"
-      ],
-      "posted_at": "2026-12-09T21:37:32",
-      "first_seen_at": "2026-12-10T20:06:11.917647",
-      "last_seen_at": "2026-12-20T20:34:13.210709"
+      "last_seen_at": "2026-12-21T19:14:42.927614"
     },
     {
       "id": 1202189,
@@ -1280,7 +1281,7 @@
       ],
       "posted_at": "2026-12-09T21:35:59",
       "first_seen_at": "2026-12-10T20:06:11.917647",
-      "last_seen_at": "2026-12-20T20:34:13.210709"
+      "last_seen_at": "2026-12-21T20:04:47.039444"
     },
     {
       "id": 1202511,
@@ -1342,7 +1343,7 @@
       ],
       "posted_at": "2026-12-09T19:25:09",
       "first_seen_at": "2026-12-10T20:37:14.791831",
-      "last_seen_at": "2026-12-20T21:10:22.968985"
+      "last_seen_at": "2026-12-21T20:35:14.272639"
     },
     {
       "id": 1200614,
@@ -1403,7 +1404,7 @@
       ],
       "posted_at": "2026-12-09T03:14:08",
       "first_seen_at": "2026-12-09T20:46:16.381529",
-      "last_seen_at": "2026-12-20T20:50:23.350657"
+      "last_seen_at": "2026-12-21T20:40:41.637547"
     },
     {
       "id": 1199078,
@@ -1454,7 +1455,7 @@
       ],
       "posted_at": "2026-12-09T00:00:00",
       "first_seen_at": "2026-12-09T19:20:11.253202",
-      "last_seen_at": "2026-12-20T19:20:25.844017"
+      "last_seen_at": "2026-12-21T19:15:17.427324"
     },
     {
       "id": 1200004,
@@ -1513,7 +1514,7 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T20:10:52.148500",
-      "last_seen_at": "2026-12-20T19:51:18.715112"
+      "last_seen_at": "2026-12-21T20:28:46.182071"
     },
     {
       "id": 1198994,
@@ -1591,7 +1592,7 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T19:10:53.868870",
-      "last_seen_at": "2026-12-20T21:02:24.713196"
+      "last_seen_at": "2026-12-21T20:54:24.392516"
     },
     {
       "id": 1198558,
@@ -1653,7 +1654,7 @@
       ],
       "posted_at": "2026-12-08T04:11:20",
       "first_seen_at": "2026-12-08T21:10:51.430924",
-      "last_seen_at": "2026-12-20T21:10:22.968985"
+      "last_seen_at": "2026-12-21T20:35:14.272639"
     },
     {
       "id": 1197581,
@@ -1710,14 +1711,14 @@
       ],
       "posted_at": "2026-12-07T22:17:52",
       "first_seen_at": "2026-12-08T20:06:22.860994",
-      "last_seen_at": "2026-12-20T20:34:13.210709"
+      "last_seen_at": "2026-12-21T20:04:47.039444"
     },
     {
       "id": 1194453,
       "title": "风险管理综合岗（实习生）",
       "company": "东亚前海证券有限责任公司",
       "brand": "东亚前海证券",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/N9zEozpqvW2SfJUR4eUjwy.png",
       "company_tags": [
         "foreign"
       ],
@@ -1761,14 +1762,14 @@
       "skills": [],
       "posted_at": "2026-12-07T07:17:32",
       "first_seen_at": "2026-12-07T19:14:55.729547",
-      "last_seen_at": "2026-12-20T19:10:10.918842"
+      "last_seen_at": "2026-12-21T19:28:21.997805"
     },
     {
       "id": 1194549,
       "title": "风险策略实习生 - 国际支付",
       "company": "字节跳动",
       "brand": "字节跳动",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4DiWEy4C2xx52vsNXM2llCPW.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/33YlcY3exEpJ1aK8WQ2pkJdd.png",
       "company_tags": [
         "internet",
         "unicorn"
@@ -1828,7 +1829,7 @@
       ],
       "posted_at": "2026-12-07T05:02:52.884000",
       "first_seen_at": "2026-12-07T19:18:57.694565",
-      "last_seen_at": "2026-12-20T19:14:35.795987"
+      "last_seen_at": "2026-12-21T19:10:16.289244"
     },
     {
       "id": 1194495,
@@ -1877,7 +1878,7 @@
       "skills": [],
       "posted_at": "2026-12-07T01:00:16",
       "first_seen_at": "2026-12-07T19:16:59.766290",
-      "last_seen_at": "2026-12-20T19:13:13.957904"
+      "last_seen_at": "2026-12-21T19:13:25.650446"
     },
     {
       "id": 1194108,
@@ -1931,7 +1932,7 @@
       ],
       "posted_at": "2026-12-06T03:09:03",
       "first_seen_at": "2026-12-06T21:46:42.943025",
-      "last_seen_at": "2026-12-20T20:54:48.040887"
+      "last_seen_at": "2026-12-21T21:00:49.969248"
     },
     {
       "id": 1192351,
@@ -1982,7 +1983,7 @@
       ],
       "posted_at": "2026-12-04T00:00:00",
       "first_seen_at": "2026-12-04T19:45:45.749326",
-      "last_seen_at": "2026-12-20T19:20:25.844017"
+      "last_seen_at": "2026-12-21T19:15:17.427324"
     },
     {
       "id": 1186690,
@@ -2041,7 +2042,7 @@
       ],
       "posted_at": "2026-12-03T06:38:56",
       "first_seen_at": "2026-12-03T17:01:51.590947",
-      "last_seen_at": "2026-12-20T20:09:02.985924"
+      "last_seen_at": "2026-12-21T20:11:13.723019"
     },
     {
       "id": 1186141,
@@ -2097,7 +2098,7 @@
       ],
       "posted_at": "2026-12-02T16:00:00",
       "first_seen_at": "2026-12-03T16:35:26.601516",
-      "last_seen_at": "2026-12-20T19:22:46.164181"
+      "last_seen_at": "2026-12-21T19:23:10.844794"
     },
     {
       "id": 1187459,
@@ -2152,7 +2153,7 @@
       ],
       "posted_at": "2026-12-02T02:20:55",
       "first_seen_at": "2026-12-03T17:36:26.009325",
-      "last_seen_at": "2026-12-20T21:38:46.284168"
+      "last_seen_at": "2026-12-21T20:20:21.164193"
     },
     {
       "id": 1190491,
@@ -2211,14 +2212,14 @@
       ],
       "posted_at": "2026-12-01T07:59:00",
       "first_seen_at": "2026-12-03T18:47:01.815916",
-      "last_seen_at": "2026-12-20T20:01:18.641289"
+      "last_seen_at": "2026-12-21T20:53:14.040452"
     },
     {
       "id": 1186900,
       "title": "内控合规岗",
       "company": "中国太平",
       "brand": "中国太平",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4C8VS62dW1kn1u8WBP35jb7I.png",
       "company_tags": [
         "soe",
         "listed"
@@ -2266,7 +2267,7 @@
       "skills": [],
       "posted_at": "2026-12-01T02:01:44",
       "first_seen_at": "2026-12-03T17:13:51.532655",
-      "last_seen_at": "2026-12-20T20:14:22.668893"
+      "last_seen_at": "2026-12-21T20:17:38.973089"
     },
     {
       "id": 1183516,
@@ -2323,7 +2324,7 @@
       ],
       "posted_at": "2026-11-30T19:23:08",
       "first_seen_at": "2026-11-30T22:25:45.687534",
-      "last_seen_at": "2026-12-20T20:09:02.985924"
+      "last_seen_at": "2026-12-21T20:11:13.723019"
     },
     {
       "id": 1183372,
@@ -2377,7 +2378,7 @@
       ],
       "posted_at": "2026-11-30T17:39:11",
       "first_seen_at": "2026-11-30T22:06:27.110405",
-      "last_seen_at": "2026-12-20T20:54:48.040887"
+      "last_seen_at": "2026-12-21T21:00:49.969248"
     },
     {
       "id": 1183005,
@@ -2429,7 +2430,7 @@
       ],
       "posted_at": "2026-11-30T17:29:53",
       "first_seen_at": "2026-11-30T21:27:21.270679",
-      "last_seen_at": "2026-12-20T19:20:25.844017"
+      "last_seen_at": "2026-12-21T19:15:17.427324"
     },
     {
       "id": 1183002,
@@ -2480,7 +2481,7 @@
       ],
       "posted_at": "2026-11-30T17:29:53",
       "first_seen_at": "2026-11-30T21:26:53.049070",
-      "last_seen_at": "2026-12-19T19:43:54.707745"
+      "last_seen_at": "2026-12-21T19:14:42.927614"
     },
     {
       "id": 1183518,
@@ -2548,7 +2549,7 @@
       ],
       "posted_at": "2026-11-30T16:23:25",
       "first_seen_at": "2026-11-30T22:25:45.687534",
-      "last_seen_at": "2026-12-20T20:09:02.985924"
+      "last_seen_at": "2026-12-21T20:11:13.723019"
     },
     {
       "id": 1183798,
@@ -2602,7 +2603,7 @@
       ],
       "posted_at": "2026-11-30T10:05:37",
       "first_seen_at": "2026-11-30T23:21:46.680897",
-      "last_seen_at": "2026-12-20T21:24:58.390034"
+      "last_seen_at": "2026-12-21T21:29:02.137730"
     },
     {
       "id": 1181717,
@@ -2662,134 +2663,7 @@
       ],
       "posted_at": "2026-11-30T00:00:00",
       "first_seen_at": "2026-11-30T19:42:39.827637",
-      "last_seen_at": "2026-12-20T20:38:26.744266"
-    },
-    {
-      "id": 1181690,
-      "title": "Global Delivery Intern",
-      "company": "State Street",
-      "brand": "State Street",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/olWBU2DQLFx27A4Pt1uDbXV.ico",
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://careers.statestreet.com/global/en/job/STSTGLOBALR801643EXTERNALENGLOBAL/Global-Delivery-Intern",
-      "status": "open",
-      "cities": [
-        "杭州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "杭州"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "金融",
-      "subcategory": "中后台",
-      "category_l3": null,
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "经济学"
-      ],
-      "graduation_requirement": "We are looking for 2027 graduates to join our internship program.\nBachelor’s degree or above, graduate in 2027.\nThis is an intern program only for 2027 graduates, we do not guarantee to convert to full-time Employee, interns with excellent performance will be provided priority to be converted to regular employee if FTE headcount available after graduation.",
-      "major_requirement": "Degree in Accounting, Finance, Economy, or related field is an asset.",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "critical thinking",
-        "problem solving",
-        "decision making skills",
-        "asset management experience, including investment operations",
-        "financial market and instruments, including equity, fixed income, swap, OTC derivatives",
-        "English communication (especially written)",
-        "presentation skills",
-        "communication skills (oral and written) in English",
-        "PC skills (Microsoft Office, especially Excel and Word)"
-      ],
-      "posted_at": "2026-11-30T00:00:00",
-      "first_seen_at": "2026-11-30T19:42:39.827637",
-      "last_seen_at": "2026-12-20T20:38:26.744266"
-    },
-    {
-      "id": 1181678,
-      "title": "Global Delivery Intern",
-      "company": "State Street",
-      "brand": "State Street",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/olWBU2DQLFx27A4Pt1uDbXV.ico",
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://careers.statestreet.com/global/en/job/STSTGLOBALR801669EXTERNALENGLOBAL/Global-Delivery-Intern",
-      "status": "open",
-      "cities": [
-        "杭州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "杭州"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "金融",
-      "subcategory": "中后台",
-      "category_l3": "清算",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "经济学"
-      ],
-      "graduation_requirement": "We are looking for 2027 graduates to join our internship program.\nBachelor’s degree or above, graduate in 2027.\nThis is an intern program only for 2027 graduates, we do not guarantee to convert to full-time Employee, interns with excellent performance will be provided priority to be converted to regular employee if FTE headcount available after graduation.",
-      "major_requirement": "Degree in Accounting, Finance, Economy, or related field is an asset.",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "Extensive asset management experience, including investment operations.",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "critical thinking",
-        "problem solving",
-        "decision making skills",
-        "asset management",
-        "investment operations",
-        "financial market and instruments, including equity, fixed income, swap, OTC derivatives",
-        "English communication (especially written)",
-        "presentation skills",
-        "communication skills (oral and written) in English",
-        "PC skills (Microsoft Office, especially Excel and Word)"
-      ],
-      "posted_at": "2026-11-30T00:00:00",
-      "first_seen_at": "2026-11-30T19:42:39.827637",
-      "last_seen_at": "2026-12-20T20:38:26.744266"
+      "last_seen_at": "2026-12-21T20:03:21.261659"
     },
     {
       "id": 1181672,
@@ -2850,7 +2724,7 @@
       ],
       "posted_at": "2026-11-30T00:00:00",
       "first_seen_at": "2026-11-30T19:42:39.827637",
-      "last_seen_at": "2026-12-20T20:38:26.744266"
+      "last_seen_at": "2026-12-21T20:03:21.261659"
     },
     {
       "id": 1177276,
@@ -2910,14 +2784,14 @@
       ],
       "posted_at": "2026-11-27T14:31:04",
       "first_seen_at": "2026-11-27T19:16:35.527505",
-      "last_seen_at": "2026-12-20T20:50:23.350657"
+      "last_seen_at": "2026-12-21T20:40:41.637547"
     },
     {
       "id": 1178929,
       "title": "太平人寿广西分公司-桂林中支-银行保险部实习生岗",
       "company": "太平人寿广西分公司",
       "brand": "中国太平",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4C8VS62dW1kn1u8WBP35jb7I.png",
       "company_tags": [
         "soe",
         "listed"
@@ -2966,7 +2840,7 @@
       ],
       "posted_at": "2026-11-27T11:24:49",
       "first_seen_at": "2026-11-27T22:01:03.688169",
-      "last_seen_at": "2026-12-20T20:14:22.668893"
+      "last_seen_at": "2026-12-21T20:17:38.973089"
     },
     {
       "id": 1181475,
@@ -3018,7 +2892,7 @@
       ],
       "posted_at": "2026-11-27T02:02:53",
       "first_seen_at": "2026-11-30T19:27:43.752928",
-      "last_seen_at": "2026-12-20T19:16:07.417219"
+      "last_seen_at": "2026-12-21T19:43:49.919931"
     },
     {
       "id": 1177341,
@@ -3070,7 +2944,7 @@
       ],
       "posted_at": "2026-11-26T03:14:21",
       "first_seen_at": "2026-11-27T19:27:44.339689",
-      "last_seen_at": "2026-12-20T19:16:07.417219"
+      "last_seen_at": "2026-12-21T19:43:49.919931"
     },
     {
       "id": 1173179,
@@ -3127,7 +3001,7 @@
       ],
       "posted_at": "2026-11-25T16:29:57",
       "first_seen_at": "2026-11-25T22:16:15.120428",
-      "last_seen_at": "2026-12-20T20:15:01.670221"
+      "last_seen_at": "2026-12-21T20:18:16.771138"
     },
     {
       "id": 1169870,
@@ -3183,7 +3057,7 @@
       ],
       "posted_at": "2026-11-25T14:00:00",
       "first_seen_at": "2026-11-25T19:00:17.252539",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1171206,
@@ -3240,7 +3114,7 @@
       ],
       "posted_at": "2026-11-24T10:17:34",
       "first_seen_at": "2026-11-25T19:27:57.051744",
-      "last_seen_at": "2026-12-20T19:16:07.417219"
+      "last_seen_at": "2026-12-21T19:43:49.919931"
     },
     {
       "id": 1169495,
@@ -3298,7 +3172,7 @@
       ],
       "posted_at": "2026-11-24T09:23:20",
       "first_seen_at": "2026-11-24T22:09:24.779524",
-      "last_seen_at": "2026-12-20T22:23:25.236864"
+      "last_seen_at": "2026-12-21T22:24:43.601904"
     },
     {
       "id": 1167550,
@@ -3356,14 +3230,14 @@
       ],
       "posted_at": "2026-11-24T09:23:20",
       "first_seen_at": "2026-11-24T19:13:57.936648",
-      "last_seen_at": "2026-12-20T19:05:02.280522"
+      "last_seen_at": "2026-12-21T19:05:09.100501"
     },
     {
       "id": 1165970,
       "title": "财险浙江-金华中支-实习生",
       "company": "太平财险浙江分公司",
       "brand": "太平财险浙江分公司",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4C8VS62dW1kn1u8WBP35jb7I.png",
       "company_tags": [
         "soe",
         "listed"
@@ -3415,7 +3289,7 @@
       ],
       "posted_at": "2026-11-23T17:15:41",
       "first_seen_at": "2026-11-23T21:54:23.636202",
-      "last_seen_at": "2026-12-20T20:14:22.668893"
+      "last_seen_at": "2026-12-21T20:17:38.973089"
     },
     {
       "id": 1166156,
@@ -3465,7 +3339,7 @@
       "skills": [],
       "posted_at": "2026-11-23T11:51:16",
       "first_seen_at": "2026-11-23T22:14:31.390283",
-      "last_seen_at": "2026-12-20T22:23:25.236864"
+      "last_seen_at": "2026-12-21T22:24:43.601904"
     },
     {
       "id": 1164045,
@@ -3515,14 +3389,14 @@
       "skills": [],
       "posted_at": "2026-11-23T11:51:16",
       "first_seen_at": "2026-11-23T19:14:33.975117",
-      "last_seen_at": "2026-12-20T19:05:02.280522"
+      "last_seen_at": "2026-12-21T19:05:09.100501"
     },
     {
       "id": 1165961,
       "title": "投资实习生",
       "company": "一汽奔腾",
       "brand": "一汽奔腾",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/a0k6r3i5Ohr33x1vE2NiulI.png",
       "company_tags": [],
       "url": "https://wecruit.hotjob.cn/SU62d7ff10bef57c58929dbfdb/mc/position/detail?postId=6b039b8e1a94d530979eefd9&recruitType=12",
       "status": "open",
@@ -3619,7 +3493,7 @@
       "skills": [],
       "posted_at": "2026-11-23T09:46:49",
       "first_seen_at": "2026-11-23T21:50:32.625722",
-      "last_seen_at": "2026-12-20T20:54:48.040887"
+      "last_seen_at": "2026-12-21T21:00:49.969248"
     },
     {
       "id": 1163966,
@@ -3679,7 +3553,7 @@
       ],
       "posted_at": "2026-11-23T00:00:00",
       "first_seen_at": "2026-11-23T19:07:42.762995",
-      "last_seen_at": "2026-12-20T21:24:23.278178"
+      "last_seen_at": "2026-12-21T20:44:42.558386"
     }
   ]
 }

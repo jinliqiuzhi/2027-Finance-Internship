@@ -1,8 +1,8 @@
 # 2027 金融银行保险实习岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的金融银行保险方向的实习岗位（含银行、保险、投融资与金融中后台岗位），兼顾 2026 届春招补录与 2027 届实习，共 **65** 个，每天自动更新。
+最近 30 天企业官网新发布的金融银行保险方向的实习岗位（含银行、保险、投融资与金融中后台岗位），兼顾 2026 届春招补录与 2027 届实习，共 **63** 个，每天自动更新。
 
-最近更新：**2026-12-21**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-22**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>65</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/finance.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_finance_internship">锦鲤求职 · 金融银行保险实习全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>63</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/finance.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_finance_internship">锦鲤求职 · 金融银行保险实习全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/jobs/industries/finance.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_finance_internship">
@@ -30,15 +30,16 @@
 
 ## 目录
 
-- [中后台](#中后台)（36）
-- [保险](#保险)（12）
+- [中后台](#中后台)（34）
+- [保险](#保险)（11）
+- [银行](#银行)（9）
 - [投融资](#投融资)（9）
-- [银行](#银行)（8）
 
 ## 中后台
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **上海磐松私募基金管理** | **[【日常实习】合规助理（AI提效方向）- 杨浦](https://jinliqiuzhi.com/jobs/1219372.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0)** | 上海 | 2026-12-21 | — |
 | **人保财险北京分公司** | **[人保财险-北京分公司-综合类-风控服务岗-实习生招聘(J81106)](https://jinliqiuzhi.com/jobs/1216644.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0)** | 北京 | 2026-12-18 | — |
 | **汇丰控股** | **[China Student Programme INSH](https://jinliqiuzhi.com/jobs/1215814.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0)** | 上海 | 2026-12-18 | — |
 | **天津东疆港产城投资集团** | **[航运市场部-航运产业服务岗实习生](https://jinliqiuzhi.com/jobs/1216284.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0)** | 天津 | 2026-12-18 | — |
@@ -47,7 +48,6 @@
 | **抖音集团** | **[金融资产池管理实习生 - 财经业务](https://jinliqiuzhi.com/jobs/1208809.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0)** | 北京 | 2026-12-15 | — |
 | **汇丰环球客户服务** | **[STUDENT WORK PLACEMENT INTERN](https://jinliqiuzhi.com/jobs/1212089.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0)** | 佛山 | 2026-12-15 | — |
 | **小米** | **[金融运营专员实习生-2027届](https://jinliqiuzhi.com/jobs/1213545.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0)** | 北京 | 2026-12-15 | — |
-| **State Street** | **[Global Delivery Intern](https://jinliqiuzhi.com/jobs/1209826.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0)** | 杭州 | 2026-12-15 | — |
 | **HashKey Group** | **[Risk Intern](https://jinliqiuzhi.com/jobs/1206927.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0)** | — | 2026-12-14 | — |
 | **中金公司** | **[Project Intern - Internationalization Team(J20018)](https://jinliqiuzhi.com/jobs/1203635.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0)** | 香港 | 2026-12-11 | — |
 | **中金国际** | **[Project Intern - OTC Derivatives(J20017)](https://jinliqiuzhi.com/jobs/1203636.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0)** | 香港 | 2026-12-11 | — |
@@ -66,8 +66,6 @@
 | **中国太平** | **[内控合规岗](https://jinliqiuzhi.com/jobs/1186900.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0)** | 深圳 | 2026-12-01 | — |
 | **长城基金** | **[产品运维日常实习生](https://jinliqiuzhi.com/jobs/1183798.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0)** | 深圳 | 2026-11-30 | — |
 | **State Street** | **[Global Delivery Intern](https://jinliqiuzhi.com/jobs/1181717.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0)** | 杭州 | 2026-11-30 | — |
-| ↳ | **[Global Delivery Intern](https://jinliqiuzhi.com/jobs/1181690.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0)** | 杭州 | 2026-11-30 | — |
-| ↳ | **[Global Delivery Intern](https://jinliqiuzhi.com/jobs/1181678.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0)** | 杭州 | 2026-11-30 | — |
 | ↳ | **[Global Delivery Intern](https://jinliqiuzhi.com/jobs/1181672.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0)** | 杭州 | 2026-11-30 | — |
 | **滴滴** | **[风控实习生-国际化(MJ020906)](https://jinliqiuzhi.com/jobs/1177276.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0)** | 上海 | 2026-11-27 | — |
 | **汇丰环球客户服务** | **[综合银行营运部实习生](https://jinliqiuzhi.com/jobs/1177341.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0)** | 佛山 | 2026-11-26 | — |
@@ -82,8 +80,7 @@
 |---|---|---|---|---|
 | **中国人保** | **[人保财险-北京分公司-综合类-渠道维护岗-实习生招聘（宣武支公司）(J76137)](https://jinliqiuzhi.com/jobs/1216645.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%BF%9D%E9%99%A9)** | 北京 | 2026-12-18 | — |
 | **阳光保险** | **[客户服务中心实习生岗(J22602)](https://jinliqiuzhi.com/jobs/1202326.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%BF%9D%E9%99%A9)** | 新乡 | 2026-12-10 | — |
-| **Allianz Insurance** | **[2027 Winter Internship Program - Finance Function Intern](https://jinliqiuzhi.com/jobs/1202190.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%BF%9D%E9%99%A9)** | — | 2026-12-10 | — |
-| ↳ | **[契約部-實習生(2027/3/2~6/30)](https://jinliqiuzhi.com/jobs/1202189.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%BF%9D%E9%99%A9)** | — | 2026-12-10 | — |
+| **Allianz Insurance** | **[契約部-實習生(2027/3/2~6/30)](https://jinliqiuzhi.com/jobs/1202189.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%BF%9D%E9%99%A9)** | — | 2026-12-10 | — |
 | **WeLab Bank** | **[WeLab Bank - Intern, Bancassurance](https://jinliqiuzhi.com/jobs/1200004.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%BF%9D%E9%99%A9)** | 香港 | 2026-12-09 | — |
 | **泰康** | **[实习生-职域(J80877)](https://jinliqiuzhi.com/jobs/1194108.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%BF%9D%E9%99%A9)** | 厦门 | 2026-12-06 | — |
 | **中国太平** | **[太平人寿广西分公司-桂林中支-银行保险部实习生岗](https://jinliqiuzhi.com/jobs/1178929.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%BF%9D%E9%99%A9)** | 桂林 | 2026-11-27 | — |
@@ -92,6 +89,20 @@
 | **阳光保险集团** | **[客户服务中心实习生岗(J22546)](https://jinliqiuzhi.com/jobs/1166156.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%BF%9D%E9%99%A9)** | 洛阳 | 2026-11-23 | — |
 | **阳光保险** | **[客户服务中心实习生岗(J22546)](https://jinliqiuzhi.com/jobs/1164045.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%BF%9D%E9%99%A9)** | 洛阳 | 2026-11-23 | — |
 | **泰康** | **[人寿-江西分公司实习生岗（2027）(J90835)](https://jinliqiuzhi.com/jobs/1165841.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%BF%9D%E9%99%A9)** | 南昌 | 2026-11-23 | — |
+
+## 银行
+
+| 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
+|---|---|---|---|---|
+| **平安银行** | **[银川分行实习生](https://jinliqiuzhi.com/jobs/1218798.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E9%93%B6%E8%A1%8C)** | 银川 | 2026-12-21 | — |
+| **浙江泰隆商业银行** | **[客户经理助理（丽水）(J12954)](https://jinliqiuzhi.com/jobs/1211333.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E9%93%B6%E8%A1%8C)** | 丽水 | 2026-12-16 | — |
+| **中信银行** | **[实习生(A004713)](https://jinliqiuzhi.com/jobs/1209899.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E9%93%B6%E8%A1%8C)** | 南昌、萍乡、九江 | 2026-12-15 | — |
+| **平安银行** | **[北京分行橙光实习生](https://jinliqiuzhi.com/jobs/1207746.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E9%93%B6%E8%A1%8C)** | 北京 | 2026-12-14 | — |
+| **汇丰银行** | **[中国学生计划-CSP Intern - Business Credit Office](https://jinliqiuzhi.com/jobs/1201785.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E9%93%B6%E8%A1%8C)** | 广州 | 2026-12-10 | — |
+| **银联国际** | **[银行合作岗实习生](https://jinliqiuzhi.com/jobs/1186141.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E9%93%B6%E8%A1%8C)** | 上海 | 2026-12-03 | — |
+| **汇丰银行** | **[中国学生计划-对公团队支持-daily intern](https://jinliqiuzhi.com/jobs/1183005.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E9%93%B6%E8%A1%8C)** | 北京 | 2026-12-01 | — |
+| ↳ | **[中国学生计划-对公团队支持-daily intern](https://jinliqiuzhi.com/jobs/1183002.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E9%93%B6%E8%A1%8C)** | 北京 | 2026-12-01 | — |
+| **汇丰环球客户服务** | **[综合银行营运部实习生](https://jinliqiuzhi.com/jobs/1181475.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E9%93%B6%E8%A1%8C)** | 广州 | 2026-11-27 | — |
 
 ## 投融资
 
@@ -106,19 +117,6 @@
 | **中金浦成投资** | **[项目实习生-投资支持(J19459)](https://jinliqiuzhi.com/jobs/1183518.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E6%8A%95%E8%9E%8D%E8%B5%84)** | 北京 | 2026-12-01 | — |
 | **北京资产管理** | **[业务岗实习生](https://jinliqiuzhi.com/jobs/1169870.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E6%8A%95%E8%9E%8D%E8%B5%84)** | 北京 | 2026-11-25 | — |
 | **一汽奔腾** | **[投资实习生](https://jinliqiuzhi.com/jobs/1165961.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E6%8A%95%E8%9E%8D%E8%B5%84)** | 长春 | 2026-11-23 | — |
-
-## 银行
-
-| 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
-|---|---|---|---|---|
-| **浙江泰隆商业银行** | **[客户经理助理（丽水）(J12954)](https://jinliqiuzhi.com/jobs/1211333.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E9%93%B6%E8%A1%8C)** | 丽水 | 2026-12-16 | — |
-| **中信银行** | **[实习生(A004713)](https://jinliqiuzhi.com/jobs/1209899.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E9%93%B6%E8%A1%8C)** | 南昌、萍乡、九江 | 2026-12-15 | — |
-| **平安银行** | **[北京分行橙光实习生](https://jinliqiuzhi.com/jobs/1207746.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E9%93%B6%E8%A1%8C)** | 北京 | 2026-12-14 | — |
-| **汇丰银行** | **[中国学生计划-CSP Intern - Business Credit Office](https://jinliqiuzhi.com/jobs/1201785.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E9%93%B6%E8%A1%8C)** | 广州 | 2026-12-10 | — |
-| **银联国际** | **[银行合作岗实习生](https://jinliqiuzhi.com/jobs/1186141.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E9%93%B6%E8%A1%8C)** | 上海 | 2026-12-03 | — |
-| **汇丰银行** | **[中国学生计划-对公团队支持-daily intern](https://jinliqiuzhi.com/jobs/1183005.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E9%93%B6%E8%A1%8C)** | 北京 | 2026-12-01 | — |
-| ↳ | **[中国学生计划-对公团队支持-daily intern](https://jinliqiuzhi.com/jobs/1183002.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E9%93%B6%E8%A1%8C)** | 北京 | 2026-12-01 | — |
-| **汇丰环球客户服务** | **[综合银行营运部实习生](https://jinliqiuzhi.com/jobs/1181475.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E9%93%B6%E8%A1%8C)** | 广州 | 2026-11-27 | — |
 
 ## 按方向看（锦鲤求职全职类岗位矩阵）
 
