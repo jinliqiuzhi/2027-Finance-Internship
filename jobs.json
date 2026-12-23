@@ -1,31 +1,94 @@
 {
-  "updated": "2026-12-22",
-  "from": "2026-11-23",
+  "updated": "2026-12-23",
+  "from": "2026-11-24",
   "jobs": [
     {
-      "id": 1218798,
-      "title": "银川分行实习生",
-      "company": "平安银行银川分行",
-      "brand": "平安银行",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/19eU062Lch9i4cHFoG4A0mSI.ico",
+      "id": 1220945,
+      "title": "日常实习-金融策略模型实习生-国际事业群IBG【MJ021091】",
+      "company": "滴滴",
+      "brand": "滴滴",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4wZ2dD3xstX22vT4WA1M8bux.png",
       "company_tags": [
+        "internet",
+        "unicorn",
         "listed"
       ],
-      "url": "https://campus.pingan.com/positionDetail?positionId=cfd9ec3f270a3255b6a065f69a728dba",
+      "url": "https://app.mokahr.com/social-recruitment/didiglobal/6222#/job/66266b5f-2be0-440f-be32-3befa6acf8f1",
       "status": "open",
       "cities": [
-        "银川"
+        "上海"
       ],
       "locations": [
         {
           "country": "CN",
-          "province": "宁夏",
-          "city": "银川"
+          "province": "上海",
+          "city": "上海"
         }
       ],
       "recruit_type": "intern",
       "category": "金融",
-      "subcategory": "银行",
+      "subcategory": "中后台",
+      "category_l3": "风控",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "金融学类",
+        "数学类",
+        "统计学",
+        "计算机类"
+      ],
+      "graduation_requirement": "2027届及以后在校生",
+      "major_requirement": "本科及以上学历在读，统计学、数学、计算机、金融等相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "SQL",
+        "常规数据提取与处理",
+        "基础的数据分析能力",
+        "常用统计方法"
+      ],
+      "posted_at": "2026-12-22T09:16:42",
+      "first_seen_at": "2026-12-22T20:44:22.476238",
+      "last_seen_at": "2026-12-22T20:46:18.354208"
+    },
+    {
+      "id": 1220721,
+      "title": "项目实习生-运营经理(J20042)",
+      "company": "中金公司",
+      "brand": "中金公司",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/49aIXq2iFgwS2AJbJZ3Ho1Wn.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://cicc.zhiye.com/social/detail?jobAdId=dbb45e4e-aacb-4ae7-aee5-eac7280a055a",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "中后台",
       "category_l3": null,
       "education_min": "bachelor",
       "years_min": null,
@@ -34,14 +97,14 @@
         "金融"
       ],
       "majors": [
-        "经济学",
+        "金融学类",
         "金融学",
-        "管理学"
+        "管理科学与工程类"
       ],
-      "graduation_requirement": "未毕业的境内外院校在校大学生。",
-      "major_requirement": "本科及以上学历，专业不限，金融学、经济学、管理学等专业或复合知识背景优先。",
-      "major_status": "unrestricted",
-      "overseas_students": true,
+      "graduation_requirement": "本科生及以上在读，经济、金融、管理等相关专业优先。",
+      "major_requirement": "本科生及以上在读，经济、金融、管理等相关专业优先。",
+      "major_status": "unknown",
+      "overseas_students": null,
       "experience_level": "fresh",
       "experience_requirement": null,
       "graduation_years": [],
@@ -51,9 +114,9 @@
       "salary_min": null,
       "salary_max": null,
       "skills": [],
-      "posted_at": "2026-12-21T08:44:36",
-      "first_seen_at": "2026-12-21T20:53:14.040452",
-      "last_seen_at": "2026-12-21T20:54:14.229266"
+      "posted_at": "2026-12-22T01:50:33",
+      "first_seen_at": "2026-12-22T20:27:00.078613",
+      "last_seen_at": "2026-12-22T20:38:16.599369"
     },
     {
       "id": 1219372,
@@ -110,7 +173,7 @@
       ],
       "posted_at": "2026-12-21T03:59:12",
       "first_seen_at": "2026-12-21T22:13:22.553415",
-      "last_seen_at": "2026-12-21T22:14:45.283236"
+      "last_seen_at": "2026-12-22T22:12:55.886801"
     },
     {
       "id": 1216644,
@@ -165,7 +228,7 @@
       "skills": [],
       "posted_at": "2026-12-18T06:07:09",
       "first_seen_at": "2026-12-18T21:43:00.876174",
-      "last_seen_at": "2026-12-21T21:48:22.737758"
+      "last_seen_at": "2026-12-22T21:42:22.644368"
     },
     {
       "id": 1216645,
@@ -217,14 +280,14 @@
       "skills": [],
       "posted_at": "2026-12-18T06:03:05",
       "first_seen_at": "2026-12-18T21:43:00.876174",
-      "last_seen_at": "2026-12-21T21:48:22.737758"
+      "last_seen_at": "2026-12-22T21:42:22.644368"
     },
     {
       "id": 1215915,
       "title": "项目实习生-投资支持岗(J20034)",
       "company": "中金浦成投资有限公司",
       "brand": "中金浦成投资",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3lvwhP30KZqU3I2wsf1q909j.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/49aIXq2iFgwS2AJbJZ3Ho1Wn.png",
       "company_tags": [
         "listed"
       ],
@@ -285,7 +348,7 @@
       ],
       "posted_at": "2026-12-18T01:47:43",
       "first_seen_at": "2026-12-18T20:11:10.908161",
-      "last_seen_at": "2026-12-21T20:11:13.723019"
+      "last_seen_at": "2026-12-22T20:27:00.078613"
     },
     {
       "id": 1215814,
@@ -346,7 +409,7 @@
       ],
       "posted_at": "2026-12-17T23:30:23",
       "first_seen_at": "2026-12-18T20:00:05.683209",
-      "last_seen_at": "2026-12-21T19:43:49.919931"
+      "last_seen_at": "2026-12-22T19:42:49.592362"
     },
     {
       "id": 1216284,
@@ -400,7 +463,7 @@
       "skills": [],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T20:56:22.557193",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1213677,
@@ -449,7 +512,7 @@
       ],
       "posted_at": "2026-12-17T08:32:58",
       "first_seen_at": "2026-12-17T19:23:42.997283",
-      "last_seen_at": "2026-12-21T19:25:30.484993"
+      "last_seen_at": "2026-12-22T19:23:16.902372"
     },
     {
       "id": 1211333,
@@ -496,7 +559,7 @@
       "skills": [],
       "posted_at": "2026-12-16T03:26:23",
       "first_seen_at": "2026-12-16T19:18:43.494206",
-      "last_seen_at": "2026-12-21T19:19:21.602497"
+      "last_seen_at": "2026-12-22T19:46:35.973646"
     },
     {
       "id": 1210651,
@@ -552,7 +615,7 @@
       ],
       "posted_at": "2026-12-15T06:40:36",
       "first_seen_at": "2026-12-15T21:09:59.298377",
-      "last_seen_at": "2026-12-21T21:16:36.108498"
+      "last_seen_at": "2026-12-22T21:10:14.279427"
     },
     {
       "id": 1208809,
@@ -608,7 +671,7 @@
       ],
       "posted_at": "2026-12-15T01:44:30.281000",
       "first_seen_at": "2026-12-15T19:12:29.820189",
-      "last_seen_at": "2026-12-21T19:10:16.289244"
+      "last_seen_at": "2026-12-22T19:12:42.090862"
     },
     {
       "id": 1212089,
@@ -666,63 +729,7 @@
       ],
       "posted_at": "2026-12-14T20:58:19",
       "first_seen_at": "2026-12-16T20:28:19.351338",
-      "last_seen_at": "2026-12-21T19:43:49.919931"
-    },
-    {
-      "id": 1213545,
-      "title": "金融运营专员实习生-2027届",
-      "company": "小米集团",
-      "brand": "小米",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4nCdZL3mLaXx3Q6GZX2cQiEL.ico",
-      "company_tags": [
-        "internet",
-        "listed"
-      ],
-      "url": "https://mi.jobs.feishu.cn/internship/position/7719323805370599721/detail",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "金融",
-      "subcategory": "中后台",
-      "category_l3": "合规稽查",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [],
-      "graduation_requirement": "金融运营专员实习生-2027届",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "Office办公软件",
-        "AI工具",
-        "外联沟通能力"
-      ],
-      "posted_at": "2026-12-14T17:03:19.188000",
-      "first_seen_at": "2026-12-17T19:18:58.724229",
-      "last_seen_at": "2026-12-21T19:21:31.653742"
+      "last_seen_at": "2026-12-22T19:42:49.592362"
     },
     {
       "id": 1209899,
@@ -795,14 +802,14 @@
       "skills": [],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T20:30:39.362751",
-      "last_seen_at": "2026-12-21T20:32:23.332700"
+      "last_seen_at": "2026-12-22T20:38:22.732021"
     },
     {
       "id": 1207746,
       "title": "北京分行橙光实习生",
       "company": "平安银行北京分行",
       "brand": "平安银行",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/19eU062Lch9i4cHFoG4A0mSI.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2QE0wb3iS9dY3xwaeEN9XxT.png",
       "company_tags": [
         "listed"
       ],
@@ -852,7 +859,7 @@
       "skills": [],
       "posted_at": "2026-12-14T11:17:59",
       "first_seen_at": "2026-12-14T21:04:41.275400",
-      "last_seen_at": "2026-12-21T20:53:14.040452"
+      "last_seen_at": "2026-12-22T20:39:08.394436"
     },
     {
       "id": 1206927,
@@ -901,14 +908,14 @@
       ],
       "posted_at": "2026-12-14T10:09:40",
       "first_seen_at": "2026-12-14T19:29:23.672492",
-      "last_seen_at": "2026-12-21T19:25:30.484993"
+      "last_seen_at": "2026-12-22T19:23:16.902372"
     },
     {
       "id": 1203635,
       "title": "Project Intern - Internationalization Team(J20018)",
       "company": "中金公司",
       "brand": "中金公司",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1LmWkd3FQ4CB2z7kBd3nn5bY.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/49aIXq2iFgwS2AJbJZ3Ho1Wn.png",
       "company_tags": [
         "listed"
       ],
@@ -956,14 +963,14 @@
       ],
       "posted_at": "2026-12-11T10:35:42",
       "first_seen_at": "2026-12-11T14:21:58.047010",
-      "last_seen_at": "2026-12-21T20:11:13.723019"
+      "last_seen_at": "2026-12-22T20:27:00.078613"
     },
     {
       "id": 1203636,
       "title": "Project Intern - OTC Derivatives(J20017)",
       "company": "中金国际",
       "brand": "中金国际",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1LmWkd3FQ4CB2z7kBd3nn5bY.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/49aIXq2iFgwS2AJbJZ3Ho1Wn.png",
       "company_tags": [
         "listed"
       ],
@@ -1014,14 +1021,14 @@
       ],
       "posted_at": "2026-12-11T10:17:51",
       "first_seen_at": "2026-12-11T14:21:58.047010",
-      "last_seen_at": "2026-12-21T20:11:13.723019"
+      "last_seen_at": "2026-12-22T20:27:00.078613"
     },
     {
       "id": 1205015,
       "title": "日常实习-金融策略模型实习生-国际事业群IBG【MJ021024】",
       "company": "滴滴",
       "brand": "滴滴",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4wZ2dD3xstX22vT4WA1M8bux.png",
       "company_tags": [
         "internet",
         "unicorn",
@@ -1077,14 +1084,14 @@
       ],
       "posted_at": "2026-12-11T04:35:44",
       "first_seen_at": "2026-12-11T20:46:16.717455",
-      "last_seen_at": "2026-12-21T20:40:41.637547"
+      "last_seen_at": "2026-12-22T20:44:22.476238"
     },
     {
       "id": 1205016,
       "title": "日常实习-金融策略模型实习生-国际事业群IBG【MJ021023】",
       "company": "滴滴",
       "brand": "滴滴",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4wZ2dD3xstX22vT4WA1M8bux.png",
       "company_tags": [
         "internet",
         "unicorn",
@@ -1139,57 +1146,7 @@
       ],
       "posted_at": "2026-12-11T04:22:21",
       "first_seen_at": "2026-12-11T20:46:16.717455",
-      "last_seen_at": "2026-12-21T20:40:41.637547"
-    },
-    {
-      "id": 1202326,
-      "title": "客户服务中心实习生岗(J22602)",
-      "company": "阳光保险",
-      "brand": "阳光保险",
-      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/e9bc30b15cc92f1c8cb7662092b8c1896add491f7ed64151419a88b5ee7c99df.ico",
-      "company_tags": [
-        "unicorn",
-        "listed"
-      ],
-      "url": "https://sunzhaopin.sinosig.com/campus/detail?jobAdId=d7b33c8f-9049-4e25-acc1-4e0af6cb434d",
-      "status": "open",
-      "cities": [
-        "新乡"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "河南",
-          "city": "新乡"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "金融",
-      "subcategory": "保险",
-      "category_l3": "保险理赔",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "金融"
-      ],
-      "majors": [],
-      "graduation_requirement": "本科及以上学历在校学生",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-10T08:01:10",
-      "first_seen_at": "2026-12-10T20:21:58.562759",
-      "last_seen_at": "2026-12-21T19:05:09.100501"
+      "last_seen_at": "2026-12-22T20:44:22.476238"
     },
     {
       "id": 1201785,
@@ -1240,7 +1197,7 @@
       ],
       "posted_at": "2026-12-10T00:00:00",
       "first_seen_at": "2026-12-10T19:14:21.253624",
-      "last_seen_at": "2026-12-21T19:14:42.927614"
+      "last_seen_at": "2026-12-22T19:30:36.296164"
     },
     {
       "id": 1202189,
@@ -1281,14 +1238,14 @@
       ],
       "posted_at": "2026-12-09T21:35:59",
       "first_seen_at": "2026-12-10T20:06:11.917647",
-      "last_seen_at": "2026-12-21T20:04:47.039444"
+      "last_seen_at": "2026-12-22T20:16:39.672947"
     },
     {
       "id": 1202511,
       "title": "【留用实习】资本市场沟通专员",
       "company": "快手",
       "brand": "快手",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1kD1Oc2fLGPt3wNq581rVHLT.png",
       "company_tags": [
         "internet",
         "unicorn",
@@ -1343,68 +1300,7 @@
       ],
       "posted_at": "2026-12-09T19:25:09",
       "first_seen_at": "2026-12-10T20:37:14.791831",
-      "last_seen_at": "2026-12-21T20:35:14.272639"
-    },
-    {
-      "id": 1200614,
-      "title": "日常实习-金融策略模型实习生-国际事业群【MJ021002】",
-      "company": "滴滴",
-      "brand": "滴滴",
-      "company_logo_url": null,
-      "company_tags": [
-        "internet",
-        "unicorn",
-        "listed"
-      ],
-      "url": "https://app.mokahr.com/social-recruitment/didiglobal/6222#/job/1536061e-431f-4d8f-ae0e-3f157450ff12",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "金融",
-      "subcategory": "中后台",
-      "category_l3": "风控",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "数学类",
-        "统计学",
-        "应用统计学",
-        "计算机类"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "数学、统计学、计算机及相关统计应用专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "数据分析能力",
-        "SQL",
-        "python",
-        "英语听说读写能力"
-      ],
-      "posted_at": "2026-12-09T03:14:08",
-      "first_seen_at": "2026-12-09T20:46:16.381529",
-      "last_seen_at": "2026-12-21T20:40:41.637547"
+      "last_seen_at": "2026-12-22T19:06:59.087338"
     },
     {
       "id": 1199078,
@@ -1455,7 +1351,7 @@
       ],
       "posted_at": "2026-12-09T00:00:00",
       "first_seen_at": "2026-12-09T19:20:11.253202",
-      "last_seen_at": "2026-12-21T19:15:17.427324"
+      "last_seen_at": "2026-12-22T19:31:04.782181"
     },
     {
       "id": 1200004,
@@ -1514,14 +1410,14 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T20:10:52.148500",
-      "last_seen_at": "2026-12-21T20:28:46.182071"
+      "last_seen_at": "2026-12-22T19:09:00.236141"
     },
     {
       "id": 1198994,
       "title": "企业发展分析员",
       "company": "华为",
       "brand": "华为",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2YI2gy2cdJ61j7ODr2y7YmN.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3rI6tx3U9oHf3dpTX217x480.png",
       "company_tags": [],
       "url": "https://career.huawei.com/cn/job-details?advertisementId=49125",
       "status": "open",
@@ -1592,14 +1488,14 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T19:10:53.868870",
-      "last_seen_at": "2026-12-21T20:54:24.392516"
+      "last_seen_at": "2026-12-22T20:41:07.959463"
     },
     {
       "id": 1198558,
       "title": "信贷风控策略实习生-【电商】",
       "company": "快手",
       "brand": "快手",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1kD1Oc2fLGPt3wNq581rVHLT.png",
       "company_tags": [
         "internet",
         "unicorn",
@@ -1654,7 +1550,7 @@
       ],
       "posted_at": "2026-12-08T04:11:20",
       "first_seen_at": "2026-12-08T21:10:51.430924",
-      "last_seen_at": "2026-12-21T20:35:14.272639"
+      "last_seen_at": "2026-12-22T19:06:59.087338"
     },
     {
       "id": 1197581,
@@ -1711,7 +1607,7 @@
       ],
       "posted_at": "2026-12-07T22:17:52",
       "first_seen_at": "2026-12-08T20:06:22.860994",
-      "last_seen_at": "2026-12-21T20:04:47.039444"
+      "last_seen_at": "2026-12-22T20:16:39.672947"
     },
     {
       "id": 1194453,
@@ -1762,7 +1658,7 @@
       "skills": [],
       "posted_at": "2026-12-07T07:17:32",
       "first_seen_at": "2026-12-07T19:14:55.729547",
-      "last_seen_at": "2026-12-21T19:28:21.997805"
+      "last_seen_at": "2026-12-22T19:18:08.120594"
     },
     {
       "id": 1194549,
@@ -1829,14 +1725,14 @@
       ],
       "posted_at": "2026-12-07T05:02:52.884000",
       "first_seen_at": "2026-12-07T19:18:57.694565",
-      "last_seen_at": "2026-12-21T19:10:16.289244"
+      "last_seen_at": "2026-12-22T19:12:42.090862"
     },
     {
       "id": 1194495,
       "title": "投资部实习生",
       "company": "海南财金银河私募基金管理有限公司",
       "brand": "海南财金银河私募基金管理",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4dAo7B1LA0V5477b014DBOg9.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2cDyff2t2lsm1xRZ931cT4Q1.png",
       "company_tags": [
         "soe"
       ],
@@ -1878,7 +1774,7 @@
       "skills": [],
       "posted_at": "2026-12-07T01:00:16",
       "first_seen_at": "2026-12-07T19:16:59.766290",
-      "last_seen_at": "2026-12-21T19:13:25.650446"
+      "last_seen_at": "2026-12-22T19:13:22.187178"
     },
     {
       "id": 1194108,
@@ -1932,65 +1828,14 @@
       ],
       "posted_at": "2026-12-06T03:09:03",
       "first_seen_at": "2026-12-06T21:46:42.943025",
-      "last_seen_at": "2026-12-21T21:00:49.969248"
-    },
-    {
-      "id": 1192351,
-      "title": "中国学生计划-Business Credit Office日常实习生",
-      "company": "汇丰银行（中国）有限公司",
-      "brand": "汇丰银行",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/iNJdO2qE7Zy1aGfni25pXQ9.png",
-      "company_tags": [],
-      "url": "https://xyz.51job.com/external/apply.aspx?ctmid=8725433&jobid=174412564",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "金融",
-      "subcategory": "中后台",
-      "category_l3": null,
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "金融"
-      ],
-      "majors": [],
-      "graduation_requirement": "在校生/应届生",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "在校生/应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 180,
-      "salary_max": 180,
-      "skills": [
-        "communication skills especially in both verbal and written English",
-        "Excel",
-        "PowerPoint"
-      ],
-      "posted_at": "2026-12-04T00:00:00",
-      "first_seen_at": "2026-12-04T19:45:45.749326",
-      "last_seen_at": "2026-12-21T19:15:17.427324"
+      "last_seen_at": "2026-12-22T21:10:48.353618"
     },
     {
       "id": 1186690,
       "title": "产品支持岗实习生(J18844)",
       "company": "中金公司",
       "brand": "中金公司",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1LmWkd3FQ4CB2z7kBd3nn5bY.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/49aIXq2iFgwS2AJbJZ3Ho1Wn.png",
       "company_tags": [
         "listed"
       ],
@@ -2042,7 +1887,7 @@
       ],
       "posted_at": "2026-12-03T06:38:56",
       "first_seen_at": "2026-12-03T17:01:51.590947",
-      "last_seen_at": "2026-12-21T20:11:13.723019"
+      "last_seen_at": "2026-12-22T20:27:00.078613"
     },
     {
       "id": 1186141,
@@ -2098,69 +1943,14 @@
       ],
       "posted_at": "2026-12-02T16:00:00",
       "first_seen_at": "2026-12-03T16:35:26.601516",
-      "last_seen_at": "2026-12-21T19:23:10.844794"
-    },
-    {
-      "id": 1187459,
-      "title": "日常实习-基金运营/会计",
-      "company": "嘉实基金管理有限公司",
-      "brand": "嘉实基金管理",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/32dr4U1d0i303aR8DY4ouFZK.ico",
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://app.mokahr.com/campus-recruitment/jsfund/44330#/job/53d72e4f-93b1-449f-9bce-d2afa7bf23fa",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "金融",
-      "subcategory": "中后台",
-      "category_l3": null,
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "金融"
-      ],
-      "majors": [
-        "金融工程",
-        "统计学"
-      ],
-      "graduation_requirement": "学历要求：在读研究生；",
-      "major_requirement": "专业要求：金融工程及统计学相关；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "Office",
-        "Python"
-      ],
-      "posted_at": "2026-12-02T02:20:55",
-      "first_seen_at": "2026-12-03T17:36:26.009325",
-      "last_seen_at": "2026-12-21T20:20:21.164193"
+      "last_seen_at": "2026-12-22T19:23:12.816230"
     },
     {
       "id": 1190491,
       "title": "产品数据统计与归档实习生",
       "company": "平安集团",
       "brand": "中国平安",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/19eU062Lch9i4cHFoG4A0mSI.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2QE0wb3iS9dY3xwaeEN9XxT.png",
       "company_tags": [
         "listed"
       ],
@@ -2212,7 +2002,7 @@
       ],
       "posted_at": "2026-12-01T07:59:00",
       "first_seen_at": "2026-12-03T18:47:01.815916",
-      "last_seen_at": "2026-12-21T20:53:14.040452"
+      "last_seen_at": "2026-12-22T20:39:08.394436"
     },
     {
       "id": 1186900,
@@ -2267,14 +2057,14 @@
       "skills": [],
       "posted_at": "2026-12-01T02:01:44",
       "first_seen_at": "2026-12-03T17:13:51.532655",
-      "last_seen_at": "2026-12-21T20:17:38.973089"
+      "last_seen_at": "2026-12-22T20:32:23.051508"
     },
     {
       "id": 1183516,
       "title": "项目实习生-投资研究支持(J19441)",
       "company": "中金浦成投资有限公司",
       "brand": "中金浦成投资",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1LmWkd3FQ4CB2z7kBd3nn5bY.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/49aIXq2iFgwS2AJbJZ3Ho1Wn.png",
       "company_tags": [
         "listed"
       ],
@@ -2324,7 +2114,7 @@
       ],
       "posted_at": "2026-11-30T19:23:08",
       "first_seen_at": "2026-11-30T22:25:45.687534",
-      "last_seen_at": "2026-12-21T20:11:13.723019"
+      "last_seen_at": "2026-12-22T20:27:00.078613"
     },
     {
       "id": 1183372,
@@ -2378,117 +2168,14 @@
       ],
       "posted_at": "2026-11-30T17:39:11",
       "first_seen_at": "2026-11-30T22:06:27.110405",
-      "last_seen_at": "2026-12-21T21:00:49.969248"
-    },
-    {
-      "id": 1183005,
-      "title": "中国学生计划-对公团队支持-daily intern",
-      "company": "汇丰银行（中国）有限公司",
-      "brand": "汇丰银行",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/iNJdO2qE7Zy1aGfni25pXQ9.png",
-      "company_tags": [],
-      "url": "https://xyz.51job.com/external/apply.aspx?ctmid=8725433&jobid=174369234",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "金融",
-      "subcategory": "银行",
-      "category_l3": "银行客户经理",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "金融"
-      ],
-      "majors": [],
-      "graduation_requirement": "在校生/应届生",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "在校生/应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 180,
-      "salary_max": 180,
-      "skills": [
-        "communication skills",
-        "verbal and written English",
-        "Excel",
-        "PowerPoint"
-      ],
-      "posted_at": "2026-11-30T17:29:53",
-      "first_seen_at": "2026-11-30T21:27:21.270679",
-      "last_seen_at": "2026-12-21T19:15:17.427324"
-    },
-    {
-      "id": 1183002,
-      "title": "中国学生计划-对公团队支持-daily intern",
-      "company": "汇丰银行（中国）有限公司",
-      "brand": "汇丰银行",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/iNJdO2qE7Zy1aGfni25pXQ9.png",
-      "company_tags": [],
-      "url": "https://xyz.51job.com/external/apply.aspx?ctmid=8725433&jobid=174369234",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "金融",
-      "subcategory": "银行",
-      "category_l3": "银行客户经理",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "金融"
-      ],
-      "majors": [],
-      "graduation_requirement": "经验要求：在校生/应届生",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "在校生/应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 180,
-      "salary_max": 180,
-      "skills": [
-        "communication skills especially in both verbal and written English",
-        "Excel",
-        "PowerPoint"
-      ],
-      "posted_at": "2026-11-30T17:29:53",
-      "first_seen_at": "2026-11-30T21:26:53.049070",
-      "last_seen_at": "2026-12-21T19:14:42.927614"
+      "last_seen_at": "2026-12-22T21:10:48.353618"
     },
     {
       "id": 1183518,
       "title": "项目实习生-投资支持(J19459)",
       "company": "中金浦成投资有限公司",
       "brand": "中金浦成投资",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1LmWkd3FQ4CB2z7kBd3nn5bY.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/49aIXq2iFgwS2AJbJZ3Ho1Wn.png",
       "company_tags": [
         "listed"
       ],
@@ -2549,64 +2236,10 @@
       ],
       "posted_at": "2026-11-30T16:23:25",
       "first_seen_at": "2026-11-30T22:25:45.687534",
-      "last_seen_at": "2026-12-21T20:11:13.723019"
+      "last_seen_at": "2026-12-22T20:27:00.078613"
     },
     {
-      "id": 1183798,
-      "title": "产品运维日常实习生",
-      "company": "长城基金",
-      "brand": "长城基金",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/FUkxQ3ro8qiXojCaNYElV.ico",
-      "company_tags": [],
-      "url": "https://greatwallfund.zhiye.com/intern/detail?jobAdId=d19f95ff-1589-4b41-ba10-3003489b9f54",
-      "status": "open",
-      "cities": [
-        "深圳"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "深圳"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "金融",
-      "subcategory": "中后台",
-      "category_l3": null,
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "金融"
-      ],
-      "majors": [
-        "金融学类",
-        "金融学",
-        "会计学"
-      ],
-      "graduation_requirement": "金融、经济、会计、数据分析等相关专业大三、大四在读；",
-      "major_requirement": "金融、经济、会计、数据分析等相关专业大三、大四在读",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "数据、资料、文字处理能力",
-        "基础的金融知识"
-      ],
-      "posted_at": "2026-11-30T10:05:37",
-      "first_seen_at": "2026-11-30T23:21:46.680897",
-      "last_seen_at": "2026-12-21T21:29:02.137730"
-    },
-    {
-      "id": 1181717,
+      "id": 1181692,
       "title": "Global Delivery Intern",
       "company": "State Street",
       "brand": "State Street",
@@ -2614,7 +2247,7 @@
       "company_tags": [
         "foreign"
       ],
-      "url": "https://careers.statestreet.com/global/en/job/STSTGLOBALR801670EXTERNALENGLOBAL/Global-Delivery-Intern",
+      "url": "https://careers.statestreet.com/global/en/job/STSTGLOBALR801672EXTERNALENGLOBAL/Global-Delivery-Intern",
       "status": "open",
       "cities": [
         "杭州"
@@ -2657,66 +2290,10 @@
         "critical thinking",
         "problem solving",
         "decision making",
+        "asset management experience, including investment operations",
         "financial market and instruments, including equity, fixed income, swap, OTC derivatives, etc.",
-        "English communication (especially written)",
-        "presentation skills to audiences of different sizes and levels of seniority"
-      ],
-      "posted_at": "2026-11-30T00:00:00",
-      "first_seen_at": "2026-11-30T19:42:39.827637",
-      "last_seen_at": "2026-12-21T20:03:21.261659"
-    },
-    {
-      "id": 1181672,
-      "title": "Global Delivery Intern",
-      "company": "State Street",
-      "brand": "State Street",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/olWBU2DQLFx27A4Pt1uDbXV.ico",
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://careers.statestreet.com/global/en/job/STSTGLOBALR801650EXTERNALENGLOBAL/Global-Delivery-Intern",
-      "status": "open",
-      "cities": [
-        "杭州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "杭州"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "金融",
-      "subcategory": "中后台",
-      "category_l3": null,
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "经济学"
-      ],
-      "graduation_requirement": "We are looking for 2027 graduates to join our internship program.\nBachelor’s degree or above, graduate in 2027.\nThis is an intern program only for 2027 graduates, we do not guarantee to convert to full-time Employee, interns with excellent performance will be provided priority to be converted to regular employee if FTE headcount available after graduation.",
-      "major_requirement": "Degree in Accounting, Finance, Economy, or related field is an asset.",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
         "English communication (especially written)",
         "presentation skills",
-        "financial market and instruments, including equity, fixed income, swap, OTC derivatives, etc.",
         "communication skills (oral and written) in English",
         "Microsoft Office",
         "Excel",
@@ -2724,67 +2301,7 @@
       ],
       "posted_at": "2026-11-30T00:00:00",
       "first_seen_at": "2026-11-30T19:42:39.827637",
-      "last_seen_at": "2026-12-21T20:03:21.261659"
-    },
-    {
-      "id": 1177276,
-      "title": "风控实习生-国际化(MJ020906)",
-      "company": "滴滴",
-      "brand": "滴滴",
-      "company_logo_url": null,
-      "company_tags": [
-        "internet",
-        "unicorn",
-        "listed"
-      ],
-      "url": "https://app.mokahr.com/social-recruitment/didiglobal/6222#/job/e6205689-3897-4563-a197-70867f1c7b44",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "金融",
-      "subcategory": "中后台",
-      "category_l3": "风控",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "金融学类",
-        "数学类",
-        "统计学",
-        "计算机类",
-        "信息管理与信息系统"
-      ],
-      "graduation_requirement": "本科及以上在读",
-      "major_requirement": "本科及以上在读，统计学、数学、计算机、信息管理、数据分析、金融等相关专业优先。",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "基础的数据分析能力",
-        "SQL 进行数据查询和分析"
-      ],
-      "posted_at": "2026-11-27T14:31:04",
-      "first_seen_at": "2026-11-27T19:16:35.527505",
-      "last_seen_at": "2026-12-21T20:40:41.637547"
+      "last_seen_at": "2026-12-22T20:17:08.880892"
     },
     {
       "id": 1178929,
@@ -2840,7 +2357,7 @@
       ],
       "posted_at": "2026-11-27T11:24:49",
       "first_seen_at": "2026-11-27T22:01:03.688169",
-      "last_seen_at": "2026-12-21T20:17:38.973089"
+      "last_seen_at": "2026-12-22T20:32:23.051508"
     },
     {
       "id": 1181475,
@@ -2892,7 +2409,7 @@
       ],
       "posted_at": "2026-11-27T02:02:53",
       "first_seen_at": "2026-11-30T19:27:43.752928",
-      "last_seen_at": "2026-12-21T19:43:49.919931"
+      "last_seen_at": "2026-12-22T19:42:49.592362"
     },
     {
       "id": 1177341,
@@ -2944,14 +2461,14 @@
       ],
       "posted_at": "2026-11-26T03:14:21",
       "first_seen_at": "2026-11-27T19:27:44.339689",
-      "last_seen_at": "2026-12-21T19:43:49.919931"
+      "last_seen_at": "2026-12-22T19:42:49.592362"
     },
     {
       "id": 1173179,
       "title": "招商局智融供应链-运营审核实习生(J31816)",
       "company": "招商局智融供应链服务有限公司",
       "brand": "招商局智融供应链服务",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4kAymq3PDnRp2JEBslDDGvg.png",
       "company_tags": [
         "soe"
       ],
@@ -3001,7 +2518,7 @@
       ],
       "posted_at": "2026-11-25T16:29:57",
       "first_seen_at": "2026-11-25T22:16:15.120428",
-      "last_seen_at": "2026-12-21T20:18:16.771138"
+      "last_seen_at": "2026-12-22T20:33:07.075305"
     },
     {
       "id": 1169870,
@@ -3057,7 +2574,7 @@
       ],
       "posted_at": "2026-11-25T14:00:00",
       "first_seen_at": "2026-11-25T19:00:17.252539",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1171206,
@@ -3114,14 +2631,14 @@
       ],
       "posted_at": "2026-11-24T10:17:34",
       "first_seen_at": "2026-11-25T19:27:57.051744",
-      "last_seen_at": "2026-12-21T19:43:49.919931"
+      "last_seen_at": "2026-12-22T19:42:49.592362"
     },
     {
       "id": 1169495,
       "title": "精算部-实习生岗(J15040)",
       "company": "阳光财产保险股份有限公司",
       "brand": "阳光财产保险",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4t75BS3V1CXT494qUK3dLxp5.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -3172,14 +2689,14 @@
       ],
       "posted_at": "2026-11-24T09:23:20",
       "first_seen_at": "2026-11-24T22:09:24.779524",
-      "last_seen_at": "2026-12-21T22:24:43.601904"
+      "last_seen_at": "2026-12-22T22:25:07.665445"
     },
     {
       "id": 1167550,
       "title": "精算部-实习生岗(J15040)",
       "company": "阳光财产保险股份有限公司",
       "brand": "阳光财产保险",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4t75BS3V1CXT494qUK3dLxp5.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -3230,330 +2747,7 @@
       ],
       "posted_at": "2026-11-24T09:23:20",
       "first_seen_at": "2026-11-24T19:13:57.936648",
-      "last_seen_at": "2026-12-21T19:05:09.100501"
-    },
-    {
-      "id": 1165970,
-      "title": "财险浙江-金华中支-实习生",
-      "company": "太平财险浙江分公司",
-      "brand": "太平财险浙江分公司",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4C8VS62dW1kn1u8WBP35jb7I.png",
-      "company_tags": [
-        "soe",
-        "listed"
-      ],
-      "url": "https://cntaiping.zhiye.com/social/detail?jobAdId=5715ec0c-2cc4-46ab-ad64-cf49b74b76b9",
-      "status": "open",
-      "cities": [
-        "金华"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "金华"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "金融",
-      "subcategory": "中后台",
-      "category_l3": "合规稽查",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "金融"
-      ],
-      "majors": [
-        "金融学类",
-        "保险学",
-        "法学"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "本科及以上学历，法学、金融、保险等专业优先，中共党员优先；",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "写作能力",
-        "沟通、表达能力",
-        "组织策划能力",
-        "协调能力"
-      ],
-      "posted_at": "2026-11-23T17:15:41",
-      "first_seen_at": "2026-11-23T21:54:23.636202",
-      "last_seen_at": "2026-12-21T20:17:38.973089"
-    },
-    {
-      "id": 1166156,
-      "title": "客户服务中心实习生岗(J22546)",
-      "company": "阳光保险集团",
-      "brand": "阳光保险集团",
-      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/e9bc30b15cc92f1c8cb7662092b8c1896add491f7ed64151419a88b5ee7c99df.ico",
-      "company_tags": [
-        "unicorn",
-        "listed"
-      ],
-      "url": "https://sinosigcampus.zhiye.com/campus/detail?jobAdId=5251f9a0-d996-4cbb-8dee-01502ab66fa5",
-      "status": "open",
-      "cities": [
-        "洛阳"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "河南",
-          "city": "洛阳"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "金融",
-      "subcategory": "保险",
-      "category_l3": "保险理赔",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "金融"
-      ],
-      "majors": [],
-      "graduation_requirement": "本科及以上学历在校学生",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-11-23T11:51:16",
-      "first_seen_at": "2026-11-23T22:14:31.390283",
-      "last_seen_at": "2026-12-21T22:24:43.601904"
-    },
-    {
-      "id": 1164045,
-      "title": "客户服务中心实习生岗(J22546)",
-      "company": "阳光保险",
-      "brand": "阳光保险",
-      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/e9bc30b15cc92f1c8cb7662092b8c1896add491f7ed64151419a88b5ee7c99df.ico",
-      "company_tags": [
-        "unicorn",
-        "listed"
-      ],
-      "url": "https://sunzhaopin.sinosig.com/campus/detail?jobAdId=5251f9a0-d996-4cbb-8dee-01502ab66fa5",
-      "status": "open",
-      "cities": [
-        "洛阳"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "河南",
-          "city": "洛阳"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "金融",
-      "subcategory": "保险",
-      "category_l3": "保险理赔",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "金融"
-      ],
-      "majors": [],
-      "graduation_requirement": "本科及以上学历在校学生",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-11-23T11:51:16",
-      "first_seen_at": "2026-11-23T19:14:33.975117",
-      "last_seen_at": "2026-12-21T19:05:09.100501"
-    },
-    {
-      "id": 1165961,
-      "title": "投资实习生",
-      "company": "一汽奔腾",
-      "brand": "一汽奔腾",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/a0k6r3i5Ohr33x1vE2NiulI.png",
-      "company_tags": [],
-      "url": "https://wecruit.hotjob.cn/SU62d7ff10bef57c58929dbfdb/mc/position/detail?postId=6b039b8e1a94d530979eefd9&recruitType=12",
-      "status": "open",
-      "cities": [
-        "长春"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "吉林",
-          "city": "长春"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "金融",
-      "subcategory": "投融资",
-      "category_l3": "投资助理",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [
-        "机械工程",
-        "车辆工程"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "统招本科及以上学历，车辆工程、机械工程、新能源化学等理工类相关专业优先",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "大学英语四/六级",
-        "判断分析及逻辑思维能力",
-        "口头表达和文字表达能力",
-        "人际交往和商务谈判能力"
-      ],
-      "posted_at": "2026-11-23T09:48:59",
-      "first_seen_at": "2026-11-23T20:57:16.355099",
-      "last_seen_at": "2026-12-11T17:52:17.047898"
-    },
-    {
-      "id": 1165841,
-      "title": "人寿-江西分公司实习生岗（2027）(J90835)",
-      "company": "泰康保险集团股份有限公司",
-      "brand": "泰康",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1Hi9qX3JFf8d2NMW6J1t4n1w.png",
-      "company_tags": [],
-      "url": "https://jobtaikang.zhiye.com/intern/detail?jobAdId=d0ef66e4-1d91-4c95-9a97-6cbc054c8fb1",
-      "status": "open",
-      "cities": [
-        "南昌"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "江西",
-          "city": "南昌"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "金融",
-      "subcategory": "保险",
-      "category_l3": null,
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "金融"
-      ],
-      "majors": [],
-      "graduation_requirement": "人寿-江西分公司实习生岗（2027）",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-11-23T09:46:49",
-      "first_seen_at": "2026-11-23T21:50:32.625722",
-      "last_seen_at": "2026-12-21T21:00:49.969248"
-    },
-    {
-      "id": 1163966,
-      "title": "资金管理实习生（资金中台方向）",
-      "company": "小红书",
-      "brand": "小红书",
-      "company_logo_url": null,
-      "company_tags": [
-        "unicorn"
-      ],
-      "url": "https://job.xiaohongshu.com/campus/position/23169",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "金融",
-      "subcategory": "中后台",
-      "category_l3": "清算",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "金融学类",
-        "金融学",
-        "计算机类"
-      ],
-      "graduation_requirement": "全日制本科及以上学历，经济、金融、计算机相关专业；大四已保研、已获得海外院校录取，或非应届研究生优先。",
-      "major_requirement": "经济、金融、计算机相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "AI Agent／AI Coding",
-        "Skill、Tool及工作流的组织方式",
-        "SQL",
-        "Python",
-        "R",
-        "数据仓库搭建能力"
-      ],
-      "posted_at": "2026-11-23T00:00:00",
-      "first_seen_at": "2026-11-23T19:07:42.762995",
-      "last_seen_at": "2026-12-21T20:44:42.558386"
+      "last_seen_at": "2026-12-22T19:06:57.593284"
     }
   ]
 }
