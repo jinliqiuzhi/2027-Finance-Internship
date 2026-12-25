@@ -1,7 +1,63 @@
 {
-  "updated": "2026-12-24",
-  "from": "2026-11-25",
+  "updated": "2026-12-25",
+  "from": "2026-11-26",
   "jobs": [
+    {
+      "id": 1224422,
+      "title": "估值产品管理岗实习生",
+      "company": "平安集团",
+      "brand": "中国平安",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2QE0wb3iS9dY3xwaeEN9XxT.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://campus.pingan.com/positionDetail?positionId=653b107cdb5930969576ab36d2fd44f2",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "中后台",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "金融学",
+        "会计学"
+      ],
+      "graduation_requirement": "本科及以上学历，会计学、金融学或相关专业，大三、研二优先。",
+      "major_requirement": "会计学、金融学或相关专业",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Excel（数据透视表、VLOOKUP/INDEX-MATCH、条件格式等）",
+        "数据处理与整理能力",
+        "沟通表达"
+      ],
+      "posted_at": "2026-12-24T09:56:26",
+      "first_seen_at": "2026-12-24T20:30:43.221052",
+      "last_seen_at": "2026-12-24T20:32:22.016609"
+    },
     {
       "id": 1222986,
       "title": "Beijing_Regional Risk Management Intern_50024308",
@@ -57,7 +113,7 @@
       ],
       "posted_at": "2026-12-23T06:55:58",
       "first_seen_at": "2026-12-23T20:54:55.520047",
-      "last_seen_at": "2026-12-23T21:07:34.128770"
+      "last_seen_at": "2026-12-24T21:04:12.644472"
     },
     {
       "id": 1222815,
@@ -116,7 +172,7 @@
       ],
       "posted_at": "2026-12-23T02:41:34",
       "first_seen_at": "2026-12-23T20:44:35.180098",
-      "last_seen_at": "2026-12-23T20:45:20.261423"
+      "last_seen_at": "2026-12-24T20:46:33.905687"
     },
     {
       "id": 1221517,
@@ -179,7 +235,7 @@
       ],
       "posted_at": "2026-12-22T18:51:29.736000",
       "first_seen_at": "2026-12-23T19:02:20.185089",
-      "last_seen_at": "2026-12-23T19:03:42.301797"
+      "last_seen_at": "2026-12-24T19:02:22.579609"
     },
     {
       "id": 1222801,
@@ -237,7 +293,7 @@
       ],
       "posted_at": "2026-12-22T16:00:00",
       "first_seen_at": "2026-12-23T20:43:02.397091",
-      "last_seen_at": "2026-12-23T20:44:53.527144"
+      "last_seen_at": "2026-12-24T20:33:16.664491"
     },
     {
       "id": 1222595,
@@ -287,7 +343,7 @@
       "skills": [],
       "posted_at": "2026-12-22T16:00:00",
       "first_seen_at": "2026-12-23T20:28:23.042266",
-      "last_seen_at": "2026-12-23T20:29:12.887648"
+      "last_seen_at": "2026-12-24T20:34:24.210489"
     },
     {
       "id": 1220945,
@@ -350,7 +406,7 @@
       ],
       "posted_at": "2026-12-22T09:16:42",
       "first_seen_at": "2026-12-22T20:44:22.476238",
-      "last_seen_at": "2026-12-23T20:40:23.450762"
+      "last_seen_at": "2026-12-24T20:42:23.159979"
     },
     {
       "id": 1220721,
@@ -403,7 +459,60 @@
       "skills": [],
       "posted_at": "2026-12-22T01:50:33",
       "first_seen_at": "2026-12-22T20:27:00.078613",
-      "last_seen_at": "2026-12-23T20:44:35.180098"
+      "last_seen_at": "2026-12-24T20:46:33.905687"
+    },
+    {
+      "id": 1218798,
+      "title": "银川分行实习生",
+      "company": "平安银行银川分行",
+      "brand": "平安银行",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2QE0wb3iS9dY3xwaeEN9XxT.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://campus.pingan.com/positionDetail?positionId=cfd9ec3f270a3255b6a065f69a728dba",
+      "status": "open",
+      "cities": [
+        "银川"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "宁夏",
+          "city": "银川"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "银行",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "经济学",
+        "金融学",
+        "管理学"
+      ],
+      "graduation_requirement": "未毕业的境内外院校在校大学生。",
+      "major_requirement": "本科及以上学历，专业不限，金融学、经济学、管理学等专业或复合知识背景优先。",
+      "major_status": "unrestricted",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-21T08:44:36",
+      "first_seen_at": "2026-12-21T20:53:14.040452",
+      "last_seen_at": "2026-12-24T20:30:43.221052"
     },
     {
       "id": 1219372,
@@ -460,7 +569,7 @@
       ],
       "posted_at": "2026-12-21T03:59:12",
       "first_seen_at": "2026-12-21T22:13:22.553415",
-      "last_seen_at": "2026-12-23T22:13:10.821911"
+      "last_seen_at": "2026-12-24T22:15:38.238055"
     },
     {
       "id": 1216644,
@@ -515,7 +624,7 @@
       "skills": [],
       "posted_at": "2026-12-18T06:07:09",
       "first_seen_at": "2026-12-18T21:43:00.876174",
-      "last_seen_at": "2026-12-23T21:44:22.177900"
+      "last_seen_at": "2026-12-24T21:48:21.959212"
     },
     {
       "id": 1216645,
@@ -567,7 +676,7 @@
       "skills": [],
       "posted_at": "2026-12-18T06:03:05",
       "first_seen_at": "2026-12-18T21:43:00.876174",
-      "last_seen_at": "2026-12-23T21:44:22.177900"
+      "last_seen_at": "2026-12-24T21:48:21.959212"
     },
     {
       "id": 1215915,
@@ -635,7 +744,7 @@
       ],
       "posted_at": "2026-12-18T01:47:43",
       "first_seen_at": "2026-12-18T20:11:10.908161",
-      "last_seen_at": "2026-12-23T20:44:35.180098"
+      "last_seen_at": "2026-12-24T20:46:33.905687"
     },
     {
       "id": 1215814,
@@ -696,7 +805,7 @@
       ],
       "posted_at": "2026-12-17T23:30:23",
       "first_seen_at": "2026-12-18T20:00:05.683209",
-      "last_seen_at": "2026-12-23T19:43:48.366871"
+      "last_seen_at": "2026-12-24T19:57:34.741279"
     },
     {
       "id": 1216284,
@@ -750,7 +859,7 @@
       "skills": [],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T20:56:22.557193",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
+      "last_seen_at": "2026-12-24T20:56:23.349977"
     },
     {
       "id": 1213677,
@@ -799,7 +908,7 @@
       ],
       "posted_at": "2026-12-17T08:32:58",
       "first_seen_at": "2026-12-17T19:23:42.997283",
-      "last_seen_at": "2026-12-23T19:23:33.649312"
+      "last_seen_at": "2026-12-24T19:23:33.924651"
     },
     {
       "id": 1211333,
@@ -846,7 +955,7 @@
       "skills": [],
       "posted_at": "2026-12-16T03:26:23",
       "first_seen_at": "2026-12-16T19:18:43.494206",
-      "last_seen_at": "2026-12-23T19:55:03.151062"
+      "last_seen_at": "2026-12-24T19:57:17.272262"
     },
     {
       "id": 1210651,
@@ -902,7 +1011,7 @@
       ],
       "posted_at": "2026-12-15T06:40:36",
       "first_seen_at": "2026-12-15T21:09:59.298377",
-      "last_seen_at": "2026-12-23T21:05:28.890742"
+      "last_seen_at": "2026-12-24T21:11:05.455910"
     },
     {
       "id": 1208809,
@@ -958,7 +1067,65 @@
       ],
       "posted_at": "2026-12-15T01:44:30.281000",
       "first_seen_at": "2026-12-15T19:12:29.820189",
-      "last_seen_at": "2026-12-23T19:16:46.497887"
+      "last_seen_at": "2026-12-24T19:14:45.526813"
+    },
+    {
+      "id": 1212089,
+      "title": "STUDENT WORK PLACEMENT INTERN",
+      "company": "汇丰环球客户服务（广东）有限公司",
+      "brand": "汇丰环球客户服务",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/iNJdO2qE7Zy1aGfni25pXQ9.png",
+      "company_tags": [
+        "foreign",
+        "listed"
+      ],
+      "url": "https://portal.careers.hsbc.com/careers/job/563774612823809",
+      "status": "open",
+      "cities": [
+        "佛山"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "佛山"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "中后台",
+      "category_l3": "风控",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [],
+      "graduation_requirement": "2027/2028届在校生；",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2027,
+        2028
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英语读写说能力",
+        "电脑系统操作能力",
+        "Office等办公软件",
+        "沟通协调能力"
+      ],
+      "posted_at": "2026-12-14T20:58:19",
+      "first_seen_at": "2026-12-16T20:28:19.351338",
+      "last_seen_at": "2026-12-24T19:57:34.741279"
     },
     {
       "id": 1209899,
@@ -1031,7 +1198,7 @@
       "skills": [],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T20:30:39.362751",
-      "last_seen_at": "2026-12-23T20:28:54.101971"
+      "last_seen_at": "2026-12-24T20:36:23.495707"
     },
     {
       "id": 1207746,
@@ -1088,7 +1255,7 @@
       "skills": [],
       "posted_at": "2026-12-14T11:17:59",
       "first_seen_at": "2026-12-14T21:04:41.275400",
-      "last_seen_at": "2026-12-23T21:02:22.736918"
+      "last_seen_at": "2026-12-24T20:30:43.221052"
     },
     {
       "id": 1206927,
@@ -1137,7 +1304,7 @@
       ],
       "posted_at": "2026-12-14T10:09:40",
       "first_seen_at": "2026-12-14T19:29:23.672492",
-      "last_seen_at": "2026-12-23T19:23:33.649312"
+      "last_seen_at": "2026-12-24T19:23:33.924651"
     },
     {
       "id": 1203635,
@@ -1192,7 +1359,7 @@
       ],
       "posted_at": "2026-12-11T10:35:42",
       "first_seen_at": "2026-12-11T14:21:58.047010",
-      "last_seen_at": "2026-12-23T20:44:35.180098"
+      "last_seen_at": "2026-12-24T20:46:33.905687"
     },
     {
       "id": 1203636,
@@ -1250,7 +1417,7 @@
       ],
       "posted_at": "2026-12-11T10:17:51",
       "first_seen_at": "2026-12-11T14:21:58.047010",
-      "last_seen_at": "2026-12-23T20:44:35.180098"
+      "last_seen_at": "2026-12-24T20:46:33.905687"
     },
     {
       "id": 1205015,
@@ -1313,7 +1480,7 @@
       ],
       "posted_at": "2026-12-11T04:35:44",
       "first_seen_at": "2026-12-11T20:46:16.717455",
-      "last_seen_at": "2026-12-23T20:40:23.450762"
+      "last_seen_at": "2026-12-24T20:42:23.159979"
     },
     {
       "id": 1205016,
@@ -1375,7 +1542,7 @@
       ],
       "posted_at": "2026-12-11T04:22:21",
       "first_seen_at": "2026-12-11T20:46:16.717455",
-      "last_seen_at": "2026-12-23T20:40:23.450762"
+      "last_seen_at": "2026-12-24T20:42:23.159979"
     },
     {
       "id": 1201785,
@@ -1467,7 +1634,7 @@
       ],
       "posted_at": "2026-12-09T21:35:59",
       "first_seen_at": "2026-12-10T20:06:11.917647",
-      "last_seen_at": "2026-12-23T20:19:51.366318"
+      "last_seen_at": "2026-12-24T20:11:22.052890"
     },
     {
       "id": 1202511,
@@ -1529,7 +1696,7 @@
       ],
       "posted_at": "2026-12-09T19:25:09",
       "first_seen_at": "2026-12-10T20:37:14.791831",
-      "last_seen_at": "2026-12-23T19:51:03.336695"
+      "last_seen_at": "2026-12-24T20:45:01.091186"
     },
     {
       "id": 1199078,
@@ -1639,7 +1806,7 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T20:10:52.148500",
-      "last_seen_at": "2026-12-23T20:43:02.397091"
+      "last_seen_at": "2026-12-24T20:33:16.664491"
     },
     {
       "id": 1198994,
@@ -1717,7 +1884,7 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T19:10:53.868870",
-      "last_seen_at": "2026-12-23T20:52:34.881281"
+      "last_seen_at": "2026-12-24T20:48:48.594163"
     },
     {
       "id": 1198558,
@@ -1779,7 +1946,7 @@
       ],
       "posted_at": "2026-12-08T04:11:20",
       "first_seen_at": "2026-12-08T21:10:51.430924",
-      "last_seen_at": "2026-12-23T19:51:03.336695"
+      "last_seen_at": "2026-12-24T20:45:01.091186"
     },
     {
       "id": 1197581,
@@ -1836,7 +2003,7 @@
       ],
       "posted_at": "2026-12-07T22:17:52",
       "first_seen_at": "2026-12-08T20:06:22.860994",
-      "last_seen_at": "2026-12-23T20:19:51.366318"
+      "last_seen_at": "2026-12-24T20:11:22.052890"
     },
     {
       "id": 1194453,
@@ -1887,7 +2054,7 @@
       "skills": [],
       "posted_at": "2026-12-07T07:17:32",
       "first_seen_at": "2026-12-07T19:14:55.729547",
-      "last_seen_at": "2026-12-23T19:09:52.726470"
+      "last_seen_at": "2026-12-24T19:26:08.309114"
     },
     {
       "id": 1194549,
@@ -1954,7 +2121,7 @@
       ],
       "posted_at": "2026-12-07T05:02:52.884000",
       "first_seen_at": "2026-12-07T19:18:57.694565",
-      "last_seen_at": "2026-12-23T19:16:46.497887"
+      "last_seen_at": "2026-12-24T19:14:45.526813"
     },
     {
       "id": 1194495,
@@ -2003,7 +2170,7 @@
       "skills": [],
       "posted_at": "2026-12-07T01:00:16",
       "first_seen_at": "2026-12-07T19:16:59.766290",
-      "last_seen_at": "2026-12-23T19:13:27.035638"
+      "last_seen_at": "2026-12-24T19:15:23.640438"
     },
     {
       "id": 1194108,
@@ -2057,7 +2224,7 @@
       ],
       "posted_at": "2026-12-06T03:09:03",
       "first_seen_at": "2026-12-06T21:46:42.943025",
-      "last_seen_at": "2026-12-23T21:18:48.003234"
+      "last_seen_at": "2026-12-24T21:22:44.899244"
     },
     {
       "id": 1186690,
@@ -2116,7 +2283,7 @@
       ],
       "posted_at": "2026-12-03T06:38:56",
       "first_seen_at": "2026-12-03T17:01:51.590947",
-      "last_seen_at": "2026-12-23T20:44:35.180098"
+      "last_seen_at": "2026-12-24T20:46:33.905687"
     },
     {
       "id": 1186141,
@@ -2172,7 +2339,7 @@
       ],
       "posted_at": "2026-12-02T16:00:00",
       "first_seen_at": "2026-12-03T16:35:26.601516",
-      "last_seen_at": "2026-12-23T19:23:17.134855"
+      "last_seen_at": "2026-12-24T19:25:07.360015"
     },
     {
       "id": 1190491,
@@ -2231,62 +2398,7 @@
       ],
       "posted_at": "2026-12-01T07:59:00",
       "first_seen_at": "2026-12-03T18:47:01.815916",
-      "last_seen_at": "2026-12-23T21:02:22.736918"
-    },
-    {
-      "id": 1186900,
-      "title": "内控合规岗",
-      "company": "中国太平",
-      "brand": "中国太平",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4C8VS62dW1kn1u8WBP35jb7I.png",
-      "company_tags": [
-        "soe",
-        "listed"
-      ],
-      "url": "https://cntaiping.zhiye.com/intern/detail?jobAdId=e5b07c1c-1f12-4a78-b56c-06d736bda0f0",
-      "status": "open",
-      "cities": [
-        "深圳"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "深圳"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "金融",
-      "subcategory": "中后台",
-      "category_l3": "合规稽查",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "金融"
-      ],
-      "majors": [
-        "金融学类",
-        "法学",
-        "法律英语",
-        "审计学"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "专业：法律、金融、财会、审计相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "在读学生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 130,
-      "salary_max": 140,
-      "skills": [],
-      "posted_at": "2026-12-01T02:01:44",
-      "first_seen_at": "2026-12-03T17:13:51.532655",
-      "last_seen_at": "2026-12-23T20:50:22.198090"
+      "last_seen_at": "2026-12-24T20:30:43.221052"
     },
     {
       "id": 1183516,
@@ -2343,7 +2455,7 @@
       ],
       "posted_at": "2026-11-30T19:23:08",
       "first_seen_at": "2026-11-30T22:25:45.687534",
-      "last_seen_at": "2026-12-23T20:44:35.180098"
+      "last_seen_at": "2026-12-24T20:46:33.905687"
     },
     {
       "id": 1183372,
@@ -2397,7 +2509,7 @@
       ],
       "posted_at": "2026-11-30T17:39:11",
       "first_seen_at": "2026-11-30T22:06:27.110405",
-      "last_seen_at": "2026-12-23T21:18:48.003234"
+      "last_seen_at": "2026-12-24T21:22:44.899244"
     },
     {
       "id": 1183518,
@@ -2465,7 +2577,7 @@
       ],
       "posted_at": "2026-11-30T16:23:25",
       "first_seen_at": "2026-11-30T22:25:45.687534",
-      "last_seen_at": "2026-12-23T20:44:35.180098"
+      "last_seen_at": "2026-12-24T20:46:33.905687"
     },
     {
       "id": 1178929,
@@ -2521,7 +2633,7 @@
       ],
       "posted_at": "2026-11-27T11:24:49",
       "first_seen_at": "2026-11-27T22:01:03.688169",
-      "last_seen_at": "2026-12-23T20:50:22.198090"
+      "last_seen_at": "2026-12-24T20:52:22.293224"
     },
     {
       "id": 1181475,
@@ -2573,7 +2685,7 @@
       ],
       "posted_at": "2026-11-27T02:02:53",
       "first_seen_at": "2026-11-30T19:27:43.752928",
-      "last_seen_at": "2026-12-23T19:43:48.366871"
+      "last_seen_at": "2026-12-24T19:57:34.741279"
     },
     {
       "id": 1177341,
@@ -2625,120 +2737,7 @@
       ],
       "posted_at": "2026-11-26T03:14:21",
       "first_seen_at": "2026-11-27T19:27:44.339689",
-      "last_seen_at": "2026-12-23T19:43:48.366871"
-    },
-    {
-      "id": 1173179,
-      "title": "招商局智融供应链-运营审核实习生(J31816)",
-      "company": "招商局智融供应链服务有限公司",
-      "brand": "招商局智融供应链服务",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4kAymq3PDnRp2JEBslDDGvg.png",
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://cmhk.zhiye.com/intern/detail?jobAdId=04adf061-7362-41d8-9f46-4cf70775bb8b",
-      "status": "open",
-      "cities": [
-        "深圳",
-        "珠海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "深圳"
-        },
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "珠海"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "金融",
-      "subcategory": "中后台",
-      "category_l3": "风控",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "在读学生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "Word、Excel 等办公软件",
-        "常用的公式",
-        "普通话标准"
-      ],
-      "posted_at": "2026-11-25T16:29:57",
-      "first_seen_at": "2026-11-25T22:16:15.120428",
-      "last_seen_at": "2026-12-23T20:51:01.240895"
-    },
-    {
-      "id": 1169870,
-      "title": "业务岗实习生",
-      "company": "北京资产管理有限公司",
-      "brand": "北京资产管理",
-      "company_logo_url": null,
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=228645795748908763",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "金融",
-      "subcategory": "投融资",
-      "category_l3": "投资助理",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "金融"
-      ],
-      "majors": [
-        "金融学类",
-        "金融学",
-        "法律英语",
-        "管理科学与工程类",
-        "会计学"
-      ],
-      "graduation_requirement": "金融、经济、法律、财务、会计、管理等相关专业研一研二在读；",
-      "major_requirement": "金融、经济、法律、财务、会计、管理等相关专业研一研二在读；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "在校生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "Office办公软件",
-        "文档撰写与整理"
-      ],
-      "posted_at": "2026-11-25T14:00:00",
-      "first_seen_at": "2026-11-25T19:00:17.252539",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
+      "last_seen_at": "2026-12-24T19:57:34.741279"
     }
   ]
 }
