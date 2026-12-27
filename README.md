@@ -1,8 +1,8 @@
 # 2027 金融银行保险实习岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的金融银行保险方向的实习岗位（含银行、保险、投融资与金融中后台岗位），兼顾 2026 届春招补录与 2027 届实习，共 **52** 个，每天自动更新。
+最近 30 天企业官网新发布的金融银行保险方向的实习岗位（含银行、保险、投融资与金融中后台岗位），兼顾 2026 届春招补录与 2027 届实习，共 **49** 个，每天自动更新。
 
-最近更新：**2026-12-26**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-27**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>52</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/finance.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_finance_internship">锦鲤求职 · 金融银行保险实习全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>49</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/finance.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_finance_internship">锦鲤求职 · 金融银行保险实习全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/jobs/industries/finance.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_finance_internship">
@@ -31,9 +31,9 @@
 ## 目录
 
 - [中后台](#中后台)（26）
-- [银行](#银行)（12）
+- [银行](#银行)（10）
 - [投融资](#投融资)（9）
-- [保险](#保险)（5）
+- [保险](#保险)（4）
 
 ## 中后台
 
@@ -75,13 +75,11 @@
 | ↳ | **[营业网点实习生](https://jinliqiuzhi.com/jobs/1226128.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E9%93%B6%E8%A1%8C)** | — | 2026-12-25 | — |
 | **WeLab Bank** | **[WeLab Bank - Intern, GBA Programme](https://jinliqiuzhi.com/jobs/1222801.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E9%93%B6%E8%A1%8C)** | 香港 | 2026-12-23 | — |
 | **兴业银行** | **[实习生](https://jinliqiuzhi.com/jobs/1222595.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E9%93%B6%E8%A1%8C)** | 广州 | 2026-12-23 | — |
-| **平安银行** | **[银川分行实习生](https://jinliqiuzhi.com/jobs/1218798.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E9%93%B6%E8%A1%8C)** | 银川 | 2026-12-21 | — |
 | **浙江泰隆商业银行** | **[客户经理助理（丽水）(J12954)](https://jinliqiuzhi.com/jobs/1211333.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E9%93%B6%E8%A1%8C)** | 丽水 | 2026-12-16 | — |
 | **中信银行** | **[实习生(A004713)](https://jinliqiuzhi.com/jobs/1209899.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E9%93%B6%E8%A1%8C)** | 南昌、萍乡、九江 | 2026-12-15 | — |
 | **平安银行** | **[北京分行橙光实习生](https://jinliqiuzhi.com/jobs/1207746.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E9%93%B6%E8%A1%8C)** | 北京 | 2026-12-14 | — |
 | **汇丰银行** | **[中国学生计划-CSP Intern - Business Credit Office](https://jinliqiuzhi.com/jobs/1201785.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E9%93%B6%E8%A1%8C)** | 广州 | 2026-12-10 | — |
 | **银联国际** | **[银行合作岗实习生](https://jinliqiuzhi.com/jobs/1186141.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E9%93%B6%E8%A1%8C)** | 上海 | 2026-12-03 | — |
-| **汇丰环球客户服务** | **[综合银行营运部实习生](https://jinliqiuzhi.com/jobs/1181475.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E9%93%B6%E8%A1%8C)** | 广州 | 2026-11-27 | — |
 
 ## 投融资
 
@@ -105,7 +103,6 @@
 | **Allianz Insurance** | **[契約部-實習生(2027/3/2~6/30)](https://jinliqiuzhi.com/jobs/1202189.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%BF%9D%E9%99%A9)** | — | 2026-12-10 | — |
 | **WeLab Bank** | **[WeLab Bank - Intern, Bancassurance](https://jinliqiuzhi.com/jobs/1200004.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%BF%9D%E9%99%A9)** | 香港 | 2026-12-09 | — |
 | **泰康** | **[实习生-职域(J80877)](https://jinliqiuzhi.com/jobs/1194108.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%BF%9D%E9%99%A9)** | 厦门 | 2026-12-06 | — |
-| **中国太平** | **[太平人寿广西分公司-桂林中支-银行保险部实习生岗](https://jinliqiuzhi.com/jobs/1178929.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%BF%9D%E9%99%A9)** | 桂林 | 2026-11-27 | — |
 
 ## 按方向看（锦鲤求职全职类岗位矩阵）
 
