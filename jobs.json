@@ -1,7 +1,164 @@
 {
-  "updated": "2026-12-28",
-  "from": "2026-11-29",
+  "updated": "2026-12-29",
+  "from": "2026-11-30",
   "jobs": [
+    {
+      "id": 1227584,
+      "title": "三维市场实习生（大健康方向）",
+      "company": "中微半导体设备（上海）股份有限公司",
+      "brand": "中微半导体设备",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4AF3Lk45SKW22h8uJu3sFlS0.png",
+      "company_tags": [
+        "foreign",
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/amec/146254#/job/a743dae6-bd0c-447f-ae2c-66bf7858dac6",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "投融资",
+      "category_l3": "行业研究",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "金融学类",
+        "金融学"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "硕士学历优先，复合专业背景优先，例如医工交叉或泛医学类+金融专业",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英文",
+        "阅读和理解英文文献和研究"
+      ],
+      "posted_at": "2026-12-28T05:33:10",
+      "first_seen_at": "2026-12-28T19:20:44.051875",
+      "last_seen_at": "2026-12-28T19:21:17.203626"
+    },
+    {
+      "id": 1228615,
+      "title": "Intern",
+      "company": "Societe Generale",
+      "brand": "Societe Generale",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4fTj0z17EvYQ1Kdha32lGxSJ.png",
+      "company_tags": [
+        "foreign",
+        "listed"
+      ],
+      "url": "https://careers.societegenerale.com/en/job-offers/intern-2325-en",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "中后台",
+      "category_l3": "风控",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "经济学"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "Education background: Bachelor/Master in Economics/ finance/ Engineering or Mathematics would be a PLUS",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Financial Background both in Chinese and English",
+        "quantitative skill",
+        "communication skill",
+        "financial and industry fundamental analysis",
+        "Derivatives pricing knowledge",
+        "English"
+      ],
+      "posted_at": "2026-12-28T05:00:00",
+      "first_seen_at": "2026-12-28T20:59:13.660045",
+      "last_seen_at": "2026-12-28T21:11:30.813909"
+    },
+    {
+      "id": 1228100,
+      "title": "风险管理岗实习生",
+      "company": "平安集团",
+      "brand": "中国平安",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2QE0wb3iS9dY3xwaeEN9XxT.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://campus.pingan.com/positionDetail?positionId=05f9f66b2a3e39f6b16d33e1cac4ec15",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "中后台",
+      "category_l3": "风控",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "法律英语",
+        "统计学",
+        "工商管理类",
+        "会计学"
+      ],
+      "graduation_requirement": "本科及以上学历，风险管理、法律、会计、统计学或相关专业，大三、研二优先。",
+      "major_requirement": "风险管理、法律、会计、统计学或相关专业，大三、研二优先。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Excel（数据透视表、VLOOKUP/INDEX-MATCH、条件格式等）",
+        "数据处理与整理能力"
+      ],
+      "posted_at": "2026-12-28T02:25:22",
+      "first_seen_at": "2026-12-28T20:23:17.894766",
+      "last_seen_at": "2026-12-28T20:24:08.378780"
+    },
     {
       "id": 1226467,
       "title": "商业分析实习生",
@@ -66,14 +223,14 @@
       ],
       "posted_at": "2026-12-25T10:59:21",
       "first_seen_at": "2026-12-25T21:00:23.064277",
-      "last_seen_at": "2026-12-27T23:23:28.662707"
+      "last_seen_at": "2026-12-28T20:56:30.122797"
     },
     {
       "id": 1225678,
       "title": "绍兴分行实习生(J12957)",
       "company": "浙江泰隆商业银行股份有限公司",
       "brand": "浙江泰隆商业银行",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3716C11nS03J3qQcj1WQRxj.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3f3K222MYxKU218XS23tvLD0.png",
       "company_tags": [],
       "url": "https://zjtlcb1.zhiye.com/intern/detail?jobAdId=d37788ce-51c2-4407-a7b8-b97032ba1a7f",
       "status": "open",
@@ -115,7 +272,7 @@
       "skills": [],
       "posted_at": "2026-12-25T09:19:19",
       "first_seen_at": "2026-12-25T19:23:24.392903",
-      "last_seen_at": "2026-12-27T19:23:49.490931"
+      "last_seen_at": "2026-12-28T19:53:28.352100"
     },
     {
       "id": 1226131,
@@ -157,7 +314,7 @@
       "skills": [],
       "posted_at": "2026-12-24T16:00:00",
       "first_seen_at": "2026-12-25T20:34:22.735518",
-      "last_seen_at": "2026-12-27T20:38:22.813588"
+      "last_seen_at": "2026-12-28T20:38:41.440775"
     },
     {
       "id": 1226128,
@@ -203,7 +360,7 @@
       ],
       "posted_at": "2026-12-24T16:00:00",
       "first_seen_at": "2026-12-25T20:34:22.735518",
-      "last_seen_at": "2026-12-27T20:38:22.813588"
+      "last_seen_at": "2026-12-28T20:38:41.440775"
     },
     {
       "id": 1226127,
@@ -257,7 +414,7 @@
       ],
       "posted_at": "2026-12-24T16:00:00",
       "first_seen_at": "2026-12-25T20:34:22.735518",
-      "last_seen_at": "2026-12-27T20:38:22.813588"
+      "last_seen_at": "2026-12-28T20:38:41.440775"
     },
     {
       "id": 1224422,
@@ -313,7 +470,7 @@
       ],
       "posted_at": "2026-12-24T09:56:26",
       "first_seen_at": "2026-12-24T20:30:43.221052",
-      "last_seen_at": "2026-12-27T20:25:17.818598"
+      "last_seen_at": "2026-12-28T20:23:17.894766"
     },
     {
       "id": 1222986,
@@ -370,7 +527,7 @@
       ],
       "posted_at": "2026-12-23T06:55:58",
       "first_seen_at": "2026-12-23T20:54:55.520047",
-      "last_seen_at": "2026-12-27T23:58:42.865234"
+      "last_seen_at": "2026-12-28T21:08:56.331769"
     },
     {
       "id": 1222815,
@@ -429,7 +586,7 @@
       ],
       "posted_at": "2026-12-23T02:41:34",
       "first_seen_at": "2026-12-23T20:44:35.180098",
-      "last_seen_at": "2026-12-27T20:03:12.566479"
+      "last_seen_at": "2026-12-28T20:32:36.970287"
     },
     {
       "id": 1221517,
@@ -492,7 +649,7 @@
       ],
       "posted_at": "2026-12-22T18:51:29.736000",
       "first_seen_at": "2026-12-23T19:02:20.185089",
-      "last_seen_at": "2026-12-27T19:02:17.582093"
+      "last_seen_at": "2026-12-28T19:02:28.853122"
     },
     {
       "id": 1222801,
@@ -550,7 +707,7 @@
       ],
       "posted_at": "2026-12-22T16:00:00",
       "first_seen_at": "2026-12-23T20:43:02.397091",
-      "last_seen_at": "2026-12-27T20:34:46.428088"
+      "last_seen_at": "2026-12-28T19:31:05.522643"
     },
     {
       "id": 1222595,
@@ -600,7 +757,7 @@
       "skills": [],
       "posted_at": "2026-12-22T16:00:00",
       "first_seen_at": "2026-12-23T20:28:23.042266",
-      "last_seen_at": "2026-12-27T20:38:22.813588"
+      "last_seen_at": "2026-12-28T20:38:41.440775"
     },
     {
       "id": 1220945,
@@ -663,7 +820,7 @@
       ],
       "posted_at": "2026-12-22T09:16:42",
       "first_seen_at": "2026-12-22T20:44:22.476238",
-      "last_seen_at": "2026-12-27T20:46:23.989879"
+      "last_seen_at": "2026-12-28T20:46:22.655715"
     },
     {
       "id": 1220721,
@@ -716,7 +873,7 @@
       "skills": [],
       "posted_at": "2026-12-22T01:50:33",
       "first_seen_at": "2026-12-22T20:27:00.078613",
-      "last_seen_at": "2026-12-27T20:03:12.566479"
+      "last_seen_at": "2026-12-28T20:32:36.970287"
     },
     {
       "id": 1219372,
@@ -773,14 +930,14 @@
       ],
       "posted_at": "2026-12-21T03:59:12",
       "first_seen_at": "2026-12-21T22:13:22.553415",
-      "last_seen_at": "2026-12-27T22:16:56.547015"
+      "last_seen_at": "2026-12-28T22:18:46.802189"
     },
     {
       "id": 1216644,
       "title": "人保财险-北京分公司-综合类-风控服务岗-实习生招聘(J81106)",
       "company": "人保财险北京分公司",
       "brand": "人保财险北京分公司",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2wjCETifyJH2B9EKG17j1Ni.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/132bmk19tfTn2RTkWl35Xo0j.png",
       "company_tags": [
         "soe",
         "listed"
@@ -828,14 +985,14 @@
       "skills": [],
       "posted_at": "2026-12-18T06:07:09",
       "first_seen_at": "2026-12-18T21:43:00.876174",
-      "last_seen_at": "2026-12-27T21:36:22.308271"
+      "last_seen_at": "2026-12-28T21:44:21.905557"
     },
     {
       "id": 1216645,
       "title": "人保财险-北京分公司-综合类-渠道维护岗-实习生招聘（宣武支公司）(J76137)",
       "company": "中国人保",
       "brand": "中国人保",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2wjCETifyJH2B9EKG17j1Ni.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/132bmk19tfTn2RTkWl35Xo0j.png",
       "company_tags": [
         "soe",
         "listed"
@@ -880,7 +1037,7 @@
       "skills": [],
       "posted_at": "2026-12-18T06:03:05",
       "first_seen_at": "2026-12-18T21:43:00.876174",
-      "last_seen_at": "2026-12-27T21:36:22.308271"
+      "last_seen_at": "2026-12-28T21:44:21.905557"
     },
     {
       "id": 1215915,
@@ -948,7 +1105,7 @@
       ],
       "posted_at": "2026-12-18T01:47:43",
       "first_seen_at": "2026-12-18T20:11:10.908161",
-      "last_seen_at": "2026-12-27T20:03:12.566479"
+      "last_seen_at": "2026-12-28T20:32:36.970287"
     },
     {
       "id": 1215814,
@@ -1009,7 +1166,7 @@
       ],
       "posted_at": "2026-12-17T23:30:23",
       "first_seen_at": "2026-12-18T20:00:05.683209",
-      "last_seen_at": "2026-12-27T19:24:17.376881"
+      "last_seen_at": "2026-12-28T19:37:43.920005"
     },
     {
       "id": 1216284,
@@ -1063,7 +1220,7 @@
       "skills": [],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T20:56:22.557193",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1213677,
@@ -1112,14 +1269,14 @@
       ],
       "posted_at": "2026-12-17T08:32:58",
       "first_seen_at": "2026-12-17T19:23:42.997283",
-      "last_seen_at": "2026-12-27T19:52:28.718282"
+      "last_seen_at": "2026-12-28T19:23:43.113620"
     },
     {
       "id": 1211333,
       "title": "客户经理助理（丽水）(J12954)",
       "company": "浙江泰隆商业银行股份有限公司",
       "brand": "浙江泰隆商业银行",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3716C11nS03J3qQcj1WQRxj.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3f3K222MYxKU218XS23tvLD0.png",
       "company_tags": [],
       "url": "https://zjtlcb1.zhiye.com/intern/detail?jobAdId=eddfaec5-c6e2-4ae5-b866-273297d951b8",
       "status": "open",
@@ -1159,14 +1316,14 @@
       "skills": [],
       "posted_at": "2026-12-16T03:26:23",
       "first_seen_at": "2026-12-16T19:18:43.494206",
-      "last_seen_at": "2026-12-27T19:23:49.490931"
+      "last_seen_at": "2026-12-28T19:53:28.352100"
     },
     {
       "id": 1210651,
       "title": "基金会计岗实习生",
       "company": "申万菱信基金管理有限公司",
       "brand": "申万菱信基金管理",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/FUkxQ3ro8qiXojCaNYElV.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3w953q2lx2Vbu5hNz2g0Tg0.png",
       "company_tags": [
         "foreign"
       ],
@@ -1215,7 +1372,7 @@
       ],
       "posted_at": "2026-12-15T06:40:36",
       "first_seen_at": "2026-12-15T21:09:59.298377",
-      "last_seen_at": "2026-12-28T00:03:36.217326"
+      "last_seen_at": "2026-12-28T21:15:10.255415"
     },
     {
       "id": 1208809,
@@ -1271,7 +1428,7 @@
       ],
       "posted_at": "2026-12-15T01:44:30.281000",
       "first_seen_at": "2026-12-15T19:12:29.820189",
-      "last_seen_at": "2026-12-27T19:15:50.749656"
+      "last_seen_at": "2026-12-28T19:14:50.893718"
     },
     {
       "id": 1212089,
@@ -1329,7 +1486,7 @@
       ],
       "posted_at": "2026-12-14T20:58:19",
       "first_seen_at": "2026-12-16T20:28:19.351338",
-      "last_seen_at": "2026-12-27T19:24:17.376881"
+      "last_seen_at": "2026-12-28T19:37:43.920005"
     },
     {
       "id": 1209899,
@@ -1402,7 +1559,7 @@
       "skills": [],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T20:30:39.362751",
-      "last_seen_at": "2026-12-27T20:38:45.703599"
+      "last_seen_at": "2026-12-28T20:38:41.148739"
     },
     {
       "id": 1207746,
@@ -1459,7 +1616,7 @@
       "skills": [],
       "posted_at": "2026-12-14T11:17:59",
       "first_seen_at": "2026-12-14T21:04:41.275400",
-      "last_seen_at": "2026-12-27T20:25:17.818598"
+      "last_seen_at": "2026-12-28T20:23:17.894766"
     },
     {
       "id": 1206927,
@@ -1508,7 +1665,7 @@
       ],
       "posted_at": "2026-12-14T10:09:40",
       "first_seen_at": "2026-12-14T19:29:23.672492",
-      "last_seen_at": "2026-12-27T19:52:28.718282"
+      "last_seen_at": "2026-12-28T19:23:43.113620"
     },
     {
       "id": 1203635,
@@ -1563,7 +1720,7 @@
       ],
       "posted_at": "2026-12-11T10:35:42",
       "first_seen_at": "2026-12-11T14:21:58.047010",
-      "last_seen_at": "2026-12-27T20:03:12.566479"
+      "last_seen_at": "2026-12-28T20:32:36.970287"
     },
     {
       "id": 1203636,
@@ -1621,7 +1778,7 @@
       ],
       "posted_at": "2026-12-11T10:17:51",
       "first_seen_at": "2026-12-11T14:21:58.047010",
-      "last_seen_at": "2026-12-27T20:03:12.566479"
+      "last_seen_at": "2026-12-28T20:32:36.970287"
     },
     {
       "id": 1205015,
@@ -1684,7 +1841,7 @@
       ],
       "posted_at": "2026-12-11T04:35:44",
       "first_seen_at": "2026-12-11T20:46:16.717455",
-      "last_seen_at": "2026-12-27T20:46:23.989879"
+      "last_seen_at": "2026-12-28T20:46:22.655715"
     },
     {
       "id": 1205016,
@@ -1746,7 +1903,7 @@
       ],
       "posted_at": "2026-12-11T04:22:21",
       "first_seen_at": "2026-12-11T20:46:16.717455",
-      "last_seen_at": "2026-12-27T20:46:23.989879"
+      "last_seen_at": "2026-12-28T20:46:22.655715"
     },
     {
       "id": 1201785,
@@ -1804,7 +1961,7 @@
       "title": "契約部-實習生(2027/3/2~6/30)",
       "company": "Allianz Insurance",
       "brand": "Allianz Insurance",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/JV7gZVIflVJLCdy3iJw2p.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2pfwUN1hA1cD4tXmNr3IgLlP.png",
       "company_tags": [],
       "url": "https://careers.allianz.com/global/en/job/AISAIPGB111495EXTERNALENGLOBAL/契約部-實習生-2027-3-2-6-30",
       "status": "open",
@@ -1838,7 +1995,7 @@
       ],
       "posted_at": "2026-12-09T21:35:59",
       "first_seen_at": "2026-12-10T20:06:11.917647",
-      "last_seen_at": "2026-12-27T20:26:58.839564"
+      "last_seen_at": "2026-12-28T20:07:44.219243"
     },
     {
       "id": 1202511,
@@ -1900,7 +2057,7 @@
       ],
       "posted_at": "2026-12-09T19:25:09",
       "first_seen_at": "2026-12-10T20:37:14.791831",
-      "last_seen_at": "2026-12-27T19:57:17.822049"
+      "last_seen_at": "2026-12-28T21:04:22.741356"
     },
     {
       "id": 1199078,
@@ -2010,7 +2167,7 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T20:10:52.148500",
-      "last_seen_at": "2026-12-27T20:34:46.428088"
+      "last_seen_at": "2026-12-28T19:31:05.522643"
     },
     {
       "id": 1198994,
@@ -2088,7 +2245,7 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T19:10:53.868870",
-      "last_seen_at": "2026-12-27T20:58:57.525480"
+      "last_seen_at": "2026-12-28T20:58:24.080048"
     },
     {
       "id": 1198558,
@@ -2150,7 +2307,7 @@
       ],
       "posted_at": "2026-12-08T04:11:20",
       "first_seen_at": "2026-12-08T21:10:51.430924",
-      "last_seen_at": "2026-12-27T19:57:17.822049"
+      "last_seen_at": "2026-12-28T21:04:22.741356"
     },
     {
       "id": 1197581,
@@ -2207,7 +2364,7 @@
       ],
       "posted_at": "2026-12-07T22:17:52",
       "first_seen_at": "2026-12-08T20:06:22.860994",
-      "last_seen_at": "2026-12-27T20:26:58.839564"
+      "last_seen_at": "2026-12-28T20:07:44.219243"
     },
     {
       "id": 1194453,
@@ -2258,7 +2415,7 @@
       "skills": [],
       "posted_at": "2026-12-07T07:17:32",
       "first_seen_at": "2026-12-07T19:14:55.729547",
-      "last_seen_at": "2026-12-27T19:15:46.298149"
+      "last_seen_at": "2026-12-28T19:12:20.979037"
     },
     {
       "id": 1194549,
@@ -2325,7 +2482,7 @@
       ],
       "posted_at": "2026-12-07T05:02:52.884000",
       "first_seen_at": "2026-12-07T19:18:57.694565",
-      "last_seen_at": "2026-12-27T19:15:50.749656"
+      "last_seen_at": "2026-12-28T19:14:50.893718"
     },
     {
       "id": 1194495,
@@ -2374,7 +2531,7 @@
       "skills": [],
       "posted_at": "2026-12-07T01:00:16",
       "first_seen_at": "2026-12-07T19:16:59.766290",
-      "last_seen_at": "2026-12-27T19:15:21.711856"
+      "last_seen_at": "2026-12-28T19:15:22.568230"
     },
     {
       "id": 1194108,
@@ -2428,7 +2585,7 @@
       ],
       "posted_at": "2026-12-06T03:09:03",
       "first_seen_at": "2026-12-06T21:46:42.943025",
-      "last_seen_at": "2026-12-27T20:48:37.324911"
+      "last_seen_at": "2026-12-28T21:16:39.017080"
     },
     {
       "id": 1186690,
@@ -2487,14 +2644,14 @@
       ],
       "posted_at": "2026-12-03T06:38:56",
       "first_seen_at": "2026-12-03T17:01:51.590947",
-      "last_seen_at": "2026-12-27T20:03:12.566479"
+      "last_seen_at": "2026-12-28T20:32:36.970287"
     },
     {
       "id": 1186141,
       "title": "银行合作岗实习生",
       "company": "银联国际有限公司",
       "brand": "银联国际",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/oxC1L18GkWV1caRsK4tVsnh.png",
       "company_tags": [
         "soe"
       ],
@@ -2543,7 +2700,7 @@
       ],
       "posted_at": "2026-12-02T16:00:00",
       "first_seen_at": "2026-12-03T16:35:26.601516",
-      "last_seen_at": "2026-12-27T19:25:00.103474"
+      "last_seen_at": "2026-12-28T19:25:09.418118"
     },
     {
       "id": 1190491,
@@ -2602,64 +2759,7 @@
       ],
       "posted_at": "2026-12-01T07:59:00",
       "first_seen_at": "2026-12-03T18:47:01.815916",
-      "last_seen_at": "2026-12-27T20:25:17.818598"
-    },
-    {
-      "id": 1183516,
-      "title": "项目实习生-投资研究支持(J19441)",
-      "company": "中金浦成投资有限公司",
-      "brand": "中金浦成投资",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/49aIXq2iFgwS2AJbJZ3Ho1Wn.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://cicc.zhiye.com/social/detail?jobAdId=4f1eb818-6a02-4255-93d0-23a7688035ff",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "金融",
-      "subcategory": "投融资",
-      "category_l3": "行业研究",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "金融"
-      ],
-      "majors": [
-        "经济学",
-        "金融学"
-      ],
-      "graduation_requirement": "本科大三及以上学历在读学生",
-      "major_requirement": "具有经济学、金融学或理工类专业背景优先",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "办公软件及数据库使用",
-        "行业研究",
-        "财务分析",
-        "估值建模"
-      ],
-      "posted_at": "2026-11-30T19:23:08",
-      "first_seen_at": "2026-11-30T22:25:45.687534",
-      "last_seen_at": "2026-12-27T20:03:12.566479"
+      "last_seen_at": "2026-12-28T20:23:17.894766"
     },
     {
       "id": 1183372,
@@ -2713,7 +2813,7 @@
       ],
       "posted_at": "2026-11-30T17:39:11",
       "first_seen_at": "2026-11-30T22:06:27.110405",
-      "last_seen_at": "2026-12-27T20:48:37.324911"
+      "last_seen_at": "2026-12-28T21:16:39.017080"
     },
     {
       "id": 1183518,
@@ -2781,7 +2881,7 @@
       ],
       "posted_at": "2026-11-30T16:23:25",
       "first_seen_at": "2026-11-30T22:25:45.687534",
-      "last_seen_at": "2026-12-27T20:03:12.566479"
+      "last_seen_at": "2026-12-28T20:32:36.970287"
     }
   ]
 }
