@@ -1,8 +1,8 @@
 # 2027 金融银行保险实习岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的金融银行保险方向的实习岗位（含银行、保险、投融资与金融中后台岗位），兼顾 2026 届春招补录与 2027 届实习，共 **53** 个，每天自动更新。
+最近 30 天企业官网新发布的金融银行保险方向的实习岗位（含银行、保险、投融资与金融中后台岗位），兼顾 2026 届春招补录与 2027 届实习，共 **52** 个，每天自动更新。
 
-最近更新：**2027-01-01**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2027-01-02**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>53</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/finance.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_finance_internship">锦鲤求职 · 金融银行保险实习全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>52</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/finance.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_finance_internship">锦鲤求职 · 金融银行保险实习全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/jobs/industries/finance.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_finance_internship">
@@ -30,7 +30,7 @@
 
 ## 目录
 
-- [中后台](#中后台)（29）
+- [中后台](#中后台)（28）
 - [银行](#银行)（9）
 - [投融资](#投融资)（9）
 - [保险](#保险)（6）
@@ -67,7 +67,6 @@
 | **Allianz Insurance** | **[Intern, Anti-Financial Crime Compliance AP - Limited to 8 months](https://jinliqiuzhi.com/jobs/1197581.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0)** | 香港 | 2026-12-08 | — |
 | **东亚前海证券** | **[风险管理综合岗（实习生）](https://jinliqiuzhi.com/jobs/1194453.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0)** | 上海 | 2026-12-07 | — |
 | **字节跳动** | **[风险策略实习生 - 国际支付](https://jinliqiuzhi.com/jobs/1194549.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0)** | 北京、上海 | 2026-12-07 | — |
-| **中金公司** | **[产品支持岗实习生(J18844)](https://jinliqiuzhi.com/jobs/1186690.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_finance_internship&utm_content=%E4%B8%AD%E5%90%8E%E5%8F%B0)** | 深圳 | 2026-12-03 | — |
 
 ## 银行
 
